@@ -8,7 +8,8 @@ Content authority: the current JN86 App Portfolio and Roadmap, Design Guide
 and each app’s canonical Functional Specification in the separate JN86 repo.
 The 2026-10-06 owner request sets public statuses: Ott e! is Coming soon;
 the other 24 apps are In the works. Only Coming soon apps are featured.
-No app is presented as released. No public release date is published.
+Currently no app has a verified public production release. Ott e!'s closed
+Google Play test is not a public release. No release date is published.
 
 `assets/portfolio-v2.js` contains names, statuses and all eight translations.
 Cards, detail pages and the home showcase use this same data. There is no
@@ -17,6 +18,39 @@ per-app highlight list and no English fallback for app descriptions.
 `scripts/build-details.py` generates the static pages from one shared template,
 including useful English HTML for search engines and visitors without JavaScript.
 Existing Unit Converter, Ott e! and Dialer URLs remain valid.
+
+Each app uses its own approved icon from JN86 `Assets/Icons`. The source-to-web
+mapping, SHA-256 hashes and copy actions are in `assets/icon-inventory.json`.
+Icons are copied without redrawing or regenerating the canonical assets.
+
+Public lifecycle: `creating` (In the works) → `soon` (Coming soon) → `released`
+(Available). The home showcase includes only `soon`; `released.html` includes
+only `released`, and currently displays a localized empty state. The full
+portfolio retains every app with its own current status.
+
+## Public app descriptions
+
+Before a confirmed Google Play production launch, use the app name, icon,
+current status and a short user-facing summary in all eight languages. Give a
+familiar use case or describe what the player is trying to do, so the reader
+can picture the app in a sentence or two. Apply this rule to cards, detail pages, metadata,
+downloadable data, artwork, repository documentation and tests. Keep detailed
+plans, workflows, algorithms, limits and planned purchase conditions private.
+Review the meaning of each translation, including brief sentences that could
+still disclose a product rule or promise an unconfirmed feature.
+Keep the information people need to join a test or understand a privacy policy.
+
+Confirm production availability against the owner’s release record **and**
+the public listing viewed without tester access. Tests of any kind, approval,
+pre-registration or a store URL alone do not establish production release.
+If records conflict, use the short description and report the discrepancy.
+The testing register is independent of the public status.
+
+After confirmation, set `status` to `released` and supply the verified
+`playUrl` using the [official listing URL format](https://developer.android.com/distribute/marketing-tools/linking-to-google-play).
+A short summary can remain after launch. Write any longer marketing copy
+separately, from features available to users in production. Review each
+translation. Do not stage future copy in public sources, PRs or fixtures.
 
 After changing app copy, regenerate pages with `python3 scripts/build-details.py`.
 Serve the root directory with a static HTTP server. There is no bundler or

@@ -1,11 +1,35 @@
 // Public app presentations from the current canonical JN86 AppSpecs.
 // Public status policy: owner request, 2026-10-06.
+const APP_STATUSES = Object.freeze(['creating', 'soon', 'released']);
+
+// URL shape is checked here. Public production availability must be verified
+// independently before a maintainer assigns status=released and a Play URL.
+function isPlayStoreUrl(value) {
+  if (typeof value !== 'string' || !value || value.trim() !== value) return false;
+  try {
+    const url = new URL(value);
+    const packageName = url.searchParams.get('id');
+    return url.protocol === 'https:' && url.hostname === 'play.google.com' &&
+      !url.port && !url.username && !url.password && !url.hash &&
+      url.pathname === '/store/apps/details' &&
+      url.searchParams.getAll('id').length === 1 &&
+      /^[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+$/.test(packageName || '') &&
+      [...url.searchParams.keys()].every(key => ['id', 'hl', 'gl'].includes(key));
+  } catch { return false; }
+}
+function getPlayUrl(app) {
+  return app.status === 'released' && isPlayStoreUrl(app.playUrl) ? app.playUrl : null;
+}
+function appAvailabilityKey(status) {
+  return status === 'released' ? 'availability_released' :
+    status === 'soon' ? 'availability_soon' : 'availability_text';
+}
 const portfolioApps = [
   {
     "id": "unit-converter",
     "name": "Unit Converter",
     "status": "creating",
-    "icon": "assets/ic_unit_converter_512.png",
+    "icon": "assets/ic_unit_converter_512.png?v=18199c16b800",
     "copy": {
       "en": {
         "summary": "77 offline unit conversions and calculators, with favorites and calculation history."
@@ -31,7 +55,8 @@ const portfolioApps = [
       "it": {
         "summary": "77 conversioni e calcolatori offline, con preferiti e cronologia dei calcoli."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "ott-e",
@@ -63,13 +88,14 @@ const portfolioApps = [
       "it": {
         "summary": "Gioco touch offline per gatti, con sette prede in movimento e durata regolabile."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "age-date-toolkit",
     "name": "Age & Date Toolkit",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/age-date-toolkit.png",
     "copy": {
       "en": {
         "summary": "Find exact ages, compare calendar dates, count down to anniversaries and save dates for later."
@@ -95,13 +121,14 @@ const portfolioApps = [
       "it": {
         "summary": "Calcola l’età esatta, confronta le date, conta i giorni agli anniversari e salva le date."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "stopwatch-multi-timer",
     "name": "Stopwatch & Multi Timer",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/stopwatch-multi-timer.png",
     "copy": {
       "en": {
         "summary": "Use the stopwatch to time a run or keep separate countdowns for dinner. When the pasta and the sauce need different cooking times, you can keep track of both."
@@ -127,13 +154,14 @@ const portfolioApps = [
       "it": {
         "summary": "Con il cronometro puoi misurare il tempo di un giro di corsa. In cucina puoi impostare due timer per la pasta e il sugo e vedere quanto manca per ciascuno."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "fraction-calculator",
     "name": "Fraction Calculator",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/fraction-calculator.png",
     "copy": {
       "en": {
         "summary": "Halving a recipe is easier when you can work directly with fractions. You can also follow the calculation step by step to see how you got the answer."
@@ -159,13 +187,14 @@ const portfolioApps = [
       "it": {
         "summary": "Se vuoi preparare metà dose di un dolce, puoi fare i conti direttamente con le frazioni della ricetta. Puoi anche seguire i passaggi per capire come si arriva al risultato."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "last-done",
     "name": "Last Done",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/last-done.png",
     "copy": {
       "en": {
         "summary": "When did you last change the water filter or water the plants? Keep a record of recurring chores so you can see how long it’s been and when they’re due again."
@@ -191,13 +220,14 @@ const portfolioApps = [
       "it": {
         "summary": "Quando hai cambiato il filtro dell’acqua o annaffiato le piante l’ultima volta? Annota le faccende ricorrenti per vedere quanto tempo è passato e quando sarà ora di rifarle."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "material-calculator",
     "name": "Material Calculator",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/material-calculator.png",
     "copy": {
       "en": {
         "summary": "Use your room measurements to estimate how much paint or tile you’ll need. Use the estimate to put together a shopping list before heading to the store."
@@ -223,13 +253,14 @@ const portfolioApps = [
       "it": {
         "summary": "Dalle misure della stanza puoi stimare quanta vernice o quante piastrelle servono. La stima ti aiuta a preparare la lista della spesa prima di andare in negozio."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "bubble-level-inclinometer",
     "name": "Bubble Level & Inclinometer",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/bubble-level-inclinometer.png",
     "copy": {
       "en": {
         "summary": "Check whether a shelf is level or a post is upright with your phone. On a sloping surface you can also see how steep the tilt is."
@@ -255,13 +286,14 @@ const portfolioApps = [
       "it": {
         "summary": "Con il telefono puoi verificare se una mensola è in piano o un palo è a piombo. Su una superficie inclinata puoi anche leggere l’angolo di pendenza."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "ruler-protractor",
     "name": "Ruler & Protractor",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/ruler-protractor.png",
     "copy": {
       "en": {
         "summary": "Measure the length of a screw or another small object with the on-screen ruler. For sketches or craft projects, the phone also doubles as a protractor."
@@ -287,13 +319,14 @@ const portfolioApps = [
       "it": {
         "summary": "Misura una vite o un altro piccolo oggetto con il righello sullo schermo. Per un disegno o un lavoretto puoi usare il telefono anche come goniometro."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "sound-meter",
     "name": "Sound Meter",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/sound-meter.png",
     "copy": {
       "en": {
         "summary": "How much quieter does a room get when you close the window? Use the phone’s microphone to estimate the noise level and see how it changes over time."
@@ -319,13 +352,14 @@ const portfolioApps = [
       "it": {
         "summary": "Quanto diminuisce il rumore in una stanza quando chiudi la finestra? Con il microfono del telefono puoi stimare il livello sonoro e vedere come cambia nel tempo."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "compass-altimeter",
     "name": "Compass & Altimeter",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/compass-altimeter.png",
     "copy": {
       "en": {
         "summary": "On a hike, use your phone as a compass to check which way you’re facing at a fork in the trail. You can also look up your elevation along the way."
@@ -351,13 +385,14 @@ const portfolioApps = [
       "it": {
         "summary": "Durante un’escursione puoi usare il telefono come bussola per orientarti a un bivio. Lungo il sentiero puoi anche controllare a che altitudine ti trovi."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "gps-speedometer",
     "name": "GPS Speedometer",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/gps-speedometer.png",
     "copy": {
       "en": {
         "summary": "See your speed and the distance you’ve covered on a bike ride or a train journey. Your phone uses GPS, so you can check your pace even without a speedometer in front of you."
@@ -383,13 +418,14 @@ const portfolioApps = [
       "it": {
         "summary": "In bici o in treno puoi vedere a che velocità viaggi e quanta strada hai fatto. Il GPS del telefono ti permette di controllare l’andatura anche senza un tachimetro davanti."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "device-info-diagnostics",
     "name": "Device Info & Diagnostics",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/device-info-diagnostics.png",
     "copy": {
       "en": {
         "summary": "Get to know the hardware in your Android phone. If the screen or a sensor seems to be acting up, a simple check can show you how it responds."
@@ -415,13 +451,14 @@ const portfolioApps = [
       "it": {
         "summary": "Scopri quali componenti ci sono nel tuo telefono Android. Se lo schermo o un sensore si comporta in modo insolito, puoi fare una semplice prova per vedere come risponde."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "image-resizer-compressor",
     "name": "Image Resizer & Compressor",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/image-resizer-compressor.png",
     "copy": {
       "en": {
         "summary": "When a photo is too large to send, make a smaller copy on your phone. The preview lets you see whether the details you care about are still clear."
@@ -447,13 +484,14 @@ const portfolioApps = [
       "it": {
         "summary": "Se una foto è troppo pesante da inviare, puoi crearne una copia più leggera sul telefono. Nell’anteprima puoi controllare se i dettagli importanti si distinguono ancora."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "voice-recorder",
     "name": "Voice Recorder",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/voice-recorder.png",
     "copy": {
       "en": {
         "summary": "Record a passing thought as a voice note or capture a longer interview. Give each recording a name so you can find it later and listen again."
@@ -479,13 +517,14 @@ const portfolioApps = [
       "it": {
         "summary": "Registra un’idea al volo o un’intervista più lunga. Puoi dare un nome alle registrazioni per ritrovarle e riascoltarle facilmente."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "tuner-metronome",
     "name": "Tuner & Metronome",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/tuner-metronome.png",
     "copy": {
       "en": {
         "summary": "Check whether a note on your instrument is sharp or flat before you play. When you practise a passage, the metronome gives you a steady beat at the tempo you choose."
@@ -511,13 +550,14 @@ const portfolioApps = [
       "it": {
         "summary": "Prima di suonare puoi verificare se una nota del tuo strumento è crescente o calante. Per esercitarti su un passaggio difficile, il metronomo scandisce il tempo alla velocità che scegli."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "electrical-toolkit",
     "name": "Electrical Toolkit",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/electrical-toolkit.png",
     "copy": {
       "en": {
         "summary": "For electronics projects, check how voltage, current and resistance relate in a circuit. You can also read a resistor’s value from the coloured bands on the component in front of you."
@@ -543,13 +583,14 @@ const portfolioApps = [
       "it": {
         "summary": "Per i tuoi progetti di elettronica puoi fare calcoli con tensione, corrente e resistenza di un circuito. Puoi anche risalire al valore di un resistore dalle bande colorate sul componente."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "ham-tools",
     "name": "Ham Tools / Radio RF Toolkit",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/ham-tools.png",
     "copy": {
       "en": {
         "summary": "When you’re preparing to go on air, look up the wavelength for the frequency you’re using. You can also see how far away another amateur radio station is and in which direction it lies."
@@ -575,13 +616,14 @@ const portfolioApps = [
       "it": {
         "summary": "Prima di un collegamento radioamatoriale puoi trovare la lunghezza d’onda corrispondente alla tua frequenza. Dalla posizione delle due stazioni puoi anche ricavare distanza e direzione del corrispondente."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "mini-games",
     "name": "Mini Games",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/mini-games.png",
     "copy": {
       "en": {
         "summary": "Pick a familiar game for a short break, whether you feel like filling in a Sudoku grid or uncovering squares in Minesweeper. The collection also works offline."
@@ -607,13 +649,14 @@ const portfolioApps = [
       "it": {
         "summary": "Durante una breve pausa puoi risolvere un sudoku o scoprire qualche casella a campo minato. La raccolta di giochi classici funziona anche senza connessione."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "readystock",
     "name": "Inventory / ReadyStock",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/readystock.png",
     "copy": {
       "en": {
         "summary": "Check what’s left in the pantry or the workshop before you buy more. You can see where you put something and what’s running low, even when you’re offline."
@@ -639,13 +682,14 @@ const portfolioApps = [
       "it": {
         "summary": "Prima di fare acquisti puoi controllare cosa resta in dispensa o in officina. Anche senza connessione puoi vedere dove hai messo un articolo e cosa sta per finire."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "workout-training",
     "name": "Workout / Training",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/workout-training.png",
     "copy": {
       "en": {
         "summary": "Follow a training programme and keep a diary of the exercises you do. Next time you train, you can look back at your last session and see your progress over time."
@@ -671,13 +715,14 @@ const portfolioApps = [
       "it": {
         "summary": "Segui un programma di allenamento e tieni un diario degli esercizi svolti. Alla sessione successiva puoi rivedere l’ultimo allenamento e seguire i tuoi progressi nel tempo."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "meal-planner",
     "name": "Meal Planner — „Mit főzzek?”",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/meal-planner.png",
     "copy": {
       "en": {
         "summary": "Wondering what to cook with what’s already in the fridge? Find meal ideas that use your ingredients or leftovers, and plan what to put on the table during the week."
@@ -703,13 +748,14 @@ const portfolioApps = [
       "it": {
         "summary": "Cosa cucinare con quello che hai già in frigo? Trova idee per usare gli ingredienti che hai in casa o gli avanzi di ieri e organizza i pasti della settimana."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "work-manager",
     "name": "Work Manager",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/work-manager.png",
     "copy": {
       "en": {
         "summary": "If you’re juggling jobs for several clients, keep each job’s tasks and deadline together. Before the next visit you can see what’s still to do and how much time you’ve already spent."
@@ -735,13 +781,14 @@ const portfolioApps = [
       "it": {
         "summary": "Se segui più clienti, puoi tenere insieme le attività e la scadenza di ogni incarico. Prima della prossima visita puoi vedere cosa resta da fare e quanto tempo hai già dedicato al lavoro."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "lottery-filter",
     "name": "Lottery Filter",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/lottery-filter.png",
     "copy": {
       "en": {
         "summary": "An app for adults aged 18 and over to organise lottery number combinations around their own preferences and compare them with past draws. Draw results are a matter of chance."
@@ -767,13 +814,14 @@ const portfolioApps = [
       "it": {
         "summary": "Chi ha compiuto 18 anni può comporre combinazioni di numeri secondo le proprie preferenze e confrontarle con le estrazioni passate. Il risultato di ogni estrazione dipende dal caso."
       }
-    }
+    },
+    "playUrl": null
   },
   {
     "id": "dialer",
     "name": "Dialer",
     "status": "creating",
-    "icon": null,
+    "icon": "assets/icons/dialer.png",
     "copy": {
       "en": {
         "summary": "Answer and make calls from one phone app on Android. A missed call is easy to return from your call history, and your favourite contacts are close at hand for everyday calls."
@@ -799,11 +847,14 @@ const portfolioApps = [
       "it": {
         "summary": "Fai e ricevi chiamate da un’unica app sul tuo telefono Android. Puoi richiamare un numero dalla cronologia e tenere tra i preferiti le persone che chiami spesso."
       }
-    }
+    },
+    "playUrl": null
   }
 ];
 
 for (const app of portfolioApps) {
+  if (!APP_STATUSES.includes(app.status)) throw new Error(`Invalid app status: ${app.id}`);
+  if (app.playUrl !== null && !isPlayStoreUrl(app.playUrl)) throw new Error(`Invalid Play URL: ${app.id}`);
   for (const lang of L) {
     const copy = app.copy[lang];
     if (!copy?.summary || !copy.overview || copy.features.length !== 4 || copy.features.some(v => !v)) {
