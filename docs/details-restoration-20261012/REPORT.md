@@ -1,6 +1,6 @@
 # JN86 webes alkalmazásrészletek — 2026-10-12
 
-**Helyi ellenőrzés: PASS. Mind a 25 leírás teljes, nyolc nyelven. Publikáció: folyamatban.**
+**PASS — 25/25 alkalmazásrészlet elkészült nyolc nyelven, publikálva és az élő weboldalon ellenőrizve.**
 
 
 A **COMPLETE kizárólag a webes leírás helyreállítását jelenti**, nem alkalmazásimplementációs, kézi elfogadási vagy Google Play-megjelenési minősítést. A két fejlesztett appnál megvalósított működés szerepel; a többi 23 oldal világosan tervezett, még nem letölthető alkalmazást mutat be. A publikált részletoldalakból kikerültek a belső verzió-, munkafázis- és későbbi ötletblokkok.
@@ -57,6 +57,14 @@ A fejlesztés alatt álló alkalmazások megjelenését külön tulajdonosi kiad
 
 ## Publikáció
 
-A felhasználó előre engedélyezte a teljes munka végén a helyi commitot és push-t. Részleges portfólió nem került publikálásra. A teljes 25/25 × 8 helyi PASS után következik az ellenőrzött fájllista commitja, a távoli SHA ellenőrzése, a Pages-build és az élő tartalom ellenőrzése.
+A felhasználó előre engedélyezte a teljes munka végén a helyi commitot és push-t. Részleges portfólió nem került publikálásra. A teljes 25/25 × 8 helyi PASS után az ellenőrzött 72 fájl egy helyi commitban került a hivatalos webrepo `main` ágára.
 
-EXACT_CONTINUATION_POINT: `publication:stage-reviewed-scope`
+- Tartalomcommit: `2754625384f9238b693d240994ffaac4759a58e8`.
+- A helyi HEAD, követő ág és közvetlen távoli main az első push után egyezett.
+- [GitHub Pages build és deployment](https://github.com/JN86VI/jn86vi.github.io/actions/runs/38279985591): completed / success, a fenti tartalomcommitból.
+- [Élő webhely](https://jn86vi.github.io/): 25 alkalmazás × 8 nyelv × 3 szélesség = 600 aktuális részletállapot PASS; az UC-státusz/főoldal további 24 állapota PASS; billentyűzetes nyitás, nyelvmegőrzés, HTTP/hivatkozások és túlcsordulás ellenőrizve. A 32 publikált tartalomfájl és a 25 változatlan privacy oldal HTTP 200, SHA-256 szerint pontosan egyezik a helyi példánnyal.
+- Az élő bizonyítékok külön lezárási commitja csak ennek a feladatnak a jelentéseit és ellenőrzési adatait tartalmazza. A megjelenített webes tartalmat nem változtatja. A commit a jelentést tartalmazó Git-előzményben azonosítható; végleges SHA-ja a feladat záró válaszában szerepel.
+
+Élő bizonyítékok: `live-validation-summary.json`, `live-content-validation.json`, `live-uc-status-validation.json` és a `live/` könyvtár 25 alkalmazásonkénti jelentése. A Git- és buildbizonylat a `publication.json` fájlban található. A push az aktív, már meglévő JN86VI SSH-kulccsal történt; a repository beállításai nem változtak. A fő JN86-forrásrepo ebben a munkában kizárólag olvasási forrás maradt.
+
+EXACT_CONTINUATION_POINT: `COMPLETE_25_APPS_8_LANGUAGES_PUBLISHED`
