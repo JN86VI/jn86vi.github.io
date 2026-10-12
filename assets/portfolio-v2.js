@@ -56,7 +56,8 @@ const portfolioApps = [
         "summary": "77 conversioni e calcolatori offline, con preferiti e cronologia dei calcoli."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "development"
   },
   {
     "id": "ott-e",
@@ -89,7 +90,8 @@ const portfolioApps = [
         "summary": "Gioco touch offline per gatti, con sette prede in movimento e durata regolabile."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "development"
   },
   {
     "id": "age-date-toolkit",
@@ -122,7 +124,8 @@ const portfolioApps = [
         "summary": "Calcola l’età esatta, confronta le date, conta i giorni agli anniversari e salva le date."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "stopwatch-multi-timer",
@@ -155,7 +158,8 @@ const portfolioApps = [
         "summary": "Con il cronometro puoi misurare il tempo di un giro di corsa. In cucina puoi impostare due timer per la pasta e il sugo e vedere quanto manca per ciascuno."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "fraction-calculator",
@@ -188,7 +192,8 @@ const portfolioApps = [
         "summary": "Se vuoi preparare metà dose di un dolce, puoi fare i conti direttamente con le frazioni della ricetta. Puoi anche seguire i passaggi per capire come si arriva al risultato."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "last-done",
@@ -221,7 +226,8 @@ const portfolioApps = [
         "summary": "Quando hai cambiato il filtro dell’acqua o annaffiato le piante l’ultima volta? Annota le faccende ricorrenti per vedere quanto tempo è passato e quando sarà ora di rifarle."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "material-calculator",
@@ -254,7 +260,8 @@ const portfolioApps = [
         "summary": "Dalle misure della stanza puoi stimare quanta vernice o quante piastrelle servono. La stima ti aiuta a preparare la lista della spesa prima di andare in negozio."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "bubble-level-inclinometer",
@@ -287,7 +294,8 @@ const portfolioApps = [
         "summary": "Con il telefono puoi verificare se una mensola è in piano o un palo è a piombo. Su una superficie inclinata puoi anche leggere l’angolo di pendenza."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "ruler-protractor",
@@ -320,7 +328,8 @@ const portfolioApps = [
         "summary": "Misura una vite o un altro piccolo oggetto con il righello sullo schermo. Per un disegno o un lavoretto puoi usare il telefono anche come goniometro."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "sound-meter",
@@ -353,7 +362,8 @@ const portfolioApps = [
         "summary": "Quanto diminuisce il rumore in una stanza quando chiudi la finestra? Con il microfono del telefono puoi stimare il livello sonoro e vedere come cambia nel tempo."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "compass-altimeter",
@@ -386,7 +396,8 @@ const portfolioApps = [
         "summary": "Durante un’escursione puoi usare il telefono come bussola per orientarti a un bivio. Lungo il sentiero puoi anche controllare a che altitudine ti trovi."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "gps-speedometer",
@@ -419,7 +430,8 @@ const portfolioApps = [
         "summary": "In bici o in treno puoi vedere a che velocità viaggi e quanta strada hai fatto. Il GPS del telefono ti permette di controllare l’andatura anche senza un tachimetro davanti."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "device-info-diagnostics",
@@ -452,7 +464,8 @@ const portfolioApps = [
         "summary": "Scopri quali componenti ci sono nel tuo telefono Android. Se lo schermo o un sensore si comporta in modo insolito, puoi fare una semplice prova per vedere come risponde."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "image-resizer-compressor",
@@ -485,7 +498,8 @@ const portfolioApps = [
         "summary": "Se una foto è troppo pesante da inviare, puoi crearne una copia più leggera sul telefono. Nell’anteprima puoi controllare se i dettagli importanti si distinguono ancora."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "voice-recorder",
@@ -518,7 +532,8 @@ const portfolioApps = [
         "summary": "Registra un’idea al volo o un’intervista più lunga. Puoi dare un nome alle registrazioni per ritrovarle e riascoltarle facilmente."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "tuner-metronome",
@@ -551,7 +566,8 @@ const portfolioApps = [
         "summary": "Prima di suonare puoi verificare se una nota del tuo strumento è crescente o calante. Per esercitarti su un passaggio difficile, il metronomo scandisce il tempo alla velocità che scegli."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "electrical-toolkit",
@@ -584,7 +600,8 @@ const portfolioApps = [
         "summary": "Per i tuoi progetti di elettronica puoi fare calcoli con tensione, corrente e resistenza di un circuito. Puoi anche risalire al valore di un resistore dalle bande colorate sul componente."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "ham-tools",
@@ -617,7 +634,8 @@ const portfolioApps = [
         "summary": "Prima di un collegamento radioamatoriale puoi trovare la lunghezza d’onda corrispondente alla tua frequenza. Dalla posizione delle due stazioni puoi anche ricavare distanza e direzione del corrispondente."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "mini-games",
@@ -650,7 +668,8 @@ const portfolioApps = [
         "summary": "Durante una breve pausa puoi risolvere un sudoku o scoprire qualche casella a campo minato. La raccolta di giochi classici funziona anche senza connessione."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "readystock",
@@ -683,7 +702,8 @@ const portfolioApps = [
         "summary": "Prima di fare acquisti puoi controllare cosa resta in dispensa o in officina. Anche senza connessione puoi vedere dove hai messo un articolo e cosa sta per finire."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "workout-training",
@@ -716,7 +736,8 @@ const portfolioApps = [
         "summary": "Segui un programma di allenamento e tieni un diario degli esercizi svolti. Alla sessione successiva puoi rivedere l’ultimo allenamento e seguire i tuoi progressi nel tempo."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "meal-planner",
@@ -749,7 +770,8 @@ const portfolioApps = [
         "summary": "Cosa cucinare con quello che hai già in frigo? Trova idee per usare gli ingredienti che hai in casa o gli avanzi di ieri e organizza i pasti della settimana."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "work-manager",
@@ -782,7 +804,8 @@ const portfolioApps = [
         "summary": "Se segui più clienti, puoi tenere insieme le attività e la scadenza di ogni incarico. Prima della prossima visita puoi vedere cosa resta da fare e quanto tempo hai già dedicato al lavoro."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "lottery-filter",
@@ -815,7 +838,8 @@ const portfolioApps = [
         "summary": "Chi ha compiuto 18 anni può comporre combinazioni di numeri secondo le proprie preferenze e confrontarle con le estrazioni passate. Il risultato di ogni estrazione dipende dal caso."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   },
   {
     "id": "dialer",
@@ -848,7 +872,8 @@ const portfolioApps = [
         "summary": "Fai e ricevi chiamate da un’unica app sul tuo telefono Android. Puoi richiamare un numero dalla cronologia e tenere tra i preferiti le persone che chiami spesso."
       }
     },
-    "playUrl": null
+    "playUrl": null,
+    "productStage": "planned"
   }
 ];
 

@@ -1,0 +1,491 @@
+{
+  "locales": [
+    "en",
+    "hu",
+    "de",
+    "es",
+    "fr",
+    "pt-BR",
+    "pl",
+    "it"
+  ],
+  "apps": [
+    {
+      "id": "unit-converter",
+      "name": "Unit Converter",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/unit-converter.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/unit-converter.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": true,
+      "play_url": null
+    },
+    {
+      "id": "ott-e",
+      "name": "Ott e!",
+      "public_status": "soon",
+      "detail_url": "https://jn86vi.github.io/apps/ott-e.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/ott-e.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": true,
+      "play_url": null
+    },
+    {
+      "id": "age-date-toolkit",
+      "name": "Age & Date Toolkit",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/age-date-toolkit.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/age-date-toolkit.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "stopwatch-multi-timer",
+      "name": "Stopwatch & Multi Timer",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/stopwatch-multi-timer.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/stopwatch-multi-timer.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "fraction-calculator",
+      "name": "Fraction Calculator",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/fraction-calculator.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/fraction-calculator.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "last-done",
+      "name": "Last Done",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/last-done.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/last-done.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "material-calculator",
+      "name": "Material Calculator",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/material-calculator.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/material-calculator.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "bubble-level-inclinometer",
+      "name": "Bubble Level & Inclinometer",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/bubble-level-inclinometer.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/bubble-level-inclinometer.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "ruler-protractor",
+      "name": "Ruler & Protractor",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/ruler-protractor.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/ruler-protractor.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "sound-meter",
+      "name": "Sound Meter",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/sound-meter.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/sound-meter.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "compass-altimeter",
+      "name": "Compass & Altimeter",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/compass-altimeter.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/compass-altimeter.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "gps-speedometer",
+      "name": "GPS Speedometer",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/gps-speedometer.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/gps-speedometer.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "device-info-diagnostics",
+      "name": "Device Info & Diagnostics",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/device-info-diagnostics.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/device-info-diagnostics.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "image-resizer-compressor",
+      "name": "Image Resizer & Compressor",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/image-resizer-compressor.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/image-resizer-compressor.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "voice-recorder",
+      "name": "Voice Recorder",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/voice-recorder.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/voice-recorder.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "tuner-metronome",
+      "name": "Tuner & Metronome",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/tuner-metronome.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/tuner-metronome.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "electrical-toolkit",
+      "name": "Electrical Toolkit",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/electrical-toolkit.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/electrical-toolkit.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "ham-tools",
+      "name": "Ham Tools / Radio RF Toolkit",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/ham-tools.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/ham-tools.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "mini-games",
+      "name": "Mini Games",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/mini-games.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/mini-games.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "readystock",
+      "name": "Inventory / ReadyStock",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/readystock.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/readystock.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "workout-training",
+      "name": "Workout / Training",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/workout-training.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/workout-training.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "meal-planner",
+      "name": "Meal Planner — „Mit főzzek?”",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/meal-planner.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/meal-planner.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "work-manager",
+      "name": "Work Manager",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/work-manager.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/work-manager.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "lottery-filter",
+      "name": "Lottery Filter",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/lottery-filter.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/lottery-filter.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    },
+    {
+      "id": "dialer",
+      "name": "Dialer",
+      "public_status": "creating",
+      "detail_url": "https://jn86vi.github.io/apps/dialer.html",
+      "privacy_url": "https://jn86vi.github.io/privacy/dialer.html",
+      "detail_locales_before": [
+        "en",
+        "hu",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "pl",
+        "it"
+      ],
+      "privacy_exists_before": false,
+      "play_url": null
+    }
+  ],
+  "catalog_count": 25,
+  "public_releases": 0
+}
