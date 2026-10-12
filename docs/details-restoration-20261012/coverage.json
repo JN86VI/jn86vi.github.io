@@ -1,0 +1,320 @@
+{
+  "unit-converter": [
+    {
+      "web_anchor": "uc-feature-length"
+    },
+    {
+      "web_anchor": "uc-feature-mass"
+    },
+    {
+      "web_anchor": "uc-feature-area"
+    },
+    {
+      "web_anchor": "uc-feature-volume"
+    },
+    {
+      "web_anchor": "uc-feature-speed"
+    },
+    {
+      "web_anchor": "uc-feature-temperature"
+    },
+    {
+      "web_anchor": "uc-feature-time"
+    },
+    {
+      "web_anchor": "uc-feature-fuel-consumption"
+    },
+    {
+      "web_anchor": "uc-feature-plane-angle"
+    },
+    {
+      "web_anchor": "uc-feature-pressure"
+    },
+    {
+      "web_anchor": "uc-feature-force"
+    },
+    {
+      "web_anchor": "uc-feature-torque"
+    },
+    {
+      "web_anchor": "uc-feature-frequency"
+    },
+    {
+      "web_anchor": "uc-feature-mass-density"
+    },
+    {
+      "web_anchor": "uc-feature-specific-volume"
+    },
+    {
+      "web_anchor": "uc-feature-mass-moment-of-inertia"
+    },
+    {
+      "web_anchor": "uc-feature-heat-capacity"
+    },
+    {
+      "web_anchor": "uc-feature-cooling-capacity"
+    },
+    {
+      "web_anchor": "uc-feature-angular-velocity"
+    },
+    {
+      "web_anchor": "uc-feature-angular-acceleration"
+    },
+    {
+      "web_anchor": "uc-calc-001"
+    },
+    {
+      "web_anchor": "uc-feature-electric-potential"
+    },
+    {
+      "web_anchor": "uc-feature-electric-current"
+    },
+    {
+      "web_anchor": "uc-feature-resistance"
+    },
+    {
+      "web_anchor": "uc-feature-conductance"
+    },
+    {
+      "web_anchor": "uc-feature-capacitance"
+    },
+    {
+      "web_anchor": "uc-feature-inductance"
+    },
+    {
+      "web_anchor": "uc-feature-power"
+    },
+    {
+      "web_anchor": "uc-feature-energy"
+    },
+    {
+      "web_anchor": "uc-feature-electrical-resistivity"
+    },
+    {
+      "web_anchor": "uc-feature-electrical-conductivity"
+    },
+    {
+      "web_anchor": "uc-feature-electric-charge"
+    },
+    {
+      "web_anchor": "uc-feature-current-density"
+    },
+    {
+      "web_anchor": "uc-feature-linear-charge-density"
+    },
+    {
+      "web_anchor": "uc-feature-surface-charge-density"
+    },
+    {
+      "web_anchor": "uc-feature-volume-charge-density"
+    },
+    {
+      "web_anchor": "uc-feature-electric-field-strength"
+    },
+    {
+      "web_anchor": "uc-feature-permittivity"
+    },
+    {
+      "web_anchor": "uc-calc-004"
+    },
+    {
+      "web_anchor": "uc-feature-dynamic-viscosity"
+    },
+    {
+      "web_anchor": "uc-feature-kinematic-viscosity"
+    },
+    {
+      "web_anchor": "uc-feature-volume-flow-rate"
+    },
+    {
+      "web_anchor": "uc-feature-amount-concentration"
+    },
+    {
+      "web_anchor": "uc-feature-mass-concentration"
+    },
+    {
+      "web_anchor": "uc-feature-dimensionless-ratio"
+    },
+    {
+      "web_anchor": "uc-feature-intrinsic-permeability"
+    },
+    {
+      "web_anchor": "uc-feature-surface-tension"
+    },
+    {
+      "web_anchor": "uc-feature-water-hardness"
+    },
+    {
+      "web_anchor": "uc-calc-003"
+    },
+    {
+      "web_anchor": "uc-calc-006"
+    },
+    {
+      "web_anchor": "uc-feature-specific-heat-capacity"
+    },
+    {
+      "web_anchor": "uc-feature-heat-flux-density"
+    },
+    {
+      "web_anchor": "uc-feature-thermal-conductivity"
+    },
+    {
+      "web_anchor": "uc-feature-heat-transfer-coefficient"
+    },
+    {
+      "web_anchor": "uc-feature-luminous-intensity"
+    },
+    {
+      "web_anchor": "uc-feature-illuminance"
+    },
+    {
+      "web_anchor": "uc-feature-luminance"
+    },
+    {
+      "web_anchor": "uc-calc-005"
+    },
+    {
+      "web_anchor": "uc-feature-magnetic-flux-density"
+    },
+    {
+      "web_anchor": "uc-feature-magnetic-field-strength"
+    },
+    {
+      "web_anchor": "uc-feature-magnetic-flux"
+    },
+    {
+      "web_anchor": "uc-feature-magnetic-permeability"
+    },
+    {
+      "web_anchor": "uc-feature-data-amount"
+    },
+    {
+      "web_anchor": "uc-feature-data-rate"
+    },
+    {
+      "web_anchor": "uc-feature-pixel-count"
+    },
+    {
+      "web_anchor": "uc-calc-002"
+    },
+    {
+      "web_anchor": "uc-util-001"
+    },
+    {
+      "web_anchor": "uc-feature-absorbed-dose"
+    },
+    {
+      "web_anchor": "uc-feature-radionuclide-activity"
+    },
+    {
+      "web_anchor": "uc-feature-radiation-exposure"
+    },
+    {
+      "web_anchor": "uc-feature-dose-equivalent"
+    },
+    {
+      "web_anchor": "uc-feature-astronomical-distance"
+    },
+    {
+      "web_anchor": "uc-feature-astronomical-mass"
+    },
+    {
+      "web_anchor": "uc-feature-luminosity"
+    },
+    {
+      "web_anchor": "uc-feature-shoe-size"
+    },
+    {
+      "web_anchor": "uc-feature-women-clothing-size"
+    },
+    {
+      "web_anchor": "uc-feature-men-clothing-size"
+    },
+    {
+      "web_anchor": "uc-use"
+    },
+    {
+      "web_anchor": "uc-search"
+    },
+    {
+      "web_anchor": "uc-favorites"
+    },
+    {
+      "web_anchor": "uc-history"
+    },
+    {
+      "web_anchor": "uc-copy"
+    },
+    {
+      "web_anchor": "uc-mini"
+    },
+    {
+      "web_anchor": "uc-settings"
+    },
+    {
+      "web_anchor": "uc-offline"
+    },
+    {
+      "web_anchor": "uc-money"
+    }
+  ],
+  "ott-e": [
+    {
+      "web_anchor": "ott-start"
+    },
+    {
+      "web_anchor": "ott-prey-one"
+    },
+    {
+      "web_anchor": "ott-prey-two"
+    },
+    {
+      "web_anchor": "ott-touches"
+    },
+    {
+      "web_anchor": "ott-sound"
+    },
+    {
+      "web_anchor": "ott-time"
+    },
+    {
+      "web_anchor": "ott-owner"
+    },
+    {
+      "web_anchor": "ott-interruptions"
+    },
+    {
+      "web_anchor": "ott-offline"
+    }
+  ],
+  "age-date-toolkit": [
+    {
+      "web_anchor": "adt-age"
+    },
+    {
+      "web_anchor": "adt-difference"
+    },
+    {
+      "web_anchor": "adt-add"
+    },
+    {
+      "web_anchor": "adt-anniversary"
+    },
+    {
+      "web_anchor": "adt-info"
+    },
+    {
+      "web_anchor": "adt-save"
+    },
+    {
+      "web_anchor": "age-date-toolkit-offline"
+    },
+    {
+      "web_anchor": "age-date-toolkit-settings"
+    },
+    {
+      "web_anchor": "age-date-toolkit-ads"
+    }
+  ]
+}
