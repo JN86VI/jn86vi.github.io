@@ -1,5 +1,5 @@
 // Public app presentations from the current canonical JN86 AppSpecs.
-// Public status policy: owner requests, 2026-10-06 and UC update 2026-10-12.
+// Public status policy: owner requests, 2026-10-06, UC 2026-10-12 and Ott e! production 2026-11-02.
 const APP_STATUSES = Object.freeze(['creating', 'soon', 'released']);
 
 // URL shape is checked here. Public production availability must be verified
@@ -62,35 +62,91 @@ const portfolioApps = [
   {
     "id": "ott-e",
     "name": "Ott e!",
-    "status": "soon",
+    "status": "released",
     "icon": "assets/ic_otte_master_1024_reference.png",
     "copy": {
       "en": {
-        "summary": "An offline touch game for cats with seven moving prey species and timed sessions."
+        "summary": "An offline touch game for cats with seven moving prey species and timed sessions.",
+        "overview": "A moving prey appears one at a time for the cat to chase and tap. Each species moves differently and reacts to successful touches. Choose playtime and prey before starting; settings stay hidden while the cat plays.",
+        "features": [
+          "Fly, mosquito, ladybird, beetle, cockroach, grasshopper and spider.",
+          "Choose 1, 3, 5, 10, 15 or 20 minutes, plus prey, sound and vibration.",
+          "Full-screen play on tablets and phones.",
+          "Offline, ad-free play without an account."
+        ]
       },
       "hu": {
-        "summary": "Offline érintős játék macskáknak hét mozgó zsákmányfajjal és állítható játékidővel."
+        "summary": "Offline érintős játék macskáknak hét mozgó zsákmányfajjal és állítható játékidővel.",
+        "overview": "A képernyőn egyszerre egy mozgó zsákmány jelenik meg, amelyet a macska követhet és megérinthet. Minden faj másként mozog, és reagál a sikeres érintésre. Indítás előtt választhatsz játékidőt és zsákmányokat; játék közben a beállítások rejtve maradnak.",
+        "features": [
+          "Légy, szúnyog, katica, bogár, csótány, szöcske és pók.",
+          "1, 3, 5, 10, 15 vagy 20 perc; választható zsákmány, hang és rezgés.",
+          "Teljes képernyős játék tableten és telefonon.",
+          "Offline, reklámmentes játék fiók nélkül."
+        ]
       },
       "de": {
-        "summary": "Offline-Touchspiel für Katzen mit sieben beweglichen Beutearten und wählbarer Spieldauer."
+        "summary": "Offline-Touchspiel für Katzen mit sieben beweglichen Beutearten und wählbarer Spieldauer.",
+        "overview": "Jeweils eine bewegte Beute lädt die Katze zum Verfolgen und Antippen ein. Jede Art bewegt sich anders und reagiert auf erfolgreiche Berührungen. Spieldauer und Beute werden vor dem Start gewählt; die Einstellungen bleiben während des Spiels verborgen.",
+        "features": [
+          "Fliege, Mücke, Marienkäfer, Käfer, Schabe, Heuschrecke und Spinne.",
+          "1, 3, 5, 10, 15 oder 20 Minuten; Beute, Ton und Vibration wählen.",
+          "Vollbildspiel auf Tablets und Smartphones.",
+          "Offline und werbefrei, ohne Benutzerkonto."
+        ]
       },
       "es": {
-        "summary": "Juego táctil sin conexión para gatos, con siete presas en movimiento y duración ajustable."
+        "summary": "Juego táctil sin conexión para gatos, con siete presas en movimiento y duración ajustable.",
+        "overview": "Una presa en movimiento aparece cada vez para que el gato la persiga y toque. Cada especie se mueve de forma distinta y reacciona a los toques acertados. Elige duración y presas antes de empezar; los ajustes quedan ocultos durante el juego.",
+        "features": [
+          "Mosca, mosquito, mariquita, escarabajo, cucaracha, saltamontes y araña.",
+          "Elige 1, 3, 5, 10, 15 o 20 minutos, además de presas, sonido y vibración.",
+          "Juego a pantalla completa en tabletas y teléfonos.",
+          "Sin conexión, sin anuncios y sin cuenta."
+        ]
       },
       "fr": {
-        "summary": "Jeu tactile hors ligne pour chats, avec sept proies mobiles et une durée réglable."
+        "summary": "Jeu tactile hors ligne pour chats, avec sept proies mobiles et une durée réglable.",
+        "overview": "Une seule proie en mouvement apparaît à la fois pour que le chat la poursuive et la touche. Chaque espèce bouge différemment et réagit aux touches réussies. Choisissez durée et proies avant de commencer ; les réglages restent cachés pendant le jeu.",
+        "features": [
+          "Mouche, moustique, coccinelle, coléoptère, cafard, sauterelle et araignée.",
+          "Choix de 1, 3, 5, 10, 15 ou 20 minutes, des proies, du son et des vibrations.",
+          "Jeu en plein écran sur tablette et téléphone.",
+          "Hors ligne, sans publicité et sans compte."
+        ]
       },
       "pt-BR": {
-        "summary": "Jogo de toque offline para gatos, com sete presas em movimento e duração ajustável."
+        "summary": "Jogo de toque offline para gatos, com sete presas em movimento e duração ajustável.",
+        "overview": "Uma presa em movimento aparece por vez para o gato perseguir e tocar. Cada espécie se move de um jeito e reage aos toques certeiros. Escolha duração e presas antes de começar; as configurações ficam ocultas durante a brincadeira.",
+        "features": [
+          "Mosca, mosquito, joaninha, besouro, barata, gafanhoto e aranha.",
+          "Escolha 1, 3, 5, 10, 15 ou 20 minutos, presas, som e vibração.",
+          "Jogo em tela cheia em tablets e celulares.",
+          "Offline, sem anúncios e sem conta."
+        ]
       },
       "pl": {
-        "summary": "Dotykowa gra offline dla kotów z siedmioma ruchomymi zdobyczami i ustawianym czasem zabawy."
+        "summary": "Dotykowa gra offline dla kotów z siedmioma ruchomymi zdobyczami i ustawianym czasem zabawy.",
+        "overview": "Na ekranie pojawia się jedna ruchoma zdobycz, którą kot może śledzić i dotykać. Każdy gatunek porusza się inaczej i reaguje na trafne dotknięcia. Wybierz czas i zdobycze przed startem; ustawienia pozostają ukryte podczas gry.",
+        "features": [
+          "Mucha, komar, biedronka, chrząszcz, karaluch, konik polny i pająk.",
+          "Wybór 1, 3, 5, 10, 15 lub 20 minut, zdobyczy, dźwięku i wibracji.",
+          "Gra na pełnym ekranie tabletu i telefonu.",
+          "Offline, bez reklam i bez konta."
+        ]
       },
       "it": {
-        "summary": "Gioco touch offline per gatti, con sette prede in movimento e durata regolabile."
+        "summary": "Gioco touch offline per gatti, con sette prede in movimento e durata regolabile.",
+        "overview": "Una preda in movimento compare alla volta perché il gatto possa seguirla e toccarla. Ogni specie si muove diversamente e reagisce ai tocchi riusciti. Scegli durata e prede prima di iniziare; le impostazioni restano nascoste durante il gioco.",
+        "features": [
+          "Mosca, zanzara, coccinella, coleottero, scarafaggio, cavalletta e ragno.",
+          "Scegli 1, 3, 5, 10, 15 o 20 minuti, prede, suono e vibrazione.",
+          "Gioco a schermo intero su tablet e telefoni.",
+          "Offline, senza pubblicità e senza account."
+        ]
       }
     },
-    "playUrl": null,
+    "playUrl": "https://play.google.com/store/apps/details?id=hu.jn86.otte",
     "productStage": "development"
   },
   {
