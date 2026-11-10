@@ -1,5 +1,5 @@
 // Public app presentations from the current canonical JN86 AppSpecs.
-// Public status policy: owner requests, 2026-10-06, UC 2026-10-12 and Ott e! production 2026-11-02.
+// Public status policy: owner requests; Ott e! production 2026-11-02, Unit Converter production 2026-11-10.
 const APP_STATUSES = Object.freeze(['creating', 'soon', 'released']);
 
 // URL shape is checked here. Public production availability must be verified
@@ -28,35 +28,91 @@ const portfolioApps = [
   {
     "id": "unit-converter",
     "name": "Unit Converter",
-    "status": "soon",
+    "status": "released",
     "icon": "assets/ic_unit_converter_512.png?v=18199c16b800",
     "copy": {
       "en": {
-        "summary": "77 offline unit conversions and calculators, with favorites and calculation history."
+        "summary": "77 offline unit conversions and calculators, with favorites and calculation history.",
+        "overview": "Use Unit Converter when a recipe, measurement or technical task uses unfamiliar units. Enter a value once to see related results. Useful calculators cover density, data-transfer time, dilution, energy costs, lighting and concentration.",
+        "features": [
+          "Length, temperature, mass, speed and more.",
+          "Several conversion results from one value.",
+          "Search, reorder favorites, see 10 recent tools and reopen up to 50 calculations.",
+          "Offline calculations without an account."
+        ]
       },
       "hu": {
-        "summary": "77 offline mértékegység-átváltó és kalkulátor, kedvencekkel és számítási előzményekkel."
+        "summary": "77 offline mértékegység-átváltó és kalkulátor, kedvencekkel és számítási előzményekkel.",
+        "overview": "A Unit Converter akkor segít, ha egy receptben, mérésnél vagy műszaki feladatban más mértékegységgel találkozol. Egy érték megadásából több kapcsolódó eredményt láthatsz. Sűrűséghez, adatátviteli időhöz, hígításhoz, energiaköltséghez, világításhoz és koncentrációhoz is ad kalkulátort.",
+        "features": [
+          "Hossz, hőmérséklet, tömeg, sebesség és további egységek.",
+          "Egy értékből több átváltási eredmény.",
+          "Keresés, átrendezhető kedvencek, 10 friss eszköz és legfeljebb 50 visszatölthető számítás.",
+          "Offline számítások fiók nélkül."
+        ]
       },
       "de": {
-        "summary": "77 Offline-Umrechnungen und Rechner mit Favoriten und Berechnungsverlauf."
+        "summary": "77 Offline-Umrechnungen und Rechner mit Favoriten und Berechnungsverlauf.",
+        "overview": "Unit Converter hilft bei ungewohnten Einheiten in Rezepten, Messungen und technischen Aufgaben. Eine Eingabe liefert mehrere passende Ergebnisse. Rechner unterstützen Dichte, Datenübertragungszeit, Verdünnung, Energiekosten, Beleuchtung und Konzentration.",
+        "features": [
+          "Länge, Temperatur, Masse, Geschwindigkeit und mehr.",
+          "Mehrere Umrechnungsergebnisse aus einem Wert.",
+          "Suche, sortierbare Favoriten, 10 zuletzt genutzte Funktionen und bis zu 50 abrufbare Berechnungen.",
+          "Offline rechnen ohne Benutzerkonto."
+        ]
       },
       "es": {
-        "summary": "77 conversiones y calculadoras sin conexión, con favoritos e historial de cálculos."
+        "summary": "77 conversiones y calculadoras sin conexión, con favoritos e historial de cálculos.",
+        "overview": "Unit Converter ayuda cuando una receta, medida o tarea técnica utiliza unidades poco familiares. Introduce un valor para ver varios resultados relacionados. Incluye calculadoras de densidad, tiempo de transferencia de datos, dilución, coste energético, iluminación y concentración.",
+        "features": [
+          "Longitud, temperatura, masa, velocidad y más.",
+          "Varios resultados de conversión a partir de un valor.",
+          "Búsqueda, favoritos ordenables, 10 herramientas recientes y hasta 50 cálculos recuperables.",
+          "Cálculos sin conexión y sin cuenta."
+        ]
       },
       "fr": {
-        "summary": "77 conversions et calculateurs hors ligne, avec favoris et historique des calculs."
+        "summary": "77 conversions et calculateurs hors ligne, avec favoris et historique des calculs.",
+        "overview": "Unit Converter aide lorsqu’une recette, une mesure ou une tâche technique utilise des unités inhabituelles. Une seule valeur donne plusieurs résultats associés. Des calculateurs couvrent densité, durée de transfert, dilution, coût de l’énergie, éclairage et concentration.",
+        "features": [
+          "Longueur, température, masse, vitesse et plus encore.",
+          "Plusieurs conversions à partir d’une seule valeur.",
+          "Recherche, favoris réorganisables, 10 outils récents et jusqu’à 50 calculs à rouvrir.",
+          "Calculs hors ligne, sans compte."
+        ]
       },
       "pt-BR": {
-        "summary": "77 conversões e calculadoras offline, com favoritos e histórico de cálculos."
+        "summary": "77 conversões e calculadoras offline, com favoritos e histórico de cálculos.",
+        "overview": "Unit Converter ajuda quando uma receita, medida ou tarefa técnica usa unidades pouco familiares. Digite um valor para ver vários resultados relacionados. Há calculadoras de densidade, tempo de transferência de dados, diluição, custo de energia, iluminação e concentração.",
+        "features": [
+          "Comprimento, temperatura, massa, velocidade e mais.",
+          "Vários resultados de conversão a partir de um valor.",
+          "Busca, favoritos reordenáveis, 10 ferramentas recentes e até 50 cálculos para reabrir.",
+          "Cálculos offline sem conta."
+        ]
       },
       "pl": {
-        "summary": "77 przeliczeń i kalkulatorów offline z ulubionymi i historią obliczeń."
+        "summary": "77 przeliczeń i kalkulatorów offline z ulubionymi i historią obliczeń.",
+        "overview": "Unit Converter pomaga przy nieznanych jednostkach w przepisach, pomiarach i zadaniach technicznych. Jedna wartość daje kilka powiązanych wyników. Kalkulatory obejmują gęstość, czas przesyłania danych, rozcieńczanie, koszty energii, oświetlenie i stężenie.",
+        "features": [
+          "Długość, temperatura, masa, prędkość i inne wielkości.",
+          "Kilka wyników przeliczenia z jednej wartości.",
+          "Wyszukiwanie, układ ulubionych, 10 ostatnich narzędzi i do 50 obliczeń do ponownego otwarcia.",
+          "Obliczenia offline bez konta."
+        ]
       },
       "it": {
-        "summary": "77 conversioni e calcolatori offline, con preferiti e cronologia dei calcoli."
+        "summary": "77 conversioni e calcolatori offline, con preferiti e cronologia dei calcoli.",
+        "overview": "Unit Converter aiuta quando una ricetta, una misura o un compito tecnico usa unità poco familiari. Un solo valore mostra più risultati collegati. I calcolatori coprono densità, tempo di trasferimento dati, diluizione, costo energetico, illuminazione e concentrazione.",
+        "features": [
+          "Lunghezza, temperatura, massa, velocità e altro.",
+          "Più risultati di conversione da un solo valore.",
+          "Ricerca, preferiti riordinabili, 10 strumenti recenti e fino a 50 calcoli da riaprire.",
+          "Calcoli offline senza account."
+        ]
       }
     },
-    "playUrl": null,
+    "playUrl": "https://play.google.com/store/apps/details?id=hu.jn86.unitconverter",
     "productStage": "development"
   },
   {
