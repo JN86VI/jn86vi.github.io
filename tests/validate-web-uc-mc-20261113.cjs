@@ -91,7 +91,7 @@ for (const lang of langs) assert.deepEqual(Object.keys(mc.copy[lang]), ['summary
       await page.goto(base+'apps.html');
       for(const lang of langs) {
         await page.selectOption('#languageSelect',lang);
-        assert.equal(await page.locator('[data-app="material-calculator"] .badge').count(),0);
+        assert.deepEqual(await page.locator('[data-app="material-calculator"] .badge').allTextContents(),await page.evaluate(l=>[ui[l].status_soon,ui[l].status_dev],lang));
         assert.equal(await page.locator('[data-app="unit-converter"] .badge.released').count(),1);
       }
       await page.goto(base+'privacy/material-calculator.html');
