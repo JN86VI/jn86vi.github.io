@@ -373,7 +373,8 @@ const portfolioApps = [
       }
     },
     "playUrl": null,
-    "productStage": "planned"
+    "productStage": "planned",
+    "showDevelopmentStatus": false
   },
   {
     "id": "bubble-level-inclinometer",
