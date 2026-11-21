@@ -1,5 +1,5 @@
 // Public app presentations from the current canonical JN86 AppSpecs.
-// Public status policy: owner requests; Ott e! and Unit Converter released, FC and ADT coming soon (2026-11-10).
+// Public status policy: owner requests; Ott e! and Unit Converter released, FC, ADT and MC coming soon (2026-11-21).
 const APP_STATUSES = Object.freeze(['creating', 'soon', 'released']);
 
 // URL shape is checked here. Public production availability must be verified
@@ -344,7 +344,7 @@ const portfolioApps = [
   {
     "id": "material-calculator",
     "name": "Material Calculator",
-    "status": "creating",
+    "status": "soon",
     "icon": "assets/icons/material-calculator.png",
     "copy": {
       "en": {
@@ -373,8 +373,7 @@ const portfolioApps = [
       }
     },
     "playUrl": null,
-    "productStage": "planned",
-    "showDevelopmentStatus": false
+    "productStage": "development"
   },
   {
     "id": "bubble-level-inclinometer",
