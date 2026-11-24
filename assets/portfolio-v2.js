@@ -1,5 +1,5 @@
 // Public app presentations from the current canonical JN86 AppSpecs.
-// Public status policy: owner requests; Ott e! and Unit Converter released, FC, ADT and MC coming soon (2026-11-21).
+// Public status policy: owner requests; Ott e! and Unit Converter released, FC, ADT, MC and Mini Games coming soon (2026-11-24).
 const APP_STATUSES = Object.freeze(['creating', 'soon', 'released']);
 
 // URL shape is checked here. Public production availability must be verified
@@ -752,7 +752,7 @@ const portfolioApps = [
   {
     "id": "mini-games",
     "name": "Mini Games",
-    "status": "creating",
+    "status": "soon",
     "icon": "assets/icons/mini-games.png",
     "copy": {
       "en": {
@@ -781,7 +781,7 @@ const portfolioApps = [
       }
     },
     "playUrl": null,
-    "productStage": "planned"
+    "productStage": "development"
   },
   {
     "id": "readystock",
