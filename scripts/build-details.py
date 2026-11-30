@@ -1,6 +1,7 @@
 """Generate all public app pages from the shared portfolio and one template."""
 import html
 import json
+from functools import lru_cache
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import re
@@ -53,10 +54,12 @@ def app_data():
     return json.JSONDecoder().raw_decode(source.split('const portfolioApps = ', 1)[1])[0]
 
 
+@lru_cache(maxsize=1)
 def extended_data():
     return json.loads((ROOT / 'assets/app-pages.json').read_text())
 
 
+@lru_cache(maxsize=1)
 def detail_data():
     return json.loads((ROOT / 'assets/app-details.json').read_text())
 
@@ -253,6 +256,10 @@ def screenshot_gallery(app):
 def page(app):
     revision = {'mini-games': '?v=20261124-2', 'age-date-toolkit': '?v=20261127'}.get(app['id'], '?v=20261121')
     detail_revision = '20261127' if app.get('gallery') else '4'
+    site_revision = '9'
+    if app.get('names'):
+        revision = '?v=20261130'
+        detail_revision = site_revision = '20261130'
     detail_style = f'<link rel="stylesheet" href="../assets/app-details.css{revision}">'
     detail_scripts = f'<script src="../assets/app-details-data.js{revision}"></script>\n<script src="../assets/app-details.js{revision}"></script>'
     if app['id'] == 'unit-converter':
@@ -274,6 +281,7 @@ def page(app):
     availability = {'soon': 'Coming soon. This app is not yet available to download.',
                     'creating': 'This app is being created. The features described here are planned; it is not yet available to download.',
                     'released': 'This app has been publicly released.'}[app['status']]
+    availability = esc(copy.get('availability', availability))
     entry = extended_data()['apps'].get(app['id'])
     review_notice = closed_test_review_notice(app)
     if review_notice:
@@ -330,7 +338,7 @@ def page(app):
   </div></section>{screenshot_gallery(app)}
 </main>
 <footer><div class="wrap footer"><div><img src="../assets/JN86_Logo_Lockup_White_Transparent.png" alt="JN86" class="footer-logo"><p>Fast. Simple. Reliable.</p></div><p>© <span id="year"></span> JN86 · <span data-i18n="developer">Developer: JN86VI</span></p></div></footer>
-<script src="../assets/site.js?v=9"></script>
+<script src="../assets/site.js?v={site_revision}"></script>
 <script src="../assets/portfolio-v2.js{revision}"></script>
 <script src="../assets/mobile-menu.js?v=6"></script>
 <script src="../assets/app-detail.js?v={detail_revision}"></script>
