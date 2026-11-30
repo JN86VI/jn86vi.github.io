@@ -2,6 +2,13 @@
   const id = document.body.dataset.app || document.body.dataset.policyApp;
   const entry = appPages.apps[id];
   if (!entry) throw new Error(`Missing extended app content: ${id}`);
+  if (document.body.dataset.policyApp && !document.querySelector('link[rel~="icon"]')) {
+    const favicon = document.createElement('link');
+    favicon.rel = 'icon';
+    favicon.type = 'image/png';
+    favicon.href = document.querySelector('.brand-logo').src;
+    document.head.appendChild(favicon);
+  }
   function render(lang) {
     const text = entry.copy[lang];
     const labels = appPages.labels[lang];

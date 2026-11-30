@@ -10,13 +10,14 @@ const {spawnSync} = require('node:child_process');
 const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const locales = ['en', 'hu', 'de', 'es', 'fr', 'pt-BR', 'pl', 'it'];
+const expected = require('./fixtures/web-42.json');
 const names = ['Unit Converter','Ott e!','Age & Date Toolkit','Stopwatch & Multi Timer',
   'Fraction Calculator','Last Done','Material Calculator','Bubble Level & Inclinometer',
   'Ruler & Protractor','Sound Meter','Compass & Altimeter','GPS Speedometer',
   'Device Info & Diagnostics','Image Resizer & Compressor','Voice Recorder',
   'Tuner & Metronome','Electrical Toolkit','Ham Tools / Radio RF Toolkit','Mini Games',
   'Inventory / ReadyStock','Workout / Training','Meal Planner — „Mit főzzek?”',
-  'Work Manager','Lottery Filter','Dialer'];
+  'Work Manager','Lottery Filter','Dialer', ...expected.apps.map(app => app.names.en)];
 const jargon = /\b(?:V[12](?:\.[\w.]+)?|scope|ownership|domain owner|requirements?\s+(?:ID|document|specification)|contract|wave|W[01]|implementation|release scope)\b/i;
 const oldDate = /2027|janu(?:ary|ár|ar|ier|ary)?\s*2027/i;
 const appSource = fs.readFileSync(path.join(root, 'assets/portfolio-v2.js'), 'utf8');
@@ -27,7 +28,8 @@ const appPages = JSON.parse(fs.readFileSync(path.join(root, 'assets/app-pages.js
 assert.deepEqual(appPages.locales, locales);
 assert.deepEqual(Object.keys(appPages.apps), apps.map(a => a.id));
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'docs/w7-portfolio/catalog.json'), 'utf8'));
-assert.equal(catalog.apps.length, 25);
+assert.deepEqual(catalog.apps.map(app => app.id), expected.legacyIds, 'Historical catalog coverage');
+assert.deepEqual(apps.map(app => app.id), [...expected.legacyIds, ...expected.apps.map(app => app.slug)]);
 const inDevelopment = new Set(['unit-converter', 'ott-e', 'fraction-calculator', 'age-date-toolkit', 'material-calculator', 'mini-games']);
 for (const app of apps) {
   const entry = appPages.apps[app.id];
@@ -36,7 +38,8 @@ for (const app of apps) {
   if (entry.copy) assert.deepEqual(Object.keys(entry.copy).sort(), [...locales].sort());
   assert(fs.existsSync(path.join(root, 'privacy', `${app.id}.html`)), `${app.id}: missing privacy page`);
   for (const locale of locales) {
-    for (const key of ['workflow', 'limits', 'data', 'permissions', 'plans']) {
+    const fields = entry.privacyMode === 'preliminary' ? ['purpose'] : entry.copy ? ['data', 'permissions'] : [];
+    for (const key of fields) {
       assert(entry.copy[locale][key]?.trim().length >= 15, `${app.id}/${locale}/${key}`);
       if (locale !== 'en') assert.notEqual(entry.copy[locale][key], entry.copy.en[key]);
     }
@@ -46,7 +49,7 @@ for (const app of apps) {
   }
 }
 assert.deepEqual(apps.map(a => a.name), names);
-assert.equal(new Set(apps.map(a => a.id)).size, 25);
+assert.equal(new Set(apps.map(a => a.id)).size, 42);
 const soonApps = apps.filter(a => a.status === 'soon');
 const releasedApps = apps.filter(a => a.status === 'released');
 const showcaseOrder = ['fraction-calculator', 'material-calculator', 'mini-games'];
@@ -76,14 +79,16 @@ const counts = {all:apps.length,released:releasedApps.length,soon:soonApps.lengt
 assert.deepEqual(Object.fromEntries([...home.matchAll(/data-app-count="(\w+)">(\d+)</g)].map(m=>[m[1],+m[2]])),counts);
 const iconInventory = JSON.parse(fs.readFileSync(path.join(root,'assets/icon-inventory.json'),'utf8')).apps;
 assert.deepEqual(iconInventory.map(a=>a.app_id),apps.map(a=>a.id));
-assert.equal(new Set(iconInventory.map(a=>a.sha256)).size,25,'Each app has its own icon');
+assert.equal(new Set(iconInventory.map(a=>a.sha256)).size,42,'Each app has its own icon');
 for(const [i,record] of iconInventory.entries()) {
   assert.equal(record.name,apps[i].name);
   const iconUrl=new URL(apps[i].icon,'https://local.test/');
   assert.equal(iconUrl.origin,'https://local.test');
   assert.equal(record.web_asset,decodeURIComponent(iconUrl.pathname.slice(1)));
   if(iconUrl.searchParams.has('v'))assert.equal(iconUrl.searchParams.get('v'),record.sha256.slice(0,12));
-  assert(record.canonical_source.startsWith('Assets/Icons/') && !record.canonical_source.startsWith('Assets/Icons/Common/'));
+  const source = expected.apps.find(app => app.slug === record.app_id);
+  if (source) assert.equal(record.canonical_source, source.source_icon);
+  else assert(record.canonical_source.startsWith('Assets/Icons/') && !record.canonical_source.startsWith('Assets/Icons/Common/'));
   const data=fs.readFileSync(path.join(root,record.web_asset));
   assert.equal(crypto.createHash('sha256').update(data).digest('hex'),record.sha256,record.app_id);
   assert.equal(data.readUInt32BE(16),record.width);
@@ -154,7 +159,7 @@ for (const file of fs.readdirSync(path.join(root,'assets')).filter(f=>f.endsWith
   const syntax = spawnSync(process.execPath,['--check',path.join(root,'assets',file)],{encoding:'utf8'});
   assert.equal(syntax.status,0,syntax.stderr);
 }
-console.log(`PASS: 25 canonical icons, 200 complete translations, three statuses, Play URI guards, templates, JS syntax, ${localLinks} local links`);
+console.log(`PASS: 42 canonical icons, 336 complete translations, three statuses, Play URI guards, templates, JS syntax, ${localLinks} local links`);
 if (process.env.STATIC_ONLY === '1') process.exit(0);
 
 (async()=>{
@@ -249,8 +254,8 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert(!oldDate.test(lifecycleBody),`${route}/${lang}: obsolete date`);
           }
           if (route==='apps.html') {
-            assert.deepEqual(await page.locator('.app-card h2').allTextContents(), names);
-            assert.equal(await page.locator('.app-card .more').count(),25);
+            assert.deepEqual(await page.locator('.app-card h2').allTextContents(), apps.map(app => app.names?.[lang] || app.name));
+            assert.equal(await page.locator('.app-card .more').count(),42);
             assert.deepEqual(await page.locator('.app-card.featured h2').allTextContents(),soonApps.map(a=>a.name));
             for (const a of apps) {
               const card = page.locator(`.app-card[data-app="${a.id}"]`);
@@ -296,7 +301,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert.equal(await page.locator(`#contactPlayApps [data-app="${adt.id}"] .play-link`).getAttribute('href'),adtPlayUrl);
           }
           if (app) {
-            assert.equal(await page.locator('h1').innerText(),app.name);
+            assert.equal(await page.locator('h1').innerText(),app.names?.[lang] || app.name);
             assert.equal(await page.locator('[data-app-summary]').innerText(),app.copy[lang].summary);
             if (app.copy[lang].overview) {
               assert.equal(await page.locator('[data-app-overview]').innerText(),app.copy[lang].overview);
@@ -306,7 +311,9 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             }
             assert.equal(await page.locator('[data-app-status]').textContent(),await page.evaluate(([l,status])=>ui[l]['status_'+status],[lang,app.status]));
             assert.equal(await page.locator('[data-app-availability]').textContent(),await page.evaluate(([l,id,status])=>{
-              if (apps.find(a=>a.id===id).showDevelopmentStatus === false) return '';
+              const current = apps.find(a=>a.id===id);
+              if (current.showDevelopmentStatus === false) return '';
+              if (current.names && status === 'creating') return appDetails.labels[l].planned;
               const entry = appPages.apps[id];
               return status === 'soon' && entry.closedTesting ? appPages.labels[l].soon : ui[l][appAvailabilityKey(status)];
             },[lang,app.id,app.status]));
@@ -375,15 +382,15 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
       await page.locator('#languageSelect').selectOption(lang);
       for(const app of apps) {
         await page.locator(`.app-card[data-app="${app.id}"] .more`).click();
-        assert.equal(await page.locator('h1').innerText(),app.name);
+        assert.equal(await page.locator('h1').innerText(),app.names?.[lang] || app.name);
         assert.equal(await page.locator('html').getAttribute('lang'),lang);
         await page.locator('[data-i18n="back_apps"]').click();
-        assert.equal(await page.locator('.app-card').count(),25);
+        assert.equal(await page.locator('.app-card').count(),42);
         assert.equal(await page.locator('#languageSelect').inputValue(),lang);
       }
       await page.locator('.app-card[data-app="ott-e"] .more').click();
       await page.goBack();
-      assert.equal(await page.locator('.app-card').count(),25);
+      assert.equal(await page.locator('.app-card').count(),42);
     }
     // A later status change alone must update the featured set.
     await page.goto(new URL('index.html',base).href);
@@ -392,7 +399,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
     const expectedSoon = [...showcaseNames, enteringSoon.name];
     assert.deepEqual(await page.locator('.showcase-card strong').allTextContents(),expectedSoon);
     assert.equal(await page.locator('[data-app-count="soon"]').innerText(),String(expectedSoon.length));
-    console.log(`PASS: rendered links and 200 card/back pairs`);
+    console.log(`PASS: rendered links and ${apps.length*locales.length} card/back pairs`);
     }
     // Simulate the lifecycle only in isolated browser memory. No fixture is saved.
     let lifecycleStates=0;
@@ -442,8 +449,8 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
         await page.locator('#languageSelect').selectOption('hu');
         await page.screenshot({path:path.join(output,file+'.png'),fullPage:true});
       }
-      fs.writeFileSync(path.join(output,'validation.json'),JSON.stringify({base,apps:25,canonicalIcons:25,translations:200,states,lifecycleStates,releasedApps:releasedApps.length,localLinks,renderedLinks:renderedLinks.size,navigationPairs:lifecycleOnly?0:200,widths:lifecycleOnly?[320,1440]:[320,768,1440],errors},null,2));
+      fs.writeFileSync(path.join(output,'validation.json'),JSON.stringify({base,apps:apps.length,canonicalIcons:iconInventory.length,translations:apps.length*locales.length,states,lifecycleStates,releasedApps:releasedApps.length,localLinks,renderedLinks:renderedLinks.size,navigationPairs:lifecycleOnly?0:apps.length*locales.length,widths:lifecycleOnly?[320,1440]:[320,768,1440],errors},null,2));
     }
-    console.log(`PASS: ${states} browser states, ${lifecycleStates} lifecycle states, 25 icons, ${renderedLinks.size} rendered links, ${lifecycleOnly?0:200} card/back pairs, locale and keyboard checks`);
+    console.log(`PASS: ${states} browser states, ${lifecycleStates} lifecycle states, ${iconInventory.length} icons, ${renderedLinks.size} rendered links, ${lifecycleOnly?0:apps.length*locales.length} card/back pairs, locale and keyboard checks`);
   } finally {await browser.close();}
 })().catch(e=>{console.error(e.stack);process.exit(1);});

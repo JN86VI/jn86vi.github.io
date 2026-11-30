@@ -16,7 +16,8 @@
     stage.textContent = tr(lang, app.productStage === 'planned' ? 'status_plan' : 'status_dev');
     const availability = document.querySelector('[data-app-availability]');
     availability.hidden = app.showDevelopmentStatus === false;
-    availability.textContent = availability.hidden ? '' : copy.availability || tr(lang, appAvailabilityKey(app.status));
+    const planned = app.status === 'creating' && app.productStage === 'planned' && copy.availability;
+    availability.textContent = availability.hidden ? '' : planned || tr(lang, appAvailabilityKey(app.status));
     const play = document.querySelector('[data-app-play]');
     play.replaceChildren();
     const playUrl = getPlayUrl(app);
