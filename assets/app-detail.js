@@ -4,6 +4,8 @@
   const gallery = document.querySelector('[data-app-gallery]');
   function render(lang) {
     const copy = app.copy[lang];
+    const name = app.names ? appName(app, lang) : app.name;
+    if (app.names) document.querySelector('h1').textContent = name;
     document.querySelector('[data-app-summary]').textContent = copy.summary;
     document.querySelector('[data-app-overview]').textContent = copy.overview;
     document.querySelector('[data-app-status]').className = 'badge ' + app.status;
@@ -14,7 +16,8 @@
     stage.textContent = tr(lang, app.productStage === 'planned' ? 'status_plan' : 'status_dev');
     const availability = document.querySelector('[data-app-availability]');
     availability.hidden = app.showDevelopmentStatus === false;
-    availability.textContent = availability.hidden ? '' : tr(lang, appAvailabilityKey(app.status));
+    const planned = app.status === 'creating' && app.productStage === 'planned' && copy.availability;
+    availability.textContent = availability.hidden ? '' : planned || tr(lang, appAvailabilityKey(app.status));
     const play = document.querySelector('[data-app-play]');
     play.replaceChildren();
     const playUrl = getPlayUrl(app);
@@ -42,7 +45,7 @@
         figure.querySelector('figcaption').textContent = caption;
       });
     }
-    const title = `${app.name} — ${tr(lang, 'detail_title')} — JN86`;
+    const title = `${name} — ${tr(lang, 'detail_title')} — JN86`;
     document.title = title;
     document.querySelector('meta[name="description"]').content = copy.summary;
     document.querySelector('meta[property="og:description"]').content = copy.summary;

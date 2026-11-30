@@ -211,7 +211,7 @@ async function noOverflow(page, label) {
     assert.equal(await noScript.locator('link[rel="canonical"]').getAttribute('href'),'https://jn86vi.github.io/apps/mini-games.html');
     assert.equal(await noScript.locator('[data-app-play] a').count(),0);
     await visit(noScript,'index.html');
-    assert.deepEqual(await noScript.locator('[data-app-count]').allTextContents(),['25','3','3','19']);
+    assert.deepEqual(await noScript.locator('[data-app-count]').allTextContents(),['42','3','3','36']);
     assert.deepEqual(errors,[]);
     console.log(`PASS: ${responsiveStates} UC/MG viewport-language states, ${timingStates} route/timezone cutoff sequences, no-JS and keyboard checks, and spoiler scan`);
   } finally {
