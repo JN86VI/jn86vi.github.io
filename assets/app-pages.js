@@ -8,6 +8,21 @@
     if (!text || !labels) throw new Error(`Missing extended translation: ${id}/${lang}`);
     document.querySelectorAll('[data-detail-label]').forEach(e => { e.textContent = labels[e.dataset.detailLabel]; });
     document.querySelectorAll('[data-detail]').forEach(e => { e.textContent = text[e.dataset.detail]; });
+    if (entry.privacyMode === 'preliminary' && document.body.dataset.policyApp) {
+      const app = apps.find(a => a.id === id);
+      const name = appName(app, lang);
+      const notice = appPages.preliminaryLabels[lang];
+      document.querySelector('[data-policy-name]').textContent = name;
+      document.querySelectorAll('[data-preliminary]').forEach(e => {
+        e.textContent = notice[e.dataset.preliminary];
+      });
+      const date = document.querySelector('time');
+      date.textContent = new Intl.DateTimeFormat(lang, {dateStyle: 'long', timeZone: 'UTC'})
+        .format(new Date(date.dateTime + 'T00:00:00Z'));
+      document.title = `${name} — ${notice.title} — JN86`;
+      document.querySelector('meta[name="description"]').content = `${notice.title} — ${name}. ${text.purpose}`;
+      return;
+    }
     document.querySelectorAll('[data-policy-shared]').forEach(e => { e.textContent = labels[e.dataset.policyShared]; });
     const app = apps.find(a => a.id === id);
     const notice = text.reviewNotice || (entry.planned ? labels.plannedNotice : labels[id === 'unit-converter' ? 'internal' : 'soon']);

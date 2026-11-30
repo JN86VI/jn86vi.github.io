@@ -2,6 +2,7 @@
 import html
 import json
 from functools import lru_cache
+from datetime import date
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import re
@@ -205,11 +206,42 @@ def dedicated_privacy_page(app):
 '''
 
 
+def preliminary_privacy_page(app, entry, data):
+    esc = html.escape
+    labels = data['preliminaryLabels']['en']
+    common = data['labels']['en']
+    name = esc(app['name'])
+    purpose = esc(entry['copy']['en']['purpose'])
+    updated = date.fromisoformat(entry['updated'])
+    display_date = f'{updated:%B} {updated.day}, {updated.year}'
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B0F14">
+<meta name="description" content="{esc(labels['title'])} — {name}. {purpose}"><link rel="canonical" href="{SITE}/privacy/{app['id']}.html">
+<title>{name} — {esc(labels['title'])} — JN86</title><link rel="stylesheet" href="../assets/style.css?v=10"><link rel="stylesheet" href="../assets/pages.css?v=3"></head>
+<body data-policy-app="{app['id']}">{header()}
+<main><section class="page-hero"><div class="wrap">
+<p class="eyebrow" data-policy-name>{name}</p><h1 data-preliminary="title">{esc(labels['title'])}</h1>
+<p class="lead" data-preliminary="status">{esc(labels['status'])}</p><p data-detail="purpose">{purpose}</p>
+</div></section><section class="section"><div class="wrap">
+<p data-preliminary="final">{esc(labels['final'])}</p>
+<p><span data-preliminary="updated">{esc(labels['updated'])}</span> · <time datetime="{updated.isoformat()}">{display_date}</time></p>
+<p><span data-i18n="developer">Developer: JN86VI</span> · <a href="mailto:jn86apps@outlook.com">jn86apps@outlook.com</a></p>
+<div class="hero-actions"><a class="btn secondary" href="../apps/{app['id']}.html" data-detail-label="backDetails">{esc(common['backDetails'])}</a>
+<a class="btn secondary" href="../privacy.html" data-i18n="nav_privacy">Privacy</a><a class="btn secondary" href="../contact.html" data-i18n="nav_contact">Contact</a></div>
+</div></section></main><footer><div class="wrap footer"><p>© <span id="year"></span> JN86VI</p><p>Fast. Simple. Reliable.</p></div></footer>
+<script src="../assets/site.js?v=20261130"></script><script src="../assets/portfolio-v2.js?v=20261130"></script>
+<script src="../assets/app-pages-data.js?v=20261130"></script><script src="../assets/app-pages.js?v=20261130"></script>
+<script src="../assets/mobile-menu.js?v=6"></script></body></html>
+'''
+
+
 def privacy_page(app):
     if app['id'] in DEDICATED_PRIVACY:
         return dedicated_privacy_page(app)
     data = extended_data()
     entry = data['apps'][app['id']]
+    if entry.get('privacyMode') == 'preliminary':
+        return preliminary_privacy_page(app, entry, data)
     text = entry['copy']['en']
     labels = data['labels']['en']
     sections = [('dataTitle', 'data'), ('permissionsTitle', 'permissions')]
@@ -391,12 +423,34 @@ def released_page(apps):
 '''
 
 
+def catalog_region(filename, region, content):
+    source = (ROOT / filename).read_text()
+    start, end = f'<!-- {region}:start -->', f'<!-- {region}:end -->'
+    if source.count(start) != 1 or source.count(end) != 1:
+        raise ValueError(f'Missing or duplicate {region} markers in {filename}')
+    prefix, rest = source.split(start)
+    _, suffix = rest.split(end)
+    return prefix + start + '\n' + content + '\n' + end + suffix
+
+
+def privacy_catalog(apps, labels):
+    esc = html.escape
+    cards = []
+    for app in apps:
+        names = app.get('names')
+        attribute = f' data-localized-names="{esc(json.dumps(names, ensure_ascii=False), quote=True)}"' if names else ''
+        cards.append(f'<div class="panel"><h3{attribute}>{esc(app["name"])}</h3><a class="btn secondary" href="privacy/{app["id"]}.html" data-privacy="openPolicy">{esc(labels["openPolicy"])}</a></div>')
+    intro = f'<p data-privacy="catalogIntro">{esc(labels["catalogIntro"])}</p></div></div>'
+    return catalog_region('privacy.html', 'privacy-catalog', intro + '<div class="app-grid">\n' + '\n'.join(cards) + '\n</div>')
+
+
 def outputs():
     apps = app_data()
     if set(detail_data()['apps']) != {app['id'] for app in apps}:
         raise ValueError('Detailed descriptions must cover the entire portfolio')
     pages = {ROOT / f"apps/{app['id']}.html": page(app) for app in apps}
     data = extended_data()
+    pages[ROOT / 'privacy.html'] = privacy_catalog(apps, data['labels']['en'])
     pages[ROOT / 'assets/app-pages-data.js'] = '// Generated from app-pages.json.\nconst appPages = ' + json.dumps(data, ensure_ascii=False, indent=2) + ';\n'
     if detail_data()['apps']:
         pages[ROOT / 'assets/app-details-data.js'] = '// Generated from app-details.json.\nconst appDetails = ' + json.dumps(detail_data(), ensure_ascii=False, indent=2) + ';\n'
