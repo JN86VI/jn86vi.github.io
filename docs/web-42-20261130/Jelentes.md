@@ -9,14 +9,16 @@
 | Helyi weboldal | PASS. 42 külön katalógusrekord, 42 bemutató, 42 adatvédelmi oldal, 42 külön ikon. |
 | Korábbi 25 app | PASS. Az eredeti 25 teljes rekord egyezik. A két oldal mind a nyolc nyelvén azonos a megjelenő tartalom, a hivatkozások és az oldal leíró adatai. Összesen 97 védett fájl bájtra egyezik, köztük a régi HTML-ek, ikonok, képernyőképek és jogi források. |
 | Új címek és ikonok | A 17 ikon SHA-256 lenyomata megegyezik az elfogadott forrással. A 136 név egyezik a címjegyzékkel. Az angol és magyar címeket a tulajdonos hagyta jóvá, a többi hat nyelv a jegyzék előkészített alakját használja. |
-| Webes Git commit és push | A fejlesztői ágon, az átadás előtt. |
-| Webes főág és GitHub Pages | Közzétételre vár. |
-| Tényleges élő visszaellenőrzés | A közzététel után következik. |
+| Webes Git commit és push | PASS, a lenti commiton. |
+| Webes főág és GitHub Pages | PASS, sikeresen telepítve. |
+| Tényleges élő visszaellenőrzés | PASS. |
 | Nyitott feltételek | A végleges adatvédelmi tájékoztatók az egyes alkalmazások tényleges működése alapján készülnek a kiadásuk előtt. |
 
-A webes fejlesztői ágat még nem adtuk át. A főági egyesítés és a közzétett oldalak visszamérése következik.
+A katalógust a `c61628a61d028e1095c916ccc24f3fa7f3e201a0` commitból küldtük fel. A webes főág `43403dd0ccd9700b7d37c15c060b775397ba9daa` változatát a GitHub Pages sikeresen telepítette. [Webes PR](https://github.com/JN86VI/jn86vi.github.io/pull/8) · [GitHub Pages futás](https://github.com/JN86VI/jn86vi.github.io/actions/runs/46487515541) · [Telepítési nyugta](https://api.github.com/repos/JN86VI/jn86vi.github.io/deployments/8175051955)
 
-Az éles ellenőrzés a telepítés után végezhető el.
+A közzétett főoldal 42 / 3 / 3 / 36 értékét Chrome-ban és JavaScript nélkül is visszaolvastuk. A kiszolgált 17 bemutató, 17 előzetes tájékoztató, 17 jóváhagyott ikon, az oldaltérkép és a meglévő kiszolgálási ellenőrzőfájlok tartalma egyezett a webes forrással. Az általános élő teszt 2280 nézetet, 72 állapotpróbát és 336 oda-vissza navigációt ellenőrzött. Az élő böngészőpróba a 17 új app és privacy oldal mind a 136–136 nyelvi változatát két képernyőméreten, valamint a 25 korábbi app 400 oldal-nyelvi állapotát is végigjárta. A képek, tartalomtípusok, belső navigáció és konzol ellenőrzése sikeres. A mérés ideje (UTC) `2026-11-30T18:53:38+00:00`. [Főoldal](https://jn86vi.github.io/) · [Katalógus](https://jn86vi.github.io/apps.html) · [Adatvédelem](https://jn86vi.github.io/privacy.html) · [Oldaltérkép](https://jn86vi.github.io/sitemap.xml)
+
+Az első élő próbában a teszt még betöltés közben olvasta ki két oldal tartalmát. A Chrome mindkét oldalon a választott nyelvet mutatta, amint befejezte a betöltést. A három érintett böngészőteszt ezt az eseményt várja meg. Egy további élő futásban az alkalmazáslista átmenetileg HTTP 503 választ adott. Az ismételt teljes mérésben a lista JavaScripttel és anélkül is betöltődött. A javított tesztek helyben és a nyilvános oldalon is végigfutottak.
 
 ## Az új alkalmazások webcímei
 
