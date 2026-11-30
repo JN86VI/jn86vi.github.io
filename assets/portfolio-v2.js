@@ -1327,6 +1327,754 @@ const portfolioApps = [
     },
     "playUrl": null,
     "productStage": "planned"
+  },
+  {
+    "id": "warehouse-robot",
+    "name": "Warehouse Robot Puzzle",
+    "names": {
+      "en": "Warehouse Robot Puzzle",
+      "hu": "Raktári robot – Logikai játék",
+      "de": "Lagerroboter: Logikrätsel",
+      "es": "Robot de almacén: puzle",
+      "fr": "Robot d’entrepôt : casse-tête",
+      "pt-BR": "Robô do armazém: quebra-cabeça",
+      "pl": "Robot magazynowy: łamigłówka",
+      "it": "Robot di magazzino: rompicapo"
+    },
+    "status": "creating",
+    "icon": "assets/icons/warehouse-robot.png?v=5108db24c2a0",
+    "copy": {
+      "en": {
+        "summary": "Guide a warehouse robot as it gets broken machines to the repair bay. The conveyor belts turn the trip across the warehouse floor into a puzzle worth thinking through."
+      },
+      "hu": {
+        "summary": "Egy raktári robottal kell eljuttatnod az elromlott gépeket a javítóállomásra. A szállítószalagok között már az is fejtörő, milyen útvonalon érdemes nekivágni."
+      },
+      "de": {
+        "summary": "Steuere einen Lagerroboter, der defekte Maschinen zur Reparaturstation bringen soll. Zwischen den Förderbändern wird schon die Wahl des Weges durchs Lager zum Rätsel."
+      },
+      "es": {
+        "summary": "Guía a un robot de almacén para llevar las máquinas averiadas al puesto de reparación. Entre tantas cintas transportadoras, elegir el camino ya es un rompecabezas."
+      },
+      "fr": {
+        "summary": "Guidez un robot d’entrepôt pour amener les machines en panne au poste de réparation. Avec les tapis roulants, le choix du chemin devient un casse-tête à part entière."
+      },
+      "pt-BR": {
+        "summary": "Guie um robô pelo armazém para levar as máquinas quebradas até o posto de conserto. Entre as esteiras, descobrir por onde passar já é um quebra-cabeça."
+      },
+      "pl": {
+        "summary": "Pokieruj robotem magazynowym, który dostarcza zepsute maszyny do punktu naprawy. Wśród taśmociągów już sam wybór trasy staje się łamigłówką."
+      },
+      "it": {
+        "summary": "Guida un robot nel magazzino per portare i macchinari guasti alla postazione di riparazione. Tra i nastri trasportatori, anche la scelta del percorso diventa un rompicapo."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "rockfall-rescue",
+    "name": "Rockfall Rescue",
+    "names": {
+      "en": "Rockfall Rescue",
+      "hu": "Bányamentő",
+      "de": "Rettung im Bergwerk",
+      "es": "Rescate en la mina",
+      "fr": "Sauvetage à la mine",
+      "pt-BR": "Resgate na mina",
+      "pl": "Ratunek w kopalni",
+      "it": "Salvataggio in miniera"
+    },
+    "status": "creating",
+    "icon": "assets/icons/rockfall-rescue.png?v=3f12ca9ee0e0",
+    "copy": {
+      "en": {
+        "summary": "Dig a path through the mine to reach the trapped miners. Falling rocks make the route back to the exit as much of a puzzle as the rescue itself."
+      },
+      "hu": {
+        "summary": "Áss át a bányán, hogy eljuss a bent rekedt bányászokhoz. A lezuhanó sziklák miatt azt is végig kell gondolnod, merre juttok vissza a kijárathoz."
+      },
+      "de": {
+        "summary": "Grabe einen Weg durch die Mine zu den eingeschlossenen Bergleuten. Wegen herabfallender Felsen musst du auch gut überlegen, wie ihr wieder zum Ausgang kommt."
+      },
+      "es": {
+        "summary": "Excava un camino por la mina para llegar a los mineros atrapados. Con las rocas que caen, también tendrás que pensar cómo volver a la salida con ellos."
+      },
+      "fr": {
+        "summary": "Creusez un passage dans la mine pour rejoindre les mineurs piégés. Avec les chutes de pierres, il faut aussi réfléchir au chemin qui vous ramènera à la sortie."
+      },
+      "pt-BR": {
+        "summary": "Abra um caminho pela mina para chegar aos mineiros presos. Com as rochas que caem, também é preciso pensar em como voltar até a saída."
+      },
+      "pl": {
+        "summary": "Przekop się przez kopalnię, żeby dotrzeć do uwięzionych górników. Przez spadające skały trzeba też przemyśleć, którędy wrócicie do wyjścia."
+      },
+      "it": {
+        "summary": "Scava un passaggio nella miniera per raggiungere i minatori intrappolati. A causa dei massi che cadono devi pensare anche al percorso per tornare all’uscita."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "beach-defense",
+    "name": "Beach Defense: Survival",
+    "names": {
+      "en": "Beach Defense: Survival",
+      "hu": "Partvédelem: Túlélés",
+      "de": "Küstenverteidigung",
+      "es": "Defensa de la playa",
+      "fr": "Défense de la plage",
+      "pt-BR": "Defesa da praia",
+      "pl": "Obrona wybrzeża",
+      "it": "Difesa della spiaggia"
+    },
+    "status": "creating",
+    "icon": "assets/icons/beach-defense.png?v=91c4cdb89995",
+    "copy": {
+      "en": {
+        "summary": "Defend a fictional stretch of coast in short arcade rounds. As waves approach from the sea, you’ll need a quick eye and good timing to hold your ground."
+      },
+      "hu": {
+        "summary": "Egy képzeletbeli partszakaszt védesz rövid, árkádjellegű menetekben. Ahogy a tenger felől újabb támadók érkeznek, a gyors helyzetfelismerés és a jó időzítés számít."
+      },
+      "de": {
+        "summary": "Verteidige in kurzen Arcade-Runden einen fiktiven Küstenabschnitt. Wenn sich die nächste Angriffswelle vom Meer nähert, sind ein wachsames Auge und gutes Timing gefragt."
+      },
+      "es": {
+        "summary": "Defiende un tramo de costa ficticio en partidas cortas de estilo arcade. Cuando se acercan nuevas oleadas desde el mar, tendrás que estar atento y reaccionar a tiempo."
+      },
+      "fr": {
+        "summary": "Défendez une côte imaginaire le temps de courtes parties d’arcade. À chaque vague d’assaillants venue du large, il faut avoir l’œil et réagir au bon moment."
+      },
+      "pt-BR": {
+        "summary": "Defenda um trecho de litoral fictício em partidas curtas de fliperama. À medida que novas ondas de atacantes chegam do mar, é preciso estar atento e reagir na hora certa."
+      },
+      "pl": {
+        "summary": "Broń fikcyjnego odcinka wybrzeża w krótkich rozgrywkach zręcznościowych. Gdy od morza zbliżają się kolejne fale napastników, liczą się spostrzegawczość i wyczucie czasu."
+      },
+      "it": {
+        "summary": "Difendi un tratto di costa immaginario in brevi partite arcade. Quando dal mare arrivano nuove ondate di assalitori, servono un occhio attento e il giusto tempismo."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "package-catcher",
+    "name": "Package Catcher",
+    "names": {
+      "en": "Package Catcher",
+      "hu": "Csomagelkapó",
+      "de": "Pakete fangen",
+      "es": "Atrapa los paquetes",
+      "fr": "Attrape les colis",
+      "pt-BR": "Pegue as encomendas",
+      "pl": "Łap paczki",
+      "it": "Acchiappa i pacchi"
+    },
+    "status": "creating",
+    "icon": "assets/icons/package-catcher.png?v=08be61e41505",
+    "copy": {
+      "en": {
+        "summary": "Move your basket to catch parcels as they fall. The tricky part is spotting which ones to go for and when to let a dangerous object fall past."
+      },
+      "hu": {
+        "summary": "Kapd el kosárral a fentről potyogó csomagokat. A kihívás abban van, hogy időben észrevedd, melyikért érdemes odasietni, és melyik veszélyes tárgyat jobb elengedni."
+      },
+      "de": {
+        "summary": "Fange die herabfallenden Pakete mit deinem Korb auf. Die Herausforderung liegt darin, rechtzeitig zu erkennen, welches Paket du erwischen willst und welchen gefährlichen Gegenstand du vorbeifallen lässt."
+      },
+      "es": {
+        "summary": "Mueve la cesta para atrapar los paquetes que caen. El reto está en distinguir a tiempo cuáles recoger y cuándo dejar pasar un objeto peligroso."
+      },
+      "fr": {
+        "summary": "Déplacez votre panier pour attraper les colis qui tombent. Tout le défi consiste à repérer ceux qu’il faut récupérer et les objets dangereux qu’il vaut mieux laisser passer."
+      },
+      "pt-BR": {
+        "summary": "Mova a cesta para pegar os pacotes que caem. O desafio é perceber a tempo o que vale a pena pegar e quando é melhor deixar um objeto perigoso passar."
+      },
+      "pl": {
+        "summary": "Przesuwaj kosz, żeby łapać spadające paczki. Sztuka polega na tym, by w porę dostrzec, co warto złapać, a któremu niebezpiecznemu przedmiotowi pozwolić spaść."
+      },
+      "it": {
+        "summary": "Sposta il cesto per prendere i pacchi che cadono. La sfida è capire in tempo quali raccogliere e quando lasciare passare un oggetto pericoloso."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "paddle-vault",
+    "name": "Paddle Vault: Brick Game",
+    "names": {
+      "en": "Paddle Vault: Brick Game",
+      "hu": "Téglatörő: Ütő és labda",
+      "de": "Paddle Vault: Steine knacken",
+      "es": "Paddle Vault: Rompebloques",
+      "fr": "Paddle Vault : Casse-briques",
+      "pt-BR": "Paddle Vault: Quebra-blocos",
+      "pl": "Paddle Vault: Rozbij cegły",
+      "it": "Paddle Vault: Rompimattoni"
+    },
+    "status": "creating",
+    "icon": "assets/icons/paddle-vault.png?v=853c18a479e1",
+    "copy": {
+      "en": {
+        "summary": "Bounce the ball off your paddle to knock down a wall of bricks. When only a few bricks are left, finding the right angle is part of the fun."
+      },
+      "hu": {
+        "summary": "Az ütődről visszapattanó labdával bonthatod le a téglafalat. Amikor már csak néhány tégla marad, az a kihívás, hogy jó szögből találd el őket."
+      },
+      "de": {
+        "summary": "Lass den Ball vom Schläger abprallen, um eine Mauer aus Ziegelsteinen abzutragen. Sind nur noch einzelne Steine übrig, macht die Suche nach dem richtigen Winkel den Reiz aus."
+      },
+      "es": {
+        "summary": "Haz rebotar la pelota en la pala para derribar un muro de ladrillos. Cuando solo quedan unos pocos, parte del reto es encontrar el ángulo justo para alcanzarlos."
+      },
+      "fr": {
+        "summary": "Faites rebondir la balle sur la raquette pour démolir un mur de briques. Quand il n’en reste que quelques-unes, tout le plaisir est de trouver le bon angle pour les atteindre."
+      },
+      "pt-BR": {
+        "summary": "Rebata a bola com a raquete para derrubar a parede de tijolos. Quando sobram poucos, parte da diversão é acertar o ângulo para alcançá-los."
+      },
+      "pl": {
+        "summary": "Odbijaj piłkę paletką, by rozbić mur z cegieł. Gdy zostaje ich już tylko kilka, cała sztuka polega na znalezieniu odpowiedniego kąta odbicia."
+      },
+      "it": {
+        "summary": "Fai rimbalzare la pallina sulla racchetta per abbattere un muro di mattoni. Quando ne restano pochi, il bello è trovare l’angolazione giusta per colpirli."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "clean-and-mess",
+    "name": "Clean & Mess Up",
+    "names": {
+      "en": "Clean & Mess Up",
+      "hu": "Tisztíts és koszolj!",
+      "de": "Putzen und Kleckern",
+      "es": "Limpia y ensucia",
+      "fr": "Nettoie et salis",
+      "pt-BR": "Limpe e faça bagunça",
+      "pl": "Sprzątaj i brudź",
+      "it": "Pulisci e sporca"
+    },
+    "status": "creating",
+    "icon": "assets/icons/clean-and-mess.png?v=008b84ace24f",
+    "copy": {
+      "en": {
+        "summary": "Wash the mud off a car, or enjoy making a fresh mess on the surface you’ve just cleaned. It’s a relaxed game where you decide when the job is done."
+      },
+      "hu": {
+        "summary": "Lemoshatod a sarat egy autóról, aztán akár újra össze is koszolhatod a frissen tisztára törölt felületet. Ebben a nyugodt játékban te döntöd el, mikor vagy kész."
+      },
+      "de": {
+        "summary": "Wasch den Schlamm von einem Auto oder mach die frisch geputzte Fläche gleich wieder schmutzig. In diesem entspannten Spiel entscheidest du, wann du fertig bist."
+      },
+      "es": {
+        "summary": "Lava el barro de un coche o diviértete ensuciando otra vez la superficie que acabas de limpiar. En este juego tranquilo tú decides cuándo has terminado."
+      },
+      "fr": {
+        "summary": "Lavez la boue sur une voiture ou amusez-vous à resalir la surface que vous venez de nettoyer. Dans ce jeu tranquille, c’est vous qui décidez quand vous avez terminé."
+      },
+      "pt-BR": {
+        "summary": "Lave a lama de um carro ou se divirta sujando de novo a superfície que acabou de limpar. Neste jogo tranquilo, você decide quando terminou."
+      },
+      "pl": {
+        "summary": "Zmyj błoto z samochodu albo dla zabawy znów pobrudź świeżo wyczyszczoną powierzchnię. W tej spokojnej grze to ty decydujesz, kiedy skończyć."
+      },
+      "it": {
+        "summary": "Lava via il fango da un’auto o divertiti a sporcare di nuovo la superficie appena pulita. In questo gioco rilassante decidi tu quando hai finito."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "neon-kaleidoscope",
+    "name": "Neon Kaleidoscope Drawing",
+    "names": {
+      "en": "Neon Kaleidoscope Drawing",
+      "hu": "Neon kaleidoszkóp",
+      "de": "Neon-Kaleidoskop zeichnen",
+      "es": "Dibujo con caleidoscopio neón",
+      "fr": "Dessin au kaléidoscope néon",
+      "pt-BR": "Desenho com caleidoscópio neon",
+      "pl": "Neonowy kalejdoskop",
+      "it": "Disegna col caleidoscopio neon"
+    },
+    "status": "creating",
+    "icon": "assets/icons/neon-kaleidoscope.png?v=47fa8d168d10",
+    "copy": {
+      "en": {
+        "summary": "Draw a line with your finger and watch it repeat around the centre like light in a kaleidoscope. Try a different curve or colour and see what pattern takes shape."
+      },
+      "hu": {
+        "summary": "Húzz egy vonalat az ujjaddal, és nézd, ahogy a fényrajz kaleidoszkópmintává alakul. Egy másik ívvel vagy színnel egészen más mintát rajzolhatsz."
+      },
+      "de": {
+        "summary": "Zieh mit dem Finger eine Linie und schau zu, wie sich die Lichtspur zu einem Kaleidoskopmuster wiederholt. Mit einem anderen Schwung oder einer neuen Farbe entsteht ein ganz anderes Bild."
+      },
+      "es": {
+        "summary": "Traza una línea con el dedo y mira cómo se repite hasta formar un dibujo de luz, como en un caleidoscopio. Prueba otra curva o cambia de color para descubrir un patrón distinto."
+      },
+      "fr": {
+        "summary": "Tracez une ligne du doigt et regardez le trait lumineux se répéter comme dans un kaléidoscope. Essayez une autre courbe ou une autre couleur pour voir le motif se transformer."
+      },
+      "pt-BR": {
+        "summary": "Trace uma linha com o dedo e veja o traço de luz se repetir como num caleidoscópio. Experimente outra curva ou cor para descobrir que desenho se forma."
+      },
+      "pl": {
+        "summary": "Narysuj palcem linię i zobacz, jak świetlny ślad układa się we wzór jak w kalejdoskopie. Wypróbuj inny łuk lub kolor i sprawdź, jaki rysunek powstanie."
+      },
+      "it": {
+        "summary": "Traccia una linea con il dito e guarda la scia luminosa ripetersi come in un caleidoscopio. Prova un’altra curva o un altro colore e scopri quale motivo prende forma."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "pottery-wheel",
+    "name": "Pottery Wheel: Clay Art",
+    "names": {
+      "en": "Pottery Wheel: Clay Art",
+      "hu": "Fazekasműhely – Korongozás",
+      "de": "Töpfern auf der Drehscheibe",
+      "es": "Torno de alfarero",
+      "fr": "Tour de potier : art en argile",
+      "pt-BR": "Roda de oleiro: arte em argila",
+      "pl": "Koło garncarskie",
+      "it": "Tornio da vasaio"
+    },
+    "status": "creating",
+    "icon": "assets/icons/pottery-wheel.png?v=e415e2fdf31e",
+    "copy": {
+      "en": {
+        "summary": "Shape a bowl or a vase as the clay turns on a virtual potter’s wheel. Once you like the silhouette, give the piece its own character with colour and glaze."
+      },
+      "hu": {
+        "summary": "A virtuális fazekaskorongon forgó agyagból tálat vagy vázát formálhatsz. Ha tetszik az alakja, színekkel és mázzal díszítheted a saját edényedet."
+      },
+      "de": {
+        "summary": "Forme aus dem Ton auf der virtuellen Töpferscheibe eine Schale oder eine Vase. Gefällt dir die Form, kannst du deinem Stück mit Farben und Glasur einen eigenen Charakter geben."
+      },
+      "es": {
+        "summary": "Da forma a un cuenco o un jarrón mientras gira la arcilla en el torno virtual. Cuando te guste la silueta, puedes decorarlo con colores y esmalte."
+      },
+      "fr": {
+        "summary": "Façonnez un bol ou un vase sur un tour de potier virtuel. Une fois la forme trouvée, décorez votre pièce avec des couleurs et de l’émail."
+      },
+      "pt-BR": {
+        "summary": "Modele uma tigela ou um vaso enquanto a argila gira na roda de oleiro virtual. Quando gostar do formato, decore a peça com cores e esmalte."
+      },
+      "pl": {
+        "summary": "Uformuj miskę lub wazon z gliny obracającej się na wirtualnym kole garncarskim. Gdy kształt ci się spodoba, ozdób naczynie kolorami i szkliwem."
+      },
+      "it": {
+        "summary": "Modella una ciotola o un vaso con l’argilla che gira sul tornio virtuale. Quando la forma ti piace, decora il tuo pezzo con colori e smalto."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "area-cut",
+    "name": "Area Cut: Territory Arcade",
+    "names": {
+      "en": "Area Cut: Territory Arcade",
+      "hu": "Területfoglaló",
+      "de": "Flächen erobern",
+      "es": "Conquista de territorio",
+      "fr": "Conquête de territoire",
+      "pt-BR": "Conquista de território",
+      "pl": "Podbój terytorium",
+      "it": "Conquista il territorio"
+    },
+    "status": "creating",
+    "icon": "assets/icons/area-cut.png?v=bdbfb0d3802b",
+    "copy": {
+      "en": {
+        "summary": "Draw lines to claim pieces of the board while opponents move around you. Do you go for a small patch now or wait for a chance to enclose a bigger one?"
+      },
+      "hu": {
+        "summary": "Vonalakat húzva keríthetsz el részeket a pályából, miközben az ellenfelek körülötted mozognak. Beéred most egy kis területtel, vagy kivárod az alkalmat egy nagyobb fogásra?"
+      },
+      "de": {
+        "summary": "Zieh Linien, um Teile des Spielfelds zu erobern, während sich Gegner um dich herum bewegen. Sicherst du dir jetzt ein kleines Stück oder wartest du auf die Chance, ein größeres einzuschließen?"
+      },
+      "es": {
+        "summary": "Traza líneas para conquistar partes del tablero mientras se mueven los rivales. ¿Te quedas ahora con una zona pequeña o esperas la ocasión de encerrar una mayor?"
+      },
+      "fr": {
+        "summary": "Tracez des lignes pour conquérir des portions du terrain pendant que les adversaires se déplacent. Prenez-vous une petite zone maintenant ou attendez-vous l’occasion d’en délimiter une plus grande ?"
+      },
+      "pt-BR": {
+        "summary": "Trace linhas para conquistar partes do tabuleiro enquanto os adversários se movem. Você garante uma área pequena agora ou espera a chance de cercar uma maior?"
+      },
+      "pl": {
+        "summary": "Kreśl linie, by przejmować fragmenty planszy, po której poruszają się przeciwnicy. Zajmiesz teraz mały obszar czy poczekasz na szansę otoczenia większego?"
+      },
+      "it": {
+        "summary": "Traccia linee per conquistare parti del campo mentre gli avversari si muovono. Prendi subito una piccola zona o aspetti l’occasione di racchiuderne una più grande?"
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "bubble-arc",
+    "name": "Bubble Arc: Color Match",
+    "names": {
+      "en": "Bubble Arc: Color Match",
+      "hu": "Buboréklövő",
+      "de": "Bubble Arc: Blasenspiel",
+      "es": "Bubble Arc: Dispara burbujas",
+      "fr": "Bubble Arc : Tir à bulles",
+      "pt-BR": "Bubble Arc: Estoure bolhas",
+      "pl": "Bubble Arc: Strzelaj bańkami",
+      "it": "Bubble Arc: Sparabolle"
+    },
+    "status": "creating",
+    "icon": "assets/icons/bubble-arc.png?v=fa78e1892b32",
+    "copy": {
+      "en": {
+        "summary": "Aim coloured bubbles at matching groups to clear space on the board. A well-placed shot can send a whole cluster tumbling."
+      },
+      "hu": {
+        "summary": "Célozz a buborékkal az azonos színű társaira, hogy helyet szabadíts fel a táblán. Egy jól eltalált lövéssel akár egy egész buborékfürtöt lebonthatsz."
+      },
+      "de": {
+        "summary": "Ziele mit farbigen Blasen auf passende Gruppen, um Platz auf dem Spielfeld zu schaffen. Mit einem guten Treffer kannst du eine ganze Traube herunterholen."
+      },
+      "es": {
+        "summary": "Apunta las burbujas hacia grupos de su mismo color para despejar el tablero. Con un buen tiro puedes hacer caer un racimo entero."
+      },
+      "fr": {
+        "summary": "Visez les groupes de même couleur avec vos bulles pour dégager le plateau. Un tir bien placé peut faire tomber toute une grappe."
+      },
+      "pt-BR": {
+        "summary": "Mire as bolhas em grupos da mesma cor para liberar espaço no tabuleiro. Um disparo certeiro pode derrubar um cacho inteiro."
+      },
+      "pl": {
+        "summary": "Celuj bańkami w grupy tego samego koloru, żeby zrobić miejsce na planszy. Celnym strzałem możesz strącić całą kiść."
+      },
+      "it": {
+        "summary": "Lancia le bolle verso i gruppi dello stesso colore per liberare spazio sul tabellone. Con un tiro ben piazzato puoi far cadere un intero grappolo."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "pdf-redactor",
+    "name": "PDF Redactor: Remove Content",
+    "names": {
+      "en": "PDF Redactor: Remove Content",
+      "hu": "PDF – Biztonságos kitakarás",
+      "de": "PDF-Inhalte schwärzen",
+      "es": "Borrar contenido de PDF",
+      "fr": "Effacer du contenu PDF",
+      "pt-BR": "Remover conteúdo de PDF",
+      "pl": "Usuwanie treści z PDF",
+      "it": "Rimuovi contenuti dai PDF"
+    },
+    "status": "creating",
+    "icon": "assets/icons/pdf-redactor.png?v=d8b3f5fda0c3",
+    "copy": {
+      "en": {
+        "summary": "Prepare a copy of a PDF to share when a document contains a name or address you want to keep private. You can remove those details from the copy and keep the original for your records."
+      },
+      "hu": {
+        "summary": "Ha egy továbbküldendő PDF-ben név vagy lakcím szerepel, a megosztásra szánt másolatból eltávolíthatod ezeket az adatokat. Az eredeti dokumentumot megtarthatod a saját irataid között."
+      },
+      "de": {
+        "summary": "Erstelle eine PDF-Kopie zum Weitergeben, wenn das Dokument einen vertraulichen Namen oder eine Adresse enthält. Diese Angaben kannst du aus der Kopie entfernen und das Original für deine Unterlagen behalten."
+      },
+      "es": {
+        "summary": "Prepara una copia de un PDF para compartir cuando incluya un nombre o una dirección que quieras mantener en privado. Puedes eliminar esos datos de la copia y conservar el original en tu archivo."
+      },
+      "fr": {
+        "summary": "Préparez une copie d’un PDF à transmettre lorsqu’il contient un nom ou une adresse que vous souhaitez garder confidentiels. Vous pouvez retirer ces informations de la copie et conserver l’original dans vos dossiers."
+      },
+      "pt-BR": {
+        "summary": "Prepare uma cópia do PDF para compartilhar quando o documento contiver um nome ou endereço que você queira manter em sigilo. Você pode remover esses dados da cópia e guardar o original nos seus arquivos."
+      },
+      "pl": {
+        "summary": "Przygotuj kopię pliku PDF do udostępnienia, jeśli dokument zawiera nazwisko lub adres, które chcesz zachować dla siebie. Możesz usunąć te dane z kopii i zachować oryginał w swoim archiwum."
+      },
+      "it": {
+        "summary": "Prepara una copia di un PDF da condividere quando il documento contiene un nome o un indirizzo che vuoi tenere riservato. Puoi rimuovere quei dati dalla copia e conservare l’originale nel tuo archivio."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "garden-planner",
+    "name": "Garden Planner & Weather",
+    "names": {
+      "en": "Garden Planner & Weather",
+      "hu": "Kerttervező és vetésforgó",
+      "de": "Gartenplaner und Wetter",
+      "es": "Plan del huerto y el tiempo",
+      "fr": "Potager : planning et météo",
+      "pt-BR": "Horta: planejamento e clima",
+      "pl": "Plan ogrodu i pogoda",
+      "it": "Pianifica l’orto e il meteo"
+    },
+    "status": "creating",
+    "icon": "assets/icons/garden-planner.png?v=eb6f86b32695",
+    "copy": {
+      "en": {
+        "summary": "When you plan this year’s garden, look back at what grew in each bed last season. Your planting and harvest notes can help you choose where the next crops should go."
+      },
+      "hu": {
+        "summary": "Az idei veteményes tervezésekor visszanézheted, mi termett tavaly az egyes ágyásokban. Az ültetésről és a szüretről készített feljegyzéseid segítenek eldönteni, idén hová mi kerüljön."
+      },
+      "de": {
+        "summary": "Schau bei der Gartenplanung nach, was letzte Saison in welchem Beet gewachsen ist. Deine Notizen zu Pflanzung und Ernte helfen dir bei der Entscheidung, was dieses Jahr wohin kommt."
+      },
+      "es": {
+        "summary": "Al planificar el huerto de este año, puedes repasar qué creció en cada bancal la temporada pasada. Tus notas sobre siembra y cosecha te ayudarán a decidir dónde poner los próximos cultivos."
+      },
+      "fr": {
+        "summary": "Pour préparer le potager de cette année, retrouvez ce qui a poussé dans chaque parcelle la saison dernière. Vos notes de plantation et de récolte vous aident à choisir la place des prochaines cultures."
+      },
+      "pt-BR": {
+        "summary": "Ao planejar a horta deste ano, consulte o que cresceu em cada canteiro na última temporada. As anotações sobre o plantio e a colheita ajudam a decidir onde colocar as próximas culturas."
+      },
+      "pl": {
+        "summary": "Planując tegoroczny warzywnik, możesz sprawdzić, co rosło na każdej grządce w poprzednim sezonie. Notatki z sadzenia i zbiorów pomogą ci zdecydować, gdzie posadzisz kolejne rośliny."
+      },
+      "it": {
+        "summary": "Quando progetti l’orto di quest’anno, puoi rivedere cosa cresceva in ogni aiuola la scorsa stagione. Gli appunti sulle semine e sui raccolti ti aiutano a decidere dove mettere le prossime colture."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "dog-training",
+    "name": "Dog Training & Progress",
+    "names": {
+      "en": "Dog Training & Progress",
+      "hu": "Kutyakiképzés és trükkök",
+      "de": "Hundetraining und Fortschritt",
+      "es": "Adiestramiento canino",
+      "fr": "Éducation et progrès du chien",
+      "pt-BR": "Adestramento e evolução do cão",
+      "pl": "Szkolenie psa i postępy",
+      "it": "Addestramento del cane"
+    },
+    "status": "creating",
+    "icon": "assets/icons/dog-training.png?v=3e1672d65ff8",
+    "copy": {
+      "en": {
+        "summary": "Practise a skill or a trick with your dog in short, reward-based sessions. Note what went well so that next time you can pick up where you both left off."
+      },
+      "hu": {
+        "summary": "Rövid, jutalmazásra épülő gyakorlatokkal taníthatsz a kutyádnak egy új feladatot vagy trükköt. Feljegyezheted, mi ment már jól, így a következő alkalommal onnan folytathatjátok."
+      },
+      "de": {
+        "summary": "Übe mit deinem Hund in kurzen Einheiten eine neue Fertigkeit oder einen Trick und belohne ihn dabei. Notiere, was schon gut geklappt hat, damit ihr beim nächsten Mal dort anknüpfen könnt."
+      },
+      "es": {
+        "summary": "Practica una habilidad o un truco con tu perro en sesiones cortas basadas en recompensas. Anota qué salió bien para que la próxima vez podáis retomar la práctica desde ese punto."
+      },
+      "fr": {
+        "summary": "Travaillez un exercice ou un tour avec votre chien lors de courtes séances basées sur la récompense. Notez ce qui a bien marché pour reprendre là où vous en étiez la fois suivante."
+      },
+      "pt-BR": {
+        "summary": "Pratique uma habilidade ou um truque com seu cachorro em sessões curtas com recompensas. Anote o que deu certo para vocês retomarem desse ponto na próxima vez."
+      },
+      "pl": {
+        "summary": "Ćwicz z psem nową umiejętność lub sztuczkę w krótkich sesjach opartych na nagradzaniu. Zapisz, co już dobrze wychodzi, żeby następnym razem wrócić do tego miejsca."
+      },
+      "it": {
+        "summary": "Esercitati con il tuo cane su un’abilità o un trucco in brevi sessioni basate sulle ricompense. Annota cosa è andato bene per riprendere da lì la volta successiva."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "health-diary",
+    "name": "Health Diary: BP, Sugar & Meds",
+    "names": {
+      "en": "Health Diary: BP, Sugar & Meds",
+      "hu": "Egészségnapló",
+      "de": "Gesundheitstagebuch",
+      "es": "Diario de salud",
+      "fr": "Carnet de santé",
+      "pt-BR": "Diário de saúde",
+      "pl": "Dziennik zdrowia",
+      "it": "Diario della salute"
+    },
+    "status": "creating",
+    "icon": "assets/icons/health-diary.png?v=32360f2cac0a",
+    "copy": {
+      "en": {
+        "summary": "Keep your blood pressure and blood sugar readings alongside a record of when you took your medicines. At an appointment, you can look back at what you recorded on a particular day."
+      },
+      "hu": {
+        "summary": "Egy helyen vezetheted a vérnyomás- és vércukorméréseidet, és feljegyezheted, mikor vetted be a gyógyszeredet. Egy orvosi viziten is visszakeresheted, mit jegyeztél fel egy adott napon."
+      },
+      "de": {
+        "summary": "Halte Blutdruck- und Blutzuckerwerte sowie die Einnahme deiner Medikamente fest. Beim Arzttermin kannst du nachsehen, was du an einem bestimmten Tag eingetragen hast."
+      },
+      "es": {
+        "summary": "Lleva un diario de tus mediciones de presión arterial y glucosa y de cuándo tomaste tus medicamentos. Durante una consulta puedes repasar lo que anotaste un día concreto."
+      },
+      "fr": {
+        "summary": "Consignez vos mesures de tension et de glycémie ainsi que vos prises de médicaments. Lors d’une consultation, vous pouvez retrouver ce que vous avez noté un jour donné."
+      },
+      "pt-BR": {
+        "summary": "Anote suas medidas de pressão arterial e glicemia e quando tomou seus medicamentos. Durante uma consulta, você pode rever o que registrou em determinado dia."
+      },
+      "pl": {
+        "summary": "Zapisuj pomiary ciśnienia i poziomu cukru we krwi oraz pory przyjęcia leków. Podczas wizyty lekarskiej możesz sprawdzić, co udało ci się zanotować danego dnia."
+      },
+      "it": {
+        "summary": "Annota i valori della pressione e della glicemia insieme agli orari in cui hai preso i farmaci. Durante una visita puoi ritrovare quello che hai registrato in un determinato giorno."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "arrow-exit",
+    "name": "Arrow Exit: Logic Puzzle",
+    "names": {
+      "en": "Arrow Exit: Logic Puzzle",
+      "hu": "Nyíllabirintus – Fejtörő",
+      "de": "Pfeillabyrinth: Logikrätsel",
+      "es": "Laberinto de flechas",
+      "fr": "Labyrinthe de flèches",
+      "pt-BR": "Labirinto de setas",
+      "pl": "Labirynt strzałek",
+      "it": "Labirinto di frecce"
+    },
+    "status": "creating",
+    "icon": "assets/icons/arrow-exit.png?v=cdf06a387f87",
+    "copy": {
+      "en": {
+        "summary": "A board full of arrows, each pointing the way it wants to go. Work out which arrow has a clear path and what to move next to untangle the board."
+      },
+      "hu": {
+        "summary": "Egy táblányi nyíl vár arra, hogy kijusson, de egymás útjában állnak. A fejtörőben azt kell felismerned, melyik előtt szabad az út, és milyen sorrendben ürítheted ki a táblát."
+      },
+      "de": {
+        "summary": "Ein ganzes Spielfeld voller Pfeile wartet auf den Ausweg, doch sie stehen einander im Weg. Finde heraus, welcher Pfeil freie Bahn hat und in welcher Reihenfolge du das Feld räumen kannst."
+      },
+      "es": {
+        "summary": "Un tablero lleno de flechas que quieren salir, pero se estorban entre sí. Descubre cuál tiene el camino libre y en qué orden puedes vaciar el tablero."
+      },
+      "fr": {
+        "summary": "Sur le plateau, les flèches cherchent à sortir mais se bloquent les unes les autres. Repérez celle qui a la voie libre et trouvez l’ordre qui permettra de vider le plateau."
+      },
+      "pt-BR": {
+        "summary": "Um tabuleiro cheio de setas que querem sair, mas bloqueiam o caminho umas das outras. Descubra qual tem passagem livre e em que ordem é possível esvaziar o tabuleiro."
+      },
+      "pl": {
+        "summary": "Na planszy tłoczą się strzałki, które zagradzają sobie drogę do wyjścia. Znajdź strzałkę z wolną drogą i odkryj kolejność, w jakiej można opróżnić planszę."
+      },
+      "it": {
+        "summary": "Su un tabellone pieno di frecce, ognuna cerca l’uscita ma si trova le altre davanti. Scopri quale ha la via libera e in che ordine puoi svuotare il tabellone."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "ring-unlock",
+    "name": "Ring Unlock: Logic Puzzle",
+    "names": {
+      "en": "Ring Unlock: Logic Puzzle",
+      "hu": "Gyűrűforgató – Fejtörő",
+      "de": "Ringe lösen: Logikrätsel",
+      "es": "Libera los anillos",
+      "fr": "Démêle les anneaux",
+      "pt-BR": "Solte os anéis",
+      "pl": "Uwolnij pierścienie",
+      "it": "Libera gli anelli"
+    },
+    "status": "creating",
+    "icon": "assets/icons/ring-unlock.png?v=09e0ad7e7ef8",
+    "copy": {
+      "en": {
+        "summary": "Turn a tangle of interlocking rings and look for the one that can slip free. This spatial puzzle asks you to picture how the pieces fit together before you move them."
+      },
+      "hu": {
+        "summary": "Egymásba akadt gyűrűket forgathatsz, amíg rá nem jössz, melyiket lehet kiszabadítani. Ebben a térbeli fejtörőben már a mozdulat előtt érdemes elképzelni, hogyan illeszkednek egymásba a darabok."
+      },
+      "de": {
+        "summary": "Drehe ineinander verschlungene Ringe und finde den Ring, der sich lösen lässt. Bei diesem räumlichen Rätsel hilft es, sich vor dem nächsten Zug vorzustellen, wie die Teile ineinandergreifen."
+      },
+      "es": {
+        "summary": "Gira los anillos entrelazados y busca cuál puedes liberar. En este rompecabezas espacial ayuda imaginar cómo encajan las piezas antes de moverlas."
+      },
+      "fr": {
+        "summary": "Faites tourner les anneaux entrelacés pour trouver celui que vous pouvez dégager. Dans ce casse-tête spatial, imaginez comment les pièces s’emboîtent avant de les déplacer."
+      },
+      "pt-BR": {
+        "summary": "Gire os anéis entrelaçados e procure aquele que dá para soltar. Neste quebra-cabeça espacial, vale imaginar como as peças se encaixam antes de movê-las."
+      },
+      "pl": {
+        "summary": "Obracaj splecione pierścienie i poszukaj tego, który da się uwolnić. W tej przestrzennej łamigłówce warto wyobrazić sobie, jak części się zazębiają, zanim je poruszysz."
+      },
+      "it": {
+        "summary": "Ruota gli anelli intrecciati e cerca quello che puoi liberare. In questo rompicapo spaziale aiuta immaginare come si incastrano i pezzi prima di muoverli."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "mini-games-2",
+    "name": "Mini Games 2",
+    "names": {
+      "en": "Mini Games 2",
+      "hu": "Minijátékok 2",
+      "de": "Minispiele 2",
+      "es": "Minijuegos 2",
+      "fr": "Mini-jeux 2",
+      "pt-BR": "Minijogos 2",
+      "pl": "Minigry 2",
+      "it": "Minigiochi 2"
+    },
+    "status": "creating",
+    "icon": "assets/icons/mini-games-2.png?v=46439d8272d0",
+    "copy": {
+      "en": {
+        "summary": "Switch between logic puzzles when you feel like a different challenge. You can try matching pairs in a memory game and return later to the picture you were uncovering in a nonogram."
+      },
+      "hu": {
+        "summary": "Ha másféle fejtörőre vágysz, válthatsz a logikai játékok között. Kereshetsz párokat a memóriajátékban, majd később folytathatod a képrejtvényt ott, ahol abbahagytad."
+      },
+      "de": {
+        "summary": "Wechsle zwischen Logikrätseln, wenn dir nach einer anderen Herausforderung ist. Suche beim Gedächtnisspiel nach Paaren und kehre später zu dem Bild zurück, das du in einem Nonogramm aufdeckst."
+      },
+      "es": {
+        "summary": "Cambia de rompecabezas cuando te apetezca otro reto. Puedes buscar parejas en el juego de memoria y volver más tarde al dibujo que estabas descubriendo en un nonograma."
+      },
+      "fr": {
+        "summary": "Passez d’un jeu de logique à l’autre quand vous avez envie de changer. Cherchez des paires dans le jeu de mémoire, puis reprenez plus tard l’image que vous faisiez apparaître dans un nonogramme."
+      },
+      "pt-BR": {
+        "summary": "Alterne entre os jogos de lógica quando quiser um desafio diferente. Você pode encontrar pares no jogo da memória e voltar depois à imagem que estava revelando em um nonograma."
+      },
+      "pl": {
+        "summary": "Gdy masz ochotę na inną zagadkę, możesz przełączać się między grami logicznymi. Poszukaj par w grze pamięciowej, a później wróć do obrazka odkrywanego w nonogramie."
+      },
+      "it": {
+        "summary": "Passa da un gioco di logica all’altro quando hai voglia di cambiare sfida. Puoi cercare le coppie nel gioco di memoria e tornare più tardi all’immagine che stavi scoprendo in un nonogramma."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
   }
 ];
 
