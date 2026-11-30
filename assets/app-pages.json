@@ -36,11 +36,14 @@
       "android": "Android 7.0 or newer is the common planned baseline. Individual sensor and platform features still depend on the device.",
       "internal": "The app is in internal Google Play testing, including active ads and optional ad removal. There is no verified public production download yet.",
       "soon": "Coming soon. The app is in closed testing and is not yet publicly available to download.",
-      "catalogIntro": "All 25 apps have an individual privacy page. Planned apps describe intended handling that will be checked before publication.",
+      "catalogIntro": "Each of the 42 apps has its own privacy page. Planned apps have preliminary information that will be updated before release.",
       "supportOnly": "The game works offline, without ads or in-app purchases. Optional support opens the JN86 website and gives no gameplay benefit.",
       "modules": "The plan is entirely ad-free: free baseline material plus separately purchased expert modules, each bought once. Download and purchase or restore may require internet; installed content works offline. The starting content still needs expert validation.",
       "dialer": "The plan is ad-free. Ordinary calling is free. Free redial allows up to 20 attempts and 10 call notes; one-time Premium increases these limits, adds note reminders and deeper layout options. There is no subscription or call recording.",
-      "meal": "Manual ingredients and basic planning remain free. Free camera recognition allows three scans in any rolling 24 hours, shared by visual recognition, text reading and barcodes. One-time Premium removes ads and the scan limit. No subscription is planned."
+      "meal": "Manual ingredients and basic planning remain free. Free camera recognition allows three scans in any rolling 24 hours, shared by visual recognition, text reading and barcodes. One-time Premium removes ads and the scan limit. No subscription is planned.",
+      "openPolicy": "Open privacy information",
+      "principleTitle": "JN86 privacy principle",
+      "principleText": "The privacy page for each released app will describe the actual permissions, local storage, network use and any third-party services used by that specific version."
     },
     "hu": {
       "workflowTitle": "Hogyan használható?",
@@ -68,11 +71,14 @@
       "android": "A közös tervezett alap Android 7.0 vagy újabb. Egyes szenzoros és rendszerfunkciók a készülék képességeitől függnek.",
       "internal": "Az app belső Google Play-tesztelésben működik, aktív reklámokkal és opcionális reklámmentesítéssel. Igazolt nyilvános kiadás még nincs.",
       "soon": "Hamarosan. Az alkalmazás zárt tesztelés alatt áll, nyilvánosan még nem tölthető le.",
-      "catalogIntro": "Mind a 25 app saját adatvédelmi oldalt kapott. A tervezett appok szándékolt adatkezelését megjelenés előtt ellenőrizzük.",
+      "catalogIntro": "Mind a 42 alkalmazásnak saját adatvédelmi oldala van. A tervezett alkalmazások előzetes tájékoztatását a kiadás előtt frissítjük.",
       "supportOnly": "A játék offline, reklámok és alkalmazáson belüli vásárlás nélkül működik. Az önkéntes támogatás a JN86 weboldalát nyitja meg, és nem ad játékbeli előnyt.",
       "modules": "A terv teljesen reklámmentes: ingyenes alapanyag és külön-külön, egyszer megvásárolható szakértői modulok. Letöltéshez, vásárláshoz és helyreállításhoz internet kellhet; a telepített tartalom offline használható. Az induló tartalom szakértői ellenőrzése még szükséges.",
       "dialer": "A terv reklámmentes. A szokásos telefonálás ingyenes. Ingyen legfeljebb 20 újrahívási próbálkozás és 10 hívásjegyzet használható; az egyszeri Premium nagyobb keretet, jegyzetemlékeztetőt és bővebb elrendezési beállításokat ad. Előfizetés és hívásrögzítés nincs.",
-      "meal": "A kézi alapanyagbevitel és az alapvető tervezés ingyenes marad. Ingyen bármely gördülő 24 órában három kamerás felismerés használható, közös kerettel a kép-, szöveg- és vonalkód-felismeréshez. Az egyszeri Premium a reklámokat és e korlátot távolítja el. Előfizetés nincs a tervben."
+      "meal": "A kézi alapanyagbevitel és az alapvető tervezés ingyenes marad. Ingyen bármely gördülő 24 órában három kamerás felismerés használható, közös kerettel a kép-, szöveg- és vonalkód-felismeréshez. Az egyszeri Premium a reklámokat és e korlátot távolítja el. Előfizetés nincs a tervben.",
+      "openPolicy": "Adatvédelmi tájékoztató megnyitása",
+      "principleTitle": "JN86 adatvédelmi alapelv",
+      "principleText": "Minden kiadott alkalmazás saját adatvédelmi oldala a tényleges verzió engedélyeit, helyi adattárolását, hálózathasználatát és esetleges külső szolgáltatásait írja le."
     },
     "de": {
       "workflowTitle": "So verwendest du die App",
@@ -100,11 +106,14 @@
       "android": "Android 7.0 oder neuer ist die gemeinsame geplante Mindestversion. Einzelne Sensor- und Systemfunktionen hängen vom Gerät ab.",
       "internal": "Die App wird intern über Google Play getestet, mit aktiver Werbung und optionaler Werbeentfernung. Ein bestätigter öffentlicher Download liegt noch nicht vor.",
       "soon": "Demnächst. Die App befindet sich im geschlossenen Test und ist noch nicht öffentlich zum Download verfügbar.",
-      "catalogIntro": "Alle 25 Apps haben eine eigene Datenschutzseite. Bei geplanten Apps wird die vorgesehene Verarbeitung vor Veröffentlichung geprüft.",
+      "catalogIntro": "Alle 42 Apps haben eine eigene Datenschutzseite. Die vorläufigen Hinweise zu geplanten Apps werden vor der Veröffentlichung aktualisiert.",
       "supportOnly": "Das Spiel läuft offline, ohne Werbung oder In-App-Käufe. Freiwillige Unterstützung öffnet die JN86-Website und bringt keinen Spielvorteil.",
       "modules": "Der Plan ist vollständig werbefrei: kostenlose Basisinhalte und separat einmalig kaufbare Expertenmodule. Download, Kauf und Wiederherstellung können Internet benötigen; installierte Inhalte funktionieren offline. Die Startinhalte benötigen noch fachliche Prüfung.",
       "dialer": "Der Plan ist werbefrei. Normales Telefonieren bleibt kostenlos. Kostenlos sind bis zu 20 Wahlwiederholungen und 10 Anrufnotizen vorgesehen; einmaliges Premium erhöht die Grenzen und ergänzt Notizerinnerungen und Layoutoptionen. Kein Abo und keine Anrufaufzeichnung.",
-      "meal": "Manuelle Zutaten und grundlegende Planung bleiben kostenlos. Kostenlos sind drei Kameraerkennungen in beliebigen rollierenden 24 Stunden vorgesehen, gemeinsam für Bild-, Text- und Barcodeerkennung. Einmaliges Premium entfernt Werbung und Scanlimit. Kein Abo ist geplant."
+      "meal": "Manuelle Zutaten und grundlegende Planung bleiben kostenlos. Kostenlos sind drei Kameraerkennungen in beliebigen rollierenden 24 Stunden vorgesehen, gemeinsam für Bild-, Text- und Barcodeerkennung. Einmaliges Premium entfernt Werbung und Scanlimit. Kein Abo ist geplant.",
+      "openPolicy": "Datenschutzhinweise öffnen",
+      "principleTitle": "JN86-Datenschutzprinzip",
+      "principleText": "Die Datenschutzseite jeder veröffentlichten App beschreibt die tatsächlichen Berechtigungen, lokale Speicherung, Netzwerknutzung und verwendete Drittanbieterdienste."
     },
     "es": {
       "workflowTitle": "Cómo se utiliza",
@@ -132,11 +141,14 @@
       "android": "La base común prevista es Android 7.0 o posterior. Las funciones de sensores y del sistema dependen del dispositivo.",
       "internal": "La app está en pruebas internas de Google Play, con anuncios activos y eliminación opcional de anuncios. Todavía no hay una descarga pública de producción verificada.",
       "soon": "Próximamente. La app está en pruebas cerradas y aún no está disponible para su descarga pública.",
-      "catalogIntro": "Las 25 apps tienen su propia página de privacidad. En las apps previstas, el tratamiento propuesto se comprobará antes de publicarse.",
+      "catalogIntro": "Cada una de las 42 aplicaciones tiene su propia página de privacidad. La información preliminar de las aplicaciones previstas se actualizará antes del lanzamiento.",
       "supportOnly": "El juego funciona sin conexión, sin anuncios ni compras dentro de la app. El apoyo voluntario abre la web JN86 y no aporta ventajas en el juego.",
       "modules": "El plan no incluye anuncios: contenido básico gratuito y módulos de expertos comprados por separado una sola vez. Descargar, comprar o restaurar puede necesitar internet; el contenido instalado funciona sin conexión. El contenido inicial aún necesita validación profesional.",
       "dialer": "El plan no incluye anuncios. Las llamadas normales son gratuitas. La versión gratuita permite hasta 20 reintentos y 10 notas; Premium de pago único amplía los límites, añade recordatorios de notas y más ajustes de diseño. No hay suscripción ni grabación de llamadas.",
-      "meal": "Los ingredientes manuales y la planificación básica siguen siendo gratuitos. El reconocimiento gratuito permite tres escaneos en cualquier período móvil de 24 horas, compartidos entre imagen, texto y códigos de barras. Premium de pago único elimina los anuncios y el límite. No se prevé suscripción."
+      "meal": "Los ingredientes manuales y la planificación básica siguen siendo gratuitos. El reconocimiento gratuito permite tres escaneos en cualquier período móvil de 24 horas, compartidos entre imagen, texto y códigos de barras. Premium de pago único elimina los anuncios y el límite. No se prevé suscripción.",
+      "openPolicy": "Abrir información de privacidad",
+      "principleTitle": "Principio de privacidad de JN86",
+      "principleText": "La página de privacidad de cada app publicada describirá los permisos reales, almacenamiento local, uso de red y servicios de terceros de esa versión."
     },
     "fr": {
       "workflowTitle": "Comment l’utiliser",
@@ -164,11 +176,14 @@
       "android": "La base commune prévue est Android 7.0 ou ultérieur. Certaines fonctions système et certains capteurs dépendent de l’appareil.",
       "internal": "L’application est en test interne Google Play, avec publicités actives et suppression facultative des annonces. Aucun téléchargement public en production n’est encore confirmé.",
       "soon": "Bientôt. L’application est en test fermé et n’est pas encore disponible au téléchargement pour le public.",
-      "catalogIntro": "Les 25 applications ont une page de confidentialité individuelle. Pour les applications prévues, le traitement envisagé sera vérifié avant publication.",
+      "catalogIntro": "Chacune des 42 applications dispose de sa propre page de confidentialité. Les informations préliminaires des applications en projet seront actualisées avant leur sortie.",
       "supportOnly": "Le jeu fonctionne hors ligne, sans publicité ni achat intégré. Le soutien facultatif ouvre le site JN86 et ne donne aucun avantage dans le jeu.",
       "modules": "Le plan est sans publicité : contenu de base gratuit et modules experts achetés séparément une seule fois. Téléchargement, achat et restauration peuvent nécessiter internet ; le contenu installé fonctionne hors ligne. Le contenu initial doit encore être validé par des spécialistes.",
       "dialer": "Le plan est sans publicité. Les appels ordinaires sont gratuits. La version gratuite prévoit 20 tentatives de rappel et 10 notes ; Premium acheté une fois augmente ces limites et ajoute rappels de notes et options de présentation. Aucun abonnement ni enregistrement des appels.",
-      "meal": "La saisie manuelle des ingrédients et la planification de base restent gratuites. Trois reconnaissances caméra sont prévues par période glissante de 24 heures, communes aux images, textes et codes-barres. Premium acheté une fois supprime publicités et limite. Aucun abonnement prévu."
+      "meal": "La saisie manuelle des ingrédients et la planification de base restent gratuites. Trois reconnaissances caméra sont prévues par période glissante de 24 heures, communes aux images, textes et codes-barres. Premium acheté une fois supprime publicités et limite. Aucun abonnement prévu.",
+      "openPolicy": "Ouvrir les informations de confidentialité",
+      "principleTitle": "Principe de confidentialité JN86",
+      "principleText": "La page de chaque app publiée décrira les autorisations réelles, le stockage local, l’utilisation du réseau et les services tiers de cette version."
     },
     "pt-BR": {
       "workflowTitle": "Como usar",
@@ -196,11 +211,14 @@
       "android": "A base comum planejada é Android 7.0 ou superior. Certas funções do sistema e sensores dependem do aparelho.",
       "internal": "O app está em testes internos no Google Play, com anúncios ativos e remoção opcional de anúncios. Ainda não há download público de produção verificado.",
       "soon": "Em breve. O app está em teste fechado e ainda não está disponível para download público.",
-      "catalogIntro": "Os 25 apps têm uma página de privacidade própria. Nos apps planejados, o tratamento proposto será verificado antes da publicação.",
+      "catalogIntro": "Cada um dos 42 aplicativos tem sua própria página de privacidade. As informações preliminares dos aplicativos planejados serão atualizadas antes do lançamento.",
       "supportOnly": "O jogo funciona offline, sem anúncios nem compras no app. O apoio voluntário abre o site JN86 e não dá vantagem no jogo.",
       "modules": "O plano é totalmente sem anúncios: conteúdo básico gratuito e módulos de especialistas comprados separadamente uma única vez. Downloads, compras e restauração podem exigir internet; o conteúdo instalado funciona offline. O conteúdo inicial ainda precisa de validação especializada.",
       "dialer": "O plano é sem anúncios. Chamadas comuns são gratuitas. A versão gratuita permite 20 tentativas e 10 notas; Premium comprado uma vez amplia os limites, adiciona lembretes de notas e opções de layout. Não há assinatura nem gravação de chamadas.",
-      "meal": "Ingredientes manuais e planejamento básico permanecem gratuitos. O reconhecimento gratuito permite três usos da câmera em qualquer período móvel de 24 horas, compartilhados entre imagem, texto e códigos de barras. Premium comprado uma vez remove anúncios e limite. Não há assinatura prevista."
+      "meal": "Ingredientes manuais e planejamento básico permanecem gratuitos. O reconhecimento gratuito permite três usos da câmera em qualquer período móvel de 24 horas, compartilhados entre imagem, texto e códigos de barras. Premium comprado uma vez remove anúncios e limite. Não há assinatura prevista.",
+      "openPolicy": "Abrir informações de privacidade",
+      "principleTitle": "Princípio de privacidade JN86",
+      "principleText": "A página de cada app publicado descreverá permissões reais, armazenamento local, uso de rede e serviços de terceiros usados por aquela versão."
     },
     "pl": {
       "workflowTitle": "Jak korzystać",
@@ -228,11 +246,14 @@
       "android": "Wspólną planowaną podstawą jest Android 7.0 lub nowszy. Poszczególne funkcje systemowe i czujniki zależą od urządzenia.",
       "internal": "Aplikacja jest testowana wewnętrznie w Google Play, z aktywnymi reklamami i opcjonalnym ich usunięciem. Nie potwierdzono jeszcze publicznego pobierania wersji produkcyjnej.",
       "soon": "Wkrótce. Aplikacja jest w fazie testów zamkniętych i nie jest jeszcze dostępna do publicznego pobrania.",
-      "catalogIntro": "Wszystkie 25 aplikacji mają osobną stronę prywatności. W aplikacjach planowanych sposób przetwarzania zostanie sprawdzony przed publikacją.",
+      "catalogIntro": "Każda z 42 aplikacji ma własną stronę dotyczącą prywatności. Wstępne informacje o planowanych aplikacjach zostaną zaktualizowane przed ich wydaniem.",
       "supportOnly": "Gra działa offline, bez reklam i zakupów w aplikacji. Dobrowolne wsparcie otwiera stronę JN86 i nie daje przewagi w grze.",
       "modules": "Plan jest całkowicie bez reklam: darmowe materiały podstawowe i osobno kupowane jednorazowo moduły ekspertów. Pobranie, zakup lub przywrócenie mogą wymagać internetu; zainstalowane treści działają offline. Materiały początkowe nadal wymagają weryfikacji specjalistów.",
       "dialer": "Plan nie przewiduje reklam. Zwykłe dzwonienie jest bezpłatne. Bezpłatnie dostępnych jest 20 prób ponowienia i 10 notatek; jednorazowy Premium zwiększa limity, dodaje przypomnienia do notatek i opcje układu. Bez abonamentu i nagrywania rozmów.",
-      "meal": "Ręczne składniki i podstawowe planowanie pozostają bezpłatne. Kamera pozwala na trzy rozpoznania w dowolnych kolejnych 24 godzinach, wspólne dla obrazu, tekstu i kodów kreskowych. Jednorazowy Premium usuwa reklamy i limit. Abonament nie jest planowany."
+      "meal": "Ręczne składniki i podstawowe planowanie pozostają bezpłatne. Kamera pozwala na trzy rozpoznania w dowolnych kolejnych 24 godzinach, wspólne dla obrazu, tekstu i kodów kreskowych. Jednorazowy Premium usuwa reklamy i limit. Abonament nie jest planowany.",
+      "openPolicy": "Otwórz informacje o prywatności",
+      "principleTitle": "Zasada prywatności JN86",
+      "principleText": "Strona każdej wydanej aplikacji opisze rzeczywiste uprawnienia, lokalne przechowywanie, użycie sieci i usługi zewnętrzne danej wersji."
     },
     "it": {
       "workflowTitle": "Come si usa",
@@ -260,11 +281,14 @@
       "android": "La base comune prevista è Android 7.0 o successivo. Singole funzioni del sistema e sensori dipendono dal dispositivo.",
       "internal": "L’app è in test interno su Google Play, con annunci attivi e rimozione facoltativa. Non è ancora verificato un download pubblico di produzione.",
       "soon": "In arrivo. L’app è in fase di test chiuso e non è ancora disponibile pubblicamente per il download.",
-      "catalogIntro": "Tutte le 25 app hanno una pagina di privacy individuale. Per le app pianificate, il trattamento previsto sarà verificato prima della pubblicazione.",
+      "catalogIntro": "Ognuna delle 42 app ha una propria pagina sulla privacy. Le informazioni preliminari sulle app in progetto saranno aggiornate prima del rilascio.",
       "supportOnly": "Il gioco funziona offline, senza annunci né acquisti in-app. Il supporto volontario apre il sito JN86 e non offre vantaggi nel gioco.",
       "modules": "Il piano è interamente senza annunci: contenuto base gratuito e moduli esperti acquistabili separatamente una sola volta. Download, acquisto e ripristino possono richiedere internet; i contenuti installati funzionano offline. Il contenuto iniziale richiede ancora validazione specialistica.",
       "dialer": "Il piano è senza annunci. Le normali chiamate sono gratuite. La versione gratuita prevede 20 tentativi e 10 note; Premium acquistato una volta aumenta i limiti e aggiunge promemoria e opzioni di layout. Nessun abbonamento o registrazione delle chiamate.",
-      "meal": "Ingredienti manuali e pianificazione base restano gratuiti. La fotocamera gratuita consente tre riconoscimenti in qualsiasi periodo mobile di 24 ore, condivisi tra immagini, testo e codici a barre. Premium una tantum rimuove annunci e limite. Nessun abbonamento previsto."
+      "meal": "Ingredienti manuali e pianificazione base restano gratuiti. La fotocamera gratuita consente tre riconoscimenti in qualsiasi periodo mobile di 24 ore, condivisi tra immagini, testo e codici a barre. Premium una tantum rimuove annunci e limite. Nessun abbonamento previsto.",
+      "openPolicy": "Apri informazioni sulla privacy",
+      "principleTitle": "Principio privacy JN86",
+      "principleText": "La pagina di ogni app pubblicata descriverà i permessi effettivi, l’archiviazione locale, l’uso della rete e gli eventuali servizi di terze parti della versione."
     }
   },
   "apps": {
@@ -1898,6 +1922,583 @@
           "offline": "Contatti e note locali possono funzionare senza server JN86. Le chiamate richiedono servizio telefonico e rete; acquisti o ripristino Play possono richiedere internet."
         }
       }
+    },
+    "warehouse-robot": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A turn-based warehouse puzzle about getting damaged machines to the repair bay."
+        },
+        "hu": {
+          "purpose": "Körökre osztott raktári fejtörő, amelyben sérült gépeket kell a javítóállásra juttatni."
+        },
+        "de": {
+          "purpose": "Ein rundenbasiertes Lagerrätsel rund um den Transport beschädigter Maschinen zur Reparatur."
+        },
+        "es": {
+          "purpose": "Un rompecabezas por turnos para llevar máquinas averiadas al puesto de reparación."
+        },
+        "fr": {
+          "purpose": "Un jeu de réflexion au tour par tour pour acheminer des machines en panne vers leur atelier."
+        },
+        "pt-BR": {
+          "purpose": "Um quebra-cabeça por turnos para levar máquinas danificadas até o posto de reparo."
+        },
+        "pl": {
+          "purpose": "Turowa łamigłówka o dostarczaniu uszkodzonych maszyn na stanowiska naprawcze."
+        },
+        "it": {
+          "purpose": "Un rompicapo a turni in cui portare macchine guaste alle postazioni di riparazione."
+        }
+      }
+    },
+    "rockfall-rescue": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A mining puzzle about freeing trapped miners and finding a way out."
+        },
+        "hu": {
+          "purpose": "Bányászós fejtörő, amelyben ki kell szabadítani a bent rekedteket és kijutni a bányából."
+        },
+        "de": {
+          "purpose": "Ein Grubenrätsel über die Rettung verschütteter Bergleute und den Weg ins Freie."
+        },
+        "es": {
+          "purpose": "Un puzle minero para rescatar a quienes han quedado atrapados y encontrar la salida."
+        },
+        "fr": {
+          "purpose": "Un jeu de réflexion minier pour secourir des mineurs bloqués et rejoindre la sortie."
+        },
+        "pt-BR": {
+          "purpose": "Um quebra-cabeça de mineração para resgatar mineiros presos e encontrar a saída."
+        },
+        "pl": {
+          "purpose": "Górnicza łamigłówka o ratowaniu uwięzionych osób i szukaniu wyjścia."
+        },
+        "it": {
+          "purpose": "Un rompicapo in miniera per salvare i minatori intrappolati e raggiungere l’uscita."
+        }
+      }
+    },
+    "beach-defense": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A fictional 2D arcade game set on a beach under attack."
+        },
+        "hu": {
+          "purpose": "Fiktív, kétdimenziós ügyességi játék egy támadás alatt álló partszakaszon."
+        },
+        "de": {
+          "purpose": "Ein fiktives 2D-Arcadespiel an einem umkämpften Strand."
+        },
+        "es": {
+          "purpose": "Un juego arcade ficticio en 2D ambientado en una playa bajo ataque."
+        },
+        "fr": {
+          "purpose": "Un jeu d’arcade fictif en 2D sur une plage prise d’assaut."
+        },
+        "pt-BR": {
+          "purpose": "Um jogo de fliperama fictício em 2D em uma praia sob ataque."
+        },
+        "pl": {
+          "purpose": "Fikcyjna gra zręcznościowa 2D na atakowanej plaży."
+        },
+        "it": {
+          "purpose": "Un gioco arcade di fantasia in 2D ambientato su una spiaggia sotto attacco."
+        }
+      }
+    },
+    "package-catcher": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A catching game about sliding a basket beneath falling parcels."
+        },
+        "hu": {
+          "purpose": "Ügyességi játék, amelyben oldalra húzott kosárral lehet elkapni a hulló csomagokat."
+        },
+        "de": {
+          "purpose": "Ein Fangspiel mit einem Korb für herabfallende Pakete."
+        },
+        "es": {
+          "purpose": "Un juego de atrapar paquetes que caen moviendo una cesta."
+        },
+        "fr": {
+          "purpose": "Un jeu d’adresse pour attraper des colis qui tombent dans un panier mobile."
+        },
+        "pt-BR": {
+          "purpose": "Um jogo de pegar pacotes que caem deslizando um cesto."
+        },
+        "pl": {
+          "purpose": "Gra zręcznościowa o łapaniu spadających paczek do przesuwanego kosza."
+        },
+        "it": {
+          "purpose": "Un gioco di abilità in cui far scorrere un cesto sotto i pacchi in caduta."
+        }
+      }
+    },
+    "paddle-vault": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A paddle-and-ball arcade game with brick patterns to break."
+        },
+        "hu": {
+          "purpose": "Ütős-labdás ügyességi játék, amelyben téglaalakzatokat kell lebontani."
+        },
+        "de": {
+          "purpose": "Ein Arcade-Spiel mit Schläger, Ball und Ziegelmustern zum Abräumen."
+        },
+        "es": {
+          "purpose": "Un arcade de pala y pelota con formaciones de ladrillos para romper."
+        },
+        "fr": {
+          "purpose": "Un casse-briques avec une raquette, une balle et des motifs à démolir."
+        },
+        "pt-BR": {
+          "purpose": "Um jogo de raquete e bola com formações de tijolos para quebrar."
+        },
+        "pl": {
+          "purpose": "Gra zręcznościowa z paletką, piłką i układami cegieł do rozbicia."
+        },
+        "it": {
+          "purpose": "Un gioco arcade con racchetta, palla e formazioni di mattoni da rompere."
+        }
+      }
+    },
+    "clean-and-mess": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A free-play activity for cleaning a surface and making it messy again."
+        },
+        "hu": {
+          "purpose": "Szabad játék, amelyben egy felület megtisztítható, majd újra összekoszolható."
+        },
+        "de": {
+          "purpose": "Freies Spiel zum Reinigen und erneuten Verschmutzen einer Oberfläche."
+        },
+        "es": {
+          "purpose": "Un espacio de juego libre para limpiar una superficie y volver a ensuciarla."
+        },
+        "fr": {
+          "purpose": "Un espace de jeu libre pour nettoyer une surface puis la salir de nouveau."
+        },
+        "pt-BR": {
+          "purpose": "Um espaço de brincadeira livre para limpar uma superfície e sujá-la de novo."
+        },
+        "pl": {
+          "purpose": "Swobodna zabawa w czyszczenie powierzchni i ponowne jej brudzenie."
+        },
+        "it": {
+          "purpose": "Uno spazio di gioco libero per pulire una superficie e sporcarla di nuovo."
+        }
+      }
+    },
+    "neon-kaleidoscope": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A drawing space for turning finger strokes into glowing radial patterns."
+        },
+        "hu": {
+          "purpose": "Rajzfelület, ahol az ujj mozdulatából fénylő, körszimmetrikus minta születhet."
+        },
+        "de": {
+          "purpose": "Eine Zeichenfläche für leuchtende, kreisförmige Muster aus Fingerstrichen."
+        },
+        "es": {
+          "purpose": "Un lienzo para convertir trazos con el dedo en patrones radiales luminosos."
+        },
+        "fr": {
+          "purpose": "Un espace de dessin pour transformer un trait du doigt en motifs lumineux autour d’un centre."
+        },
+        "pt-BR": {
+          "purpose": "Uma tela para transformar traços do dedo em padrões radiais luminosos."
+        },
+        "pl": {
+          "purpose": "Płótno do tworzenia świetlistych, promienistych wzorów ruchem palca."
+        },
+        "it": {
+          "purpose": "Una tela per trasformare i tratti del dito in motivi luminosi disposti a raggiera."
+        }
+      }
+    },
+    "pottery-wheel": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A virtual pottery wheel for shaping clay and decorating vessels."
+        },
+        "hu": {
+          "purpose": "Virtuális fazekaskorong agyagedények formázásához és díszítéséhez."
+        },
+        "de": {
+          "purpose": "Eine virtuelle Töpferscheibe zum Formen und Verzieren von Gefäßen."
+        },
+        "es": {
+          "purpose": "Un torno virtual para modelar arcilla y decorar vasijas."
+        },
+        "fr": {
+          "purpose": "Un tour de potier virtuel pour façonner l’argile et décorer des récipients."
+        },
+        "pt-BR": {
+          "purpose": "Um torno virtual para modelar argila e decorar vasos."
+        },
+        "pl": {
+          "purpose": "Wirtualne koło garncarskie do formowania gliny i zdobienia naczyń."
+        },
+        "it": {
+          "purpose": "Un tornio virtuale per modellare l’argilla e decorare i vasi."
+        }
+      }
+    },
+    "area-cut": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A territory arcade game about enclosing part of a moving playfield."
+        },
+        "hu": {
+          "purpose": "Ügyességi területfoglaló, amelyben mozgó ellenfelek mellett kell bekeríteni a pálya egy részét."
+        },
+        "de": {
+          "purpose": "Ein Arcade-Spiel, in dem Teile eines Spielfelds mit beweglichen Gegnern eingeschlossen werden."
+        },
+        "es": {
+          "purpose": "Un arcade de conquista de territorio con rivales en movimiento."
+        },
+        "fr": {
+          "purpose": "Un jeu d’arcade où l’on délimite des zones face à des adversaires mobiles."
+        },
+        "pt-BR": {
+          "purpose": "Um jogo de fliperama para cercar partes de um campo com adversários em movimento."
+        },
+        "pl": {
+          "purpose": "Gra zręcznościowa o wydzielaniu terytorium na planszy z ruchomymi przeciwnikami."
+        },
+        "it": {
+          "purpose": "Un arcade di conquista del territorio su un campo con avversari in movimento."
+        }
+      }
+    },
+    "bubble-arc": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A bubble-matching arcade game that pairs colours with pattern markings."
+        },
+        "hu": {
+          "purpose": "Színek és mintajelek szerint párosítható buborékokból álló ügyességi játék."
+        },
+        "de": {
+          "purpose": "Ein Arcade-Spiel zum Kombinieren von Blasen anhand von Farben und Mustern."
+        },
+        "es": {
+          "purpose": "Un arcade para combinar burbujas identificadas por colores y símbolos."
+        },
+        "fr": {
+          "purpose": "Un jeu d’arcade pour associer des bulles repérées par couleur et par motif."
+        },
+        "pt-BR": {
+          "purpose": "Um jogo de combinar bolhas identificadas por cores e padrões."
+        },
+        "pl": {
+          "purpose": "Gra zręcznościowa o dopasowywaniu bąbelków według kolorów i wzorów."
+        },
+        "it": {
+          "purpose": "Un arcade per abbinare bolle contrassegnate da colori e motivi."
+        }
+      }
+    },
+    "pdf-redactor": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A planned tool for marking content to remove from a separate copy of a static PDF."
+        },
+        "hu": {
+          "purpose": "Tervezett eszköz statikus PDF-ek kijelölt tartalmának eltávolításához, külön másolatban."
+        },
+        "de": {
+          "purpose": "Ein geplantes Werkzeug, um Inhalte in einer separaten Kopie einer statischen PDF-Datei zu schwärzen."
+        },
+        "es": {
+          "purpose": "Herramienta prevista para marcar contenido que se quiere eliminar de una copia independiente de un PDF estático."
+        },
+        "fr": {
+          "purpose": "Un outil prévu pour marquer les éléments à retirer d’une copie distincte d’un PDF statique."
+        },
+        "pt-BR": {
+          "purpose": "Ferramenta planejada para marcar conteúdo a ser removido de uma cópia separada de um PDF estático."
+        },
+        "pl": {
+          "purpose": "Planowane narzędzie do zaznaczania treści przeznaczonej do usunięcia z osobnej kopii statycznego pliku PDF."
+        },
+        "it": {
+          "purpose": "Uno strumento previsto per segnare i contenuti da rimuovere da una copia separata di un PDF statico."
+        }
+      }
+    },
+    "garden-planner": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A garden planner for beds, crop rotations and harvests across seasons."
+        },
+        "hu": {
+          "purpose": "Kerttervező az ágyások, a vetésforgó és több szezon termésének követésére."
+        },
+        "de": {
+          "purpose": "Ein Gartenplaner für Beete, Fruchtfolgen und Ernten über mehrere Saisons."
+        },
+        "es": {
+          "purpose": "Un planificador de huerto para bancales, rotaciones y cosechas de varias temporadas."
+        },
+        "fr": {
+          "purpose": "Un carnet de potager pour les parcelles, la rotation des cultures et les récoltes de plusieurs saisons."
+        },
+        "pt-BR": {
+          "purpose": "Um planejador de horta para canteiros, rotação de culturas e colheitas ao longo das safras."
+        },
+        "pl": {
+          "purpose": "Planer ogrodu do śledzenia grządek, płodozmianu i zbiorów przez kolejne sezony."
+        },
+        "it": {
+          "purpose": "Un’agenda per l’orto con aiuole, rotazioni e raccolti di più stagioni."
+        }
+      }
+    },
+    "dog-training": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "Short, reward-based dog training lessons with a practice journal."
+        },
+        "hu": {
+          "purpose": "Rövid, jutalmazásra épülő kutyás leckék gyakorlási naplóval."
+        },
+        "de": {
+          "purpose": "Kurze Hundetrainingslektionen mit Belohnungen und einem Übungstagebuch."
+        },
+        "es": {
+          "purpose": "Lecciones breves de adiestramiento canino con recompensas y un diario de práctica."
+        },
+        "fr": {
+          "purpose": "De courtes leçons d’éducation canine par récompense, avec un carnet de pratique."
+        },
+        "pt-BR": {
+          "purpose": "Lições curtas de adestramento com recompensas e um diário de prática."
+        },
+        "pl": {
+          "purpose": "Krótkie lekcje szkolenia psa oparte na nagradzaniu, z dziennikiem ćwiczeń."
+        },
+        "it": {
+          "purpose": "Brevi lezioni di educazione cinofila basate sui premi, con un diario di pratica."
+        }
+      }
+    },
+    "health-diary": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A personal diary for blood pressure, blood sugar and medication records."
+        },
+        "hu": {
+          "purpose": "Saját napló vérnyomásmérések, vércukorértékek és gyógyszerbevételek feljegyzéséhez."
+        },
+        "de": {
+          "purpose": "Ein persönliches Tagebuch für Blutdruck, Blutzucker und Medikamenteneinnahmen."
+        },
+        "es": {
+          "purpose": "Un diario personal para anotar la presión arterial, la glucemia y la toma de medicamentos."
+        },
+        "fr": {
+          "purpose": "Un carnet personnel pour la tension artérielle, la glycémie et les prises de médicaments."
+        },
+        "pt-BR": {
+          "purpose": "Um diário pessoal para anotar pressão arterial, glicemia e uso de medicamentos."
+        },
+        "pl": {
+          "purpose": "Osobisty dziennik do zapisywania ciśnienia, poziomu cukru i przyjmowania leków."
+        },
+        "it": {
+          "purpose": "Un diario personale per registrare pressione arteriosa, glicemia e assunzione di farmaci."
+        }
+      }
+    },
+    "arrow-exit": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A logic puzzle about finding the order in which arrows can leave a crowded board."
+        },
+        "hu": {
+          "purpose": "Logikai fejtörő, amelyben a nyilak távozási sorrendjét kell megtalálni egy zsúfolt táblán."
+        },
+        "de": {
+          "purpose": "Ein Logikrätsel über die Reihenfolge, in der Pfeile ein dichtes Feld verlassen können."
+        },
+        "es": {
+          "purpose": "Un puzle de lógica para descubrir en qué orden pueden salir las flechas de un tablero lleno."
+        },
+        "fr": {
+          "purpose": "Un jeu de logique pour trouver dans quel ordre des flèches peuvent quitter un plateau encombré."
+        },
+        "pt-BR": {
+          "purpose": "Um quebra-cabeça de lógica para descobrir a ordem de saída das setas em um tabuleiro cheio."
+        },
+        "pl": {
+          "purpose": "Łamigłówka logiczna o kolejności, w jakiej strzałki mogą opuścić zatłoczoną planszę."
+        },
+        "it": {
+          "purpose": "Un rompicapo logico per trovare l’ordine in cui le frecce possono uscire da un tabellone affollato."
+        }
+      }
+    },
+    "ring-unlock": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "A logic puzzle about rotating interlocked rings until they can be lifted free."
+        },
+        "hu": {
+          "purpose": "Logikai fejtörő, amelyben összekapcsolt gyűrűket kell elforgatni, majd kiemelni."
+        },
+        "de": {
+          "purpose": "Ein Logikrätsel, bei dem sich verschlungene Ringe durch Drehen und Herausheben lösen lassen."
+        },
+        "es": {
+          "purpose": "Un puzle de lógica para girar anillos entrelazados hasta poder extraerlos."
+        },
+        "fr": {
+          "purpose": "Un jeu de logique où l’on tourne des anneaux imbriqués pour pouvoir les retirer."
+        },
+        "pt-BR": {
+          "purpose": "Um quebra-cabeça de lógica para girar anéis entrelaçados até conseguir retirá-los."
+        },
+        "pl": {
+          "purpose": "Łamigłówka logiczna o obracaniu splecionych pierścieni tak, aby można było je wyjąć."
+        },
+        "it": {
+          "purpose": "Un rompicapo logico per ruotare anelli intrecciati finché sia possibile sfilarli."
+        }
+      }
+    },
+    "mini-games-2": {
+      "planned": true,
+      "privacyMode": "preliminary",
+      "updated": "2026-11-30",
+      "copy": {
+        "en": {
+          "purpose": "Nine logic games in one collection, each with its own saved progress."
+        },
+        "hu": {
+          "purpose": "Kilenc logikai játék egy gyűjteményben, játékonként külön mentett haladással."
+        },
+        "de": {
+          "purpose": "Neun Logikspiele in einer Sammlung mit jeweils eigenem Spielstand."
+        },
+        "es": {
+          "purpose": "Nueve juegos de lógica en una colección con progreso independiente para cada uno."
+        },
+        "fr": {
+          "purpose": "Neuf jeux de logique dans une collection, chacun avec sa propre progression."
+        },
+        "pt-BR": {
+          "purpose": "Nove jogos de lógica em uma coleção, cada um com progresso próprio."
+        },
+        "pl": {
+          "purpose": "Dziewięć gier logicznych w jednym zbiorze, każda z osobnym zapisem postępów."
+        },
+        "it": {
+          "purpose": "Nove giochi di logica in una raccolta, ciascuno con progressi salvati separatamente."
+        }
+      }
+    }
+  },
+  "preliminaryLabels": {
+    "en": {
+      "title": "Preliminary privacy information",
+      "status": "This app is planned and is not available to download. This page provides preliminary information.",
+      "final": "Before release, the final notice will describe the actual app, its data handling, permissions, software development kits (SDKs) and service providers.",
+      "updated": "Last updated"
+    },
+    "hu": {
+      "title": "Előzetes adatvédelmi tájékoztatás",
+      "status": "Az alkalmazás tervezett, még nem tölthető le. Ez az oldal előzetes tájékoztatást ad.",
+      "final": "A kiadás előtt a tényleges alkalmazás, az adatkezelés, az engedélyek, a felhasznált fejlesztői készletek (SDK-k) és a szolgáltatók alapján készül el a végleges tájékoztató.",
+      "updated": "Utolsó frissítés"
+    },
+    "de": {
+      "title": "Vorläufige Datenschutzhinweise",
+      "status": "Diese App ist geplant und noch nicht zum Download verfügbar. Diese Seite enthält vorläufige Informationen.",
+      "final": "Vor der Veröffentlichung werden die endgültigen Hinweise die tatsächliche App, ihre Datenverarbeitung, Berechtigungen, verwendeten Entwicklungskits (SDKs) und Dienstanbieter beschreiben.",
+      "updated": "Zuletzt aktualisiert"
+    },
+    "es": {
+      "title": "Información preliminar de privacidad",
+      "status": "Esta aplicación está prevista y aún no se puede descargar. Esta página ofrece información preliminar.",
+      "final": "Antes del lanzamiento, el aviso definitivo describirá la aplicación real, el tratamiento de datos, los permisos, los kits de desarrollo (SDK) y los proveedores de servicios que utilice.",
+      "updated": "Última actualización"
+    },
+    "fr": {
+      "title": "Informations préliminaires sur la confidentialité",
+      "status": "Cette application est à l’état de projet et ne peut pas encore être téléchargée. Cette page fournit des informations préliminaires.",
+      "final": "Avant la sortie, la notice définitive décrira l’application telle qu’elle fonctionne, le traitement des données, les autorisations, les kits de développement (SDK) et les prestataires utilisés.",
+      "updated": "Dernière mise à jour"
+    },
+    "pt-BR": {
+      "title": "Informações preliminares de privacidade",
+      "status": "Este aplicativo está em fase de planejamento e ainda não está disponível para download. Esta página apresenta informações preliminares.",
+      "final": "Antes do lançamento, o aviso definitivo descreverá o aplicativo real, o tratamento de dados, as permissões, os kits de desenvolvimento (SDKs) e os prestadores de serviço utilizados.",
+      "updated": "Última atualização"
+    },
+    "pl": {
+      "title": "Wstępne informacje o prywatności",
+      "status": "Aplikacja jest planowana i nie można jej jeszcze pobrać. Ta strona zawiera wstępne informacje.",
+      "final": "Przed wydaniem powstanie ostateczna informacja opisująca działającą aplikację, przetwarzanie danych, uprawnienia, użyte pakiety programistyczne (SDK) i dostawców usług.",
+      "updated": "Ostatnia aktualizacja"
+    },
+    "it": {
+      "title": "Informativa preliminare sulla privacy",
+      "status": "L’app è in fase di progettazione e non è ancora disponibile per il download. Questa pagina fornisce informazioni preliminari.",
+      "final": "Prima del rilascio, l’informativa definitiva descriverà l’app effettiva, il trattamento dei dati, le autorizzazioni, i kit di sviluppo (SDK) e i fornitori di servizi utilizzati.",
+      "updated": "Ultimo aggiornamento"
     }
   }
 }

@@ -1,6 +1,6 @@
 # JN86VI website
 
-Static GitHub Pages website for JN86VI, with 25 app presentations in eight
+Static GitHub Pages website for JN86VI, with 42 app presentations in eight
 languages: English, Hungarian, German, Spanish, French, Brazilian Portuguese,
 Polish and Italian.
 
@@ -8,7 +8,7 @@ Content authority: the current JN86 App Portfolio and Roadmap, Design Guide
 and each app’s canonical Functional Specification in the separate JN86 repo.
 Ott e!, Unit Converter and Age & Date Toolkit are Available. Fraction
 Calculator, Material Calculator and Mini Games are Coming soon. The other
-19 apps are In the works.
+36 apps are In the works.
 Ott e!'s public production listing was verified without a tester account on
 2026-11-02: [Ott e! on Google Play](https://play.google.com/store/apps/details?id=hu.jn86.otte).
 Its closed test has ended according to the owner's publication update.
@@ -20,7 +20,7 @@ owner. Its public listing was checked without a tester account on that date.
 Fraction Calculator remains in closed testing and has no public Play link.
 No release date is promised for the remaining apps.
 The separate product-stage field distinguishes the six implemented apps from
-the other 19 planned apps. The site hides it for released apps. Mini Games uses
+the other 36 planned apps. The site hides it for released apps. Mini Games uses
 a localized review notice while Google Play reviews its closed test release.
 Material Calculator uses the Coming soon status and the In development
 stage with no public Play link.
@@ -28,7 +28,7 @@ stage with no public Play link.
 `assets/portfolio-v2.js` contains names, statuses and all eight translations.
 Cards, detail pages, the home showcase, all four home counters and the Contact
 page's released-app Play links use this same data. The current counters are
-25 portfolio apps = 3 released + 3 coming soon + 19 in the works. The homepage
+42 portfolio apps = 3 released + 3 coming soon + 36 in the works. The homepage
 showcase puts FC, MC and Mini Games in that order. The homepage also links to
 the JN86VI developer page on Google Play.
 The ADT detail page uses the seven approved English Play images in
@@ -41,7 +41,7 @@ Each app description has complete copy for every supported language.
 including useful English HTML for search engines and visitors without JavaScript.
 Existing Unit Converter, Ott e! and Dialer URLs remain valid.
 
-Each app uses its own approved icon from JN86 `Assets/Icons`. The source-to-web
+Each app uses its own approved icon from JN86 `Assets/Icons` or the approved `Assets/production` store artwork. The source-to-web
 mapping, SHA-256 hashes and copy actions are in `assets/icon-inventory.json`.
 Icons are copied without redrawing or regenerating the canonical assets.
 
@@ -78,7 +78,7 @@ save the browser validation report and screenshots outside the repository.
 `assets/app-details.json` supplies detailed, app-specific function explanations
 in all eight languages. The generated `app-details-data.js`, scoped
 `app-details.js` and `app-details.css` render the descriptions with native
-expandable sections. The generator requires all 25 descriptions. Planned
+expandable sections. The generator requires all 42 descriptions. Planned
 pages identify their planned availability; descriptions must be checked
 against actual implementations before launch.
 Ott e!'s optional `safety` entry supplies its screen/device damage warning
@@ -139,15 +139,25 @@ views and Mini Games policy navigation. The November 13 UC/MC test pins
 that publication's scope. Replay it against the corresponding historical
 tree to check that deployment.
 
-The privacy catalog links to all 25 dedicated pages. Inventory, checkpoints
+The privacy catalog links to all 42 dedicated pages. Inventory, checkpoints
 and the Hungarian closeout report are under `docs/w7-portfolio/`.
 The validator checks full content localization on every app/privacy route,
 in addition to portfolio, icons, navigation, links and lifecycle behavior.
 
 The 2026-10-12 description coverage, source pins, per-app checkpoints and
 validation evidence are under `docs/details-restoration-20261012/`. Run
-`tests/validate-detail-content.cjs` for all 25 descriptions in eight languages
+`tests/validate-detail-content.cjs` for all 42 descriptions in eight languages
 at three widths. It also checks native section keyboard behavior, localization
 without changing expanded state and the current public function anchors.
 The October file hashes in that evidence directory describe the original
 restoration. `REPORT_DIR` optionally saves per-app reports.
+
+The 17 planned additions use localized names from the source title register. Their individual privacy URLs use the optional `preliminary` mode in `assets/app-pages.json`. Each page states its purpose, planning status, contact and publication date in all eight languages. Replace that notice at the same URL after verifying the actual app before release.
+
+The generator also builds the English catalog cards, privacy links and home counters. Run `python3 tests/validate-web-42.py` for the pinned legacy content, new-name and icon checks, sitemap and negative controls. The [handoff and route list](docs/web-42-20261130/Jelentes.md) records the publication checks.
+
+`tests/validate-web-42.cjs` checks the served pages in Chrome, including the
+English pages with scripting disabled. Set `BASE_URL` to the preview or Pages
+root. An optional `BASELINE_URL` pointing to the original website additionally
+compares visible text, metadata, links and images in 400 legacy route/language
+combinations. Set `OUTPUT_DIR` to a directory outside the site to retain screenshots.

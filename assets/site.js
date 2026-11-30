@@ -246,6 +246,10 @@ const releaseLabels = {
 for (const lang of L) Object.assign(ui[lang], publicLabels[lang], releaseLabels[lang], {app_help:appHelp[lang], availability_soon:soonAvailability[lang]});
 function tr(lang, key) { return ui[lang]?.[key] ?? ui.en[key] ?? key; }
 
+function appName(app, lang) {
+  return app.names?.[lang] || app.name;
+}
+
 function renderApps(lang) {
   const grid = document.getElementById('appGrid');
   if (!grid) return;
@@ -261,16 +265,20 @@ function renderApps(lang) {
     const icon = app.icon ? `<img class="app-icon" src="${app.icon}" width="70" height="70" alt="">` : '';
     const stage = app.status === 'released' ? '' : `<span class="badge neutral" data-app-stage>${tr(lang, app.productStage === 'planned' ? 'status_plan' : 'status_dev')}</span>`;
     const status = `<span class="badge ${app.status}">${tr(lang, 'status_' + app.status)}</span>`;
+    const name = appName(app, lang);
     card.innerHTML = `${icon}${status} ${stage}
-      <h2>${app.name}</h2><p>${app.copy[lang].summary}</p>
-      <a class="more" href="apps/${app.id}.html" aria-label="${tr(lang, 'details')}: ${app.name}">${tr(lang, 'details')} →</a>`;
+      <h2></h2><p></p>
+      <a class="more" href="apps/${app.id}.html">${tr(lang, 'details')} →</a>`;
+    card.querySelector('h2').textContent = name;
+    card.querySelector('p').textContent = app.copy[lang].summary;
+    card.querySelector('.more').setAttribute('aria-label', `${tr(lang, 'details')}: ${name}`);
     const playUrl = getPlayUrl(app);
     if (playUrl) {
       const play = document.createElement('a');
       play.className = 'btn secondary play-link';
       play.href = playUrl;
       play.textContent = tr(lang, 'play_cta');
-      play.setAttribute('aria-label', `${tr(lang, 'play_cta')}: ${app.name}`);
+      play.setAttribute('aria-label', `${tr(lang, 'play_cta')}: ${name}`);
       card.appendChild(play);
     }
     grid.appendChild(card);

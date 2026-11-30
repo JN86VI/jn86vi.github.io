@@ -8,7 +8,9 @@ const work = path.join(root, 'docs/details-restoration-20261012');
 const data = JSON.parse(fs.readFileSync(path.join(root, 'assets/app-details.json')));
 const coverage = JSON.parse(fs.readFileSync(path.join(work, 'coverage.json')));
 const portfolio = JSON.parse(fs.readFileSync(path.join(work, '..', 'w7-portfolio', 'catalog.json')));
-assert.deepEqual(Object.keys(data.apps).sort(), portfolio.apps.map(a => a.id).sort(), 'Complete portfolio descriptions required');
+const expected = require('./fixtures/web-42.json');
+const additions = new Set(expected.apps.map(app => app.slug));
+assert.deepEqual(Object.keys(data.apps).sort(), [...portfolio.apps.map(a => a.id), ...additions].sort(), 'Complete portfolio descriptions required');
 assert.deepEqual(data.locales, ['en','hu','de','es','fr','pt-BR','pl','it']);
 const ids = process.env.APP_ID ? [process.env.APP_ID] : Object.keys(data.apps);
 const locales = process.env.LANGS ? process.env.LANGS.split(',') : data.locales;
@@ -16,7 +18,7 @@ const banned = /\b(?:v[12](?:\.\d+)?|roadmap|scope|contract|registry|implementat
 const retired = id => id === 'uc-dedication' || id.endsWith('-egg');
 const additional = {'fraction-calculator': ['frc-history']};
 const updatedAnchors = {'mg-2048': 'mg-2248'};
-const expectedAnchors = id => [
+const expectedAnchors = id => additions.has(id) ? expected.detailAnchors : [
   ...coverage[id].map(item=>item.web_anchor).filter(id=>!retired(id)).map(anchor=>updatedAnchors[anchor] || anchor),
   ...(additional[id] || [])
 ];

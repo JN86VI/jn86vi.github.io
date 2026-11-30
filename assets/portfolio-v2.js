@@ -2559,6 +2559,1842 @@ const portfolioApps = [
     },
     "playUrl": null,
     "productStage": "planned"
+  },
+  {
+    "id": "warehouse-robot",
+    "name": "Warehouse Robot Puzzle",
+    "names": {
+      "en": "Warehouse Robot Puzzle",
+      "hu": "Raktári robot – Logikai játék",
+      "de": "Lagerroboter: Logikrätsel",
+      "es": "Robot de almacén: puzle",
+      "fr": "Robot d’entrepôt : casse-tête",
+      "pt-BR": "Robô do armazém: quebra-cabeça",
+      "pl": "Robot magazynowy: łamigłówka",
+      "it": "Robot di magazzino: rompicapo"
+    },
+    "status": "creating",
+    "icon": "assets/icons/warehouse-robot.png?v=5108db24c2a0",
+    "copy": {
+      "en": {
+        "summary": "A turn-based warehouse puzzle about getting damaged machines to the repair bay.",
+        "overview": "A conveyor can move several objects after a single command. The planned solo campaign asks you to read the belt directions and find a route while the robot still has energy.",
+        "features": [
+          "Moving and waiting",
+          "Gates and repair bays",
+          "100 solo puzzles",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Körökre osztott raktári fejtörő, amelyben sérült gépeket kell a javítóállásra juttatni.",
+        "overview": "Egyetlen parancs után a szalag több tárgyat is elmozdíthat. A tervezett egyjátékos kampányban a szalagok irányát és a robot maradék energiáját is érdemes figyelni.",
+        "features": [
+          "Lépés és várakozás",
+          "Kapuk és javítóállások",
+          "100 egyjátékos pálya",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein rundenbasiertes Lagerrätsel rund um den Transport beschädigter Maschinen zur Reparatur.",
+        "overview": "Nach einem einzigen Befehl kann ein Förderband mehrere Gegenstände bewegen. In der geplanten Solokampagne zählen die Laufrichtung der Bänder und die verbleibende Energie des Roboters.",
+        "features": [
+          "Gehen und Warten",
+          "Tore und Reparaturplätze",
+          "100 Einzelspieler-Rätsel",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un rompecabezas por turnos para llevar máquinas averiadas al puesto de reparación.",
+        "overview": "Una cinta puede mover varios objetos tras una sola orden. En la campaña individual prevista habrá que observar la dirección de las cintas y la energía que le queda al robot.",
+        "features": [
+          "Moverse y esperar",
+          "Puertas y puestos de reparación",
+          "100 puzles individuales",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu de réflexion au tour par tour pour acheminer des machines en panne vers leur atelier.",
+        "overview": "Un convoyeur peut déplacer plusieurs objets après une seule commande. Dans la campagne solo prévue, il faudra tenir compte du sens des tapis et de l’énergie restante du robot.",
+        "features": [
+          "Avancer ou attendre",
+          "Portes et postes de réparation",
+          "100 énigmes en solo",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um quebra-cabeça por turnos para levar máquinas danificadas até o posto de reparo.",
+        "overview": "Uma esteira pode mover vários objetos depois de um único comando. Na campanha individual planejada, será preciso observar o sentido das esteiras e a energia restante do robô.",
+        "features": [
+          "Mover ou esperar",
+          "Portões e postos de reparo",
+          "100 desafios individuais",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Turowa łamigłówka o dostarczaniu uszkodzonych maszyn na stanowiska naprawcze.",
+        "overview": "Po jednym poleceniu taśmociąg może przesunąć kilka przedmiotów. W planowanej kampanii dla jednej osoby liczą się kierunki taśm i zapas energii robota.",
+        "features": [
+          "Ruch i czekanie",
+          "Bramy i stanowiska naprawcze",
+          "100 zagadek dla jednej osoby",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un rompicapo a turni in cui portare macchine guaste alle postazioni di riparazione.",
+        "overview": "Dopo un singolo comando un nastro può spostare più oggetti. Nella campagna in solitaria prevista conteranno il verso dei nastri e l’energia rimasta al robot.",
+        "features": [
+          "Muoversi o attendere",
+          "Porte e postazioni di riparazione",
+          "100 rompicapi in solitaria",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "rockfall-rescue",
+    "name": "Rockfall Rescue",
+    "names": {
+      "en": "Rockfall Rescue",
+      "hu": "Bányamentő",
+      "de": "Rettung im Bergwerk",
+      "es": "Rescate en la mina",
+      "fr": "Sauvetage à la mine",
+      "pt-BR": "Resgate na mina",
+      "pl": "Ratunek w kopalni",
+      "it": "Salvataggio in miniera"
+    },
+    "status": "creating",
+    "icon": "assets/icons/rockfall-rescue.png?v=3f12ca9ee0e0",
+    "copy": {
+      "en": {
+        "summary": "A mining puzzle about freeing trapped miners and finding a way out.",
+        "overview": "The planned mine changes as you dig. Removing the ground beneath a rock can change the escape route on the next turn.",
+        "features": [
+          "Digging and rescue",
+          "100 solo levels",
+          "Local team play and races",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Bányászós fejtörő, amelyben ki kell szabadítani a bent rekedteket és kijutni a bányából.",
+        "overview": "A tervezett játékban az ásás átalakítja a járatokat. Ha egy szikla alól eltűnik a talaj, a következő körre változhat a menekülőút.",
+        "features": [
+          "Ásás és mentés",
+          "100 egyjátékos pálya",
+          "Helyi csapatjáték és verseny",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Grubenrätsel über die Rettung verschütteter Bergleute und den Weg ins Freie.",
+        "overview": "Beim Graben sollen sich die Stollen verändern. Fehlt einem Felsen die Stütze, kann der Rückweg schon im nächsten Zug anders aussehen.",
+        "features": [
+          "Graben und Retten",
+          "100 Sololevel",
+          "Lokales Teamspiel und Rennen",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un puzle minero para rescatar a quienes han quedado atrapados y encontrar la salida.",
+        "overview": "Al excavar cambiarían los túneles. Quitar el suelo bajo una roca podría alterar la ruta de escape en el turno siguiente.",
+        "features": [
+          "Excavación y rescate",
+          "100 niveles en solitario",
+          "Cooperación y carreras locales",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu de réflexion minier pour secourir des mineurs bloqués et rejoindre la sortie.",
+        "overview": "Creuser modifierait les galeries. Retirer la terre sous un rocher pourrait changer le chemin du retour dès le tour suivant.",
+        "features": [
+          "Creuser et secourir",
+          "100 niveaux en solo",
+          "Coopération et courses locales",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um quebra-cabeça de mineração para resgatar mineiros presos e encontrar a saída.",
+        "overview": "A escavação mudaria os túneis. Tirar a terra debaixo de uma rocha poderia alterar a rota de fuga no turno seguinte.",
+        "features": [
+          "Escavação e resgate",
+          "100 fases individuais",
+          "Cooperação e corridas locais",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Górnicza łamigłówka o ratowaniu uwięzionych osób i szukaniu wyjścia.",
+        "overview": "Kopanie ma zmieniać układ tuneli. Usunięcie ziemi spod głazu może już w następnej turze zmienić drogę powrotną.",
+        "features": [
+          "Kopanie i ratunek",
+          "100 plansz solo",
+          "Lokalna współpraca i wyścigi",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un rompicapo in miniera per salvare i minatori intrappolati e raggiungere l’uscita.",
+        "overview": "Scavare cambierebbe le gallerie. Togliere il terreno sotto una roccia potrebbe modificare la via di fuga già al turno successivo.",
+        "features": [
+          "Scavi e salvataggi",
+          "100 livelli in solitaria",
+          "Cooperazione e gare locali",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "beach-defense",
+    "name": "Beach Defense: Survival",
+    "names": {
+      "en": "Beach Defense: Survival",
+      "hu": "Partvédelem: Túlélés",
+      "de": "Küstenverteidigung",
+      "es": "Defensa de la playa",
+      "fr": "Défense de la plage",
+      "pt-BR": "Defesa da praia",
+      "pl": "Obrona wybrzeża",
+      "it": "Difesa della spiaggia"
+    },
+    "status": "creating",
+    "icon": "assets/icons/beach-defense.png?v=91c4cdb89995",
+    "copy": {
+      "en": {
+        "summary": "A fictional 2D arcade game set on a beach under attack.",
+        "overview": "The planned game puts the player at a fixed spot on screen. Short missions and a separate survival run would offer different challenges.",
+        "features": [
+          "On-screen aiming",
+          "50 missions",
+          "Endless survival",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Fiktív, kétdimenziós ügyességi játék egy támadás alatt álló partszakaszon.",
+        "overview": "A terv szerint a játékos egy rögzített pontról irányítja a céljelet. A rövid küldetések és a külön túlélőfutam más-más kihívást adnának.",
+        "features": [
+          "Célzás a képernyőn",
+          "50 küldetés",
+          "Végtelen túlélőmód",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein fiktives 2D-Arcadespiel an einem umkämpften Strand.",
+        "overview": "Im geplanten Spiel bleibt die Position auf dem Bildschirm fest. Kurze Missionen und ein eigener Überlebensmodus sollen unterschiedliche Herausforderungen bieten.",
+        "features": [
+          "Zielen auf dem Bildschirm",
+          "50 Missionen",
+          "Endloses Überleben",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un juego arcade ficticio en 2D ambientado en una playa bajo ataque.",
+        "overview": "El jugador ocuparía un punto fijo en pantalla. Las misiones breves y una partida de supervivencia independiente ofrecerían retos distintos.",
+        "features": [
+          "Puntería en pantalla",
+          "50 misiones",
+          "Supervivencia sin fin",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu d’arcade fictif en 2D sur une plage prise d’assaut.",
+        "overview": "Le joueur occuperait un point fixe à l’écran. De courtes missions et un mode de survie indépendant proposeraient des défis différents.",
+        "features": [
+          "Visée à l’écran",
+          "50 missions",
+          "Survie sans fin",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um jogo de fliperama fictício em 2D em uma praia sob ataque.",
+        "overview": "O jogador ficaria em um ponto fixo na tela. Missões curtas e um modo de sobrevivência separado trariam desafios diferentes.",
+        "features": [
+          "Mira na tela",
+          "50 missões",
+          "Sobrevivência sem fim",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Fikcyjna gra zręcznościowa 2D na atakowanej plaży.",
+        "overview": "Gracz miałby zajmować stałe miejsce na ekranie. Krótkie misje i osobny tryb przetrwania stawiałyby przed nim różne wyzwania.",
+        "features": [
+          "Celowanie na ekranie",
+          "50 misji",
+          "Przetrwanie bez końca",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un gioco arcade di fantasia in 2D ambientato su una spiaggia sotto attacco.",
+        "overview": "Il giocatore occuperebbe una posizione fissa sullo schermo. Le missioni brevi e la modalità sopravvivenza separata offrirebbero sfide diverse.",
+        "features": [
+          "Mira sullo schermo",
+          "50 missioni",
+          "Sopravvivenza senza fine",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "package-catcher",
+    "name": "Package Catcher",
+    "names": {
+      "en": "Package Catcher",
+      "hu": "Csomagelkapó",
+      "de": "Pakete fangen",
+      "es": "Atrapa los paquetes",
+      "fr": "Attrape les colis",
+      "pt-BR": "Pegue as encomendas",
+      "pl": "Łap paczki",
+      "it": "Acchiappa i pacchi"
+    },
+    "status": "creating",
+    "icon": "assets/icons/package-catcher.png?v=08be61e41505",
+    "copy": {
+      "en": {
+        "summary": "A catching game about sliding a basket beneath falling parcels.",
+        "overview": "The plan mixes quick decisions with rewards earned through play. Catch useful parcels and let hazardous objects fall past.",
+        "features": [
+          "Sideways movement",
+          "50 challenges",
+          "15 basket designs and endless play",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Ügyességi játék, amelyben oldalra húzott kosárral lehet elkapni a hulló csomagokat.",
+        "overview": "A tervek szerint a gyors döntésekért játékkal megszerezhető jutalom járna. A jó csomagokat el kell kapni, a veszélyes tárgyakat át kell engedni.",
+        "features": [
+          "Oldalirányú mozgás",
+          "50 kihívás",
+          "15 kosárminta és végtelen játék",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Fangspiel mit einem Korb für herabfallende Pakete.",
+        "overview": "Schnelle Entscheidungen sollen mit erspielbaren Mustern belohnt werden. Gute Pakete gehören in den Korb, gefährliche Gegenstände dürfen vorbeifallen.",
+        "features": [
+          "Seitlich bewegen",
+          "50 Herausforderungen",
+          "15 Korbmuster und Endlosrunde",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un juego de atrapar paquetes que caen moviendo una cesta.",
+        "overview": "Habría que decidir deprisa qué paquetes recoger y qué objetos peligrosos dejar pasar. Las recompensas se conseguirían jugando.",
+        "features": [
+          "Movimiento lateral",
+          "50 desafíos",
+          "15 diseños de cesta y juego sin fin",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu d’adresse pour attraper des colis qui tombent dans un panier mobile.",
+        "overview": "Il faudrait choisir vite quels colis attraper et quels objets dangereux laisser passer. Les récompenses se gagneraient en jouant.",
+        "features": [
+          "Déplacement latéral",
+          "50 défis",
+          "15 motifs de panier et partie sans fin",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um jogo de pegar pacotes que caem deslizando um cesto.",
+        "overview": "A ideia é decidir rapidamente quais pacotes pegar e quais objetos perigosos deixar passar. As recompensas seriam conquistadas jogando.",
+        "features": [
+          "Movimento lateral",
+          "50 desafios",
+          "15 estampas de cesto e modo sem fim",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Gra zręcznościowa o łapaniu spadających paczek do przesuwanego kosza.",
+        "overview": "Trzeba byłoby szybko wybierać paczki do złapania i przepuszczać niebezpieczne przedmioty. Nagrody zdobywałoby się podczas gry.",
+        "features": [
+          "Ruch na boki",
+          "50 wyzwań",
+          "15 wzorów kosza i gra bez końca",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un gioco di abilità in cui far scorrere un cesto sotto i pacchi in caduta.",
+        "overview": "Bisognerebbe scegliere rapidamente i pacchi da raccogliere e lasciar passare gli oggetti pericolosi. Le ricompense si otterrebbero giocando.",
+        "features": [
+          "Movimento laterale",
+          "50 sfide",
+          "15 motivi per il cesto e gioco infinito",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "paddle-vault",
+    "name": "Paddle Vault: Brick Game",
+    "names": {
+      "en": "Paddle Vault: Brick Game",
+      "hu": "Téglatörő: Ütő és labda",
+      "de": "Paddle Vault: Steine knacken",
+      "es": "Paddle Vault: Rompebloques",
+      "fr": "Paddle Vault : Casse-briques",
+      "pt-BR": "Paddle Vault: Quebra-blocos",
+      "pl": "Paddle Vault: Rozbij cegły",
+      "it": "Paddle Vault: Rompimattoni"
+    },
+    "status": "creating",
+    "icon": "assets/icons/paddle-vault.png?v=853c18a479e1",
+    "copy": {
+      "en": {
+        "summary": "A paddle-and-ball arcade game with brick patterns to break.",
+        "overview": "Where the ball meets the paddle would shape its next bounce. The planned boards invite players to try different angles to reach the remaining bricks.",
+        "features": [
+          "Paddle control",
+          "100 campaign levels",
+          "Endless score chase",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Ütős-labdás ügyességi játék, amelyben téglaalakzatokat kell lebontani.",
+        "overview": "A tervek szerint a labda attól függően pattanna tovább, hol találja el az ütőt. A még álló téglákhoz más-más szögből érdemes próbálkozni.",
+        "features": [
+          "Az ütő irányítása",
+          "100 kampánypálya",
+          "Végtelen pontfutam",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Arcade-Spiel mit Schläger, Ball und Ziegelmustern zum Abräumen.",
+        "overview": "Die Stelle, an der der Ball den Schläger trifft, soll die Richtung bestimmen. Unterschiedliche Winkel könnten helfen, die letzten Ziegel zu erreichen.",
+        "features": [
+          "Schlägersteuerung",
+          "100 Kampagnenlevel",
+          "Endlose Punktejagd",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un arcade de pala y pelota con formaciones de ladrillos para romper.",
+        "overview": "El punto de contacto con la pala determinaría el rebote. Probar distintos ángulos ayudaría a alcanzar los ladrillos restantes.",
+        "features": [
+          "Control de la pala",
+          "100 niveles de campaña",
+          "Puntuación sin fin",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un casse-briques avec une raquette, une balle et des motifs à démolir.",
+        "overview": "Le point de contact sur la raquette déterminerait le rebond. Varier l’angle permettrait de viser les dernières briques.",
+        "features": [
+          "Contrôle de la raquette",
+          "100 niveaux de campagne",
+          "Course au score sans fin",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um jogo de raquete e bola com formações de tijolos para quebrar.",
+        "overview": "O ponto de contato com a raquete definiria o rebote. Experimentar ângulos diferentes ajudaria a alcançar os tijolos restantes.",
+        "features": [
+          "Controle da raquete",
+          "100 fases de campanha",
+          "Pontuação sem fim",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Gra zręcznościowa z paletką, piłką i układami cegieł do rozbicia.",
+        "overview": "Miejsce trafienia w paletkę ma wpływać na kierunek odbicia. Różne kąty pomogłyby sięgnąć ostatnich cegieł.",
+        "features": [
+          "Sterowanie paletką",
+          "100 poziomów kampanii",
+          "Gra na rekord bez końca",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un gioco arcade con racchetta, palla e formazioni di mattoni da rompere.",
+        "overview": "Il punto di contatto sulla racchetta determinerebbe il rimbalzo. Provare angoli diversi aiuterebbe a raggiungere gli ultimi mattoni.",
+        "features": [
+          "Controllo della racchetta",
+          "100 livelli di campagna",
+          "Caccia al record senza fine",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "clean-and-mess",
+    "name": "Clean & Mess Up",
+    "names": {
+      "en": "Clean & Mess Up",
+      "hu": "Tisztíts és koszolj!",
+      "de": "Putzen und Kleckern",
+      "es": "Limpia y ensucia",
+      "fr": "Nettoie et salis",
+      "pt-BR": "Limpe e faça bagunça",
+      "pl": "Sprzątaj i brudź",
+      "it": "Pulisci e sporca"
+    },
+    "status": "creating",
+    "icon": "assets/icons/clean-and-mess.png?v=008b84ace24f",
+    "copy": {
+      "en": {
+        "summary": "A free-play activity for cleaning a surface and making it messy again.",
+        "overview": "The plan gives equal room to wiping and making marks. Players would decide when a surface is finished, without having to beat a clock or earn points.",
+        "features": [
+          "20 surfaces",
+          "Five cleaning tools",
+          "Five tools for making a mess",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Szabad játék, amelyben egy felület megtisztítható, majd újra összekoszolható.",
+        "overview": "A tervben a törlés és a nyomhagyás egyformán fontos. A játékos dönthetné el, mikor van kész, időkorlát és kötelező pontgyűjtés nélkül.",
+        "features": [
+          "20 felület",
+          "Öt tisztítóeszköz",
+          "Öt koszolóeszköz",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Freies Spiel zum Reinigen und erneuten Verschmutzen einer Oberfläche.",
+        "overview": "Wischen und Spuren hinterlassen sollen gleichwertig sein. Wann eine Fläche fertig ist, entscheidet man selbst, ohne Zeitdruck oder Pflichtpunkte.",
+        "features": [
+          "20 Oberflächen",
+          "Fünf Reinigungswerkzeuge",
+          "Fünf Werkzeuge für neue Spuren",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un espacio de juego libre para limpiar una superficie y volver a ensuciarla.",
+        "overview": "Limpiar y dejar marcas tendrían el mismo protagonismo. Cada persona decidiría cuándo terminar, sin reloj ni puntuación obligatoria.",
+        "features": [
+          "20 superficies",
+          "Cinco herramientas de limpieza",
+          "Cinco herramientas para ensuciar",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un espace de jeu libre pour nettoyer une surface puis la salir de nouveau.",
+        "overview": "Effacer et laisser des traces auraient la même place. Chacun choisirait quand terminer, sans chronomètre ni score imposé.",
+        "features": [
+          "20 surfaces",
+          "Cinq outils de nettoyage",
+          "Cinq outils pour salir",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um espaço de brincadeira livre para limpar uma superfície e sujá-la de novo.",
+        "overview": "Limpar e deixar marcas teriam a mesma importância. Cada pessoa decidiria quando terminar, sem cronômetro ou pontuação obrigatória.",
+        "features": [
+          "20 superfícies",
+          "Cinco ferramentas de limpeza",
+          "Cinco ferramentas para sujar",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Swobodna zabawa w czyszczenie powierzchni i ponowne jej brudzenie.",
+        "overview": "Ścieranie i zostawianie śladów mają być równie ważne. Gracz sam wybierałby moment zakończenia, bez presji czasu i obowiązkowych punktów.",
+        "features": [
+          "20 powierzchni",
+          "Pięć narzędzi do czyszczenia",
+          "Pięć narzędzi do brudzenia",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Uno spazio di gioco libero per pulire una superficie e sporcarla di nuovo.",
+        "overview": "Pulire e lasciare tracce avrebbero pari spazio. Si potrebbe decidere quando fermarsi, senza limiti di tempo o punteggi obbligatori.",
+        "features": [
+          "20 superfici",
+          "Cinque strumenti per pulire",
+          "Cinque strumenti per sporcare",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "neon-kaleidoscope",
+    "name": "Neon Kaleidoscope Drawing",
+    "names": {
+      "en": "Neon Kaleidoscope Drawing",
+      "hu": "Neon kaleidoszkóp",
+      "de": "Neon-Kaleidoskop zeichnen",
+      "es": "Dibujo con caleidoscopio neón",
+      "fr": "Dessin au kaléidoscope néon",
+      "pt-BR": "Desenho com caleidoscópio neon",
+      "pl": "Neonowy kalejdoskop",
+      "it": "Disegna col caleidoscopio neon"
+    },
+    "status": "creating",
+    "icon": "assets/icons/neon-kaleidoscope.png?v=47fa8d168d10",
+    "copy": {
+      "en": {
+        "summary": "A drawing space for turning finger strokes into glowing radial patterns.",
+        "overview": "The planned canvas repeats a stroke around a centre as it is drawn. A work in progress could stay editable even after a still image is exported.",
+        "features": [
+          "Ten brushes",
+          "Ten symmetry settings",
+          "Editable gallery and PNG",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Rajzfelület, ahol az ujj mozdulatából fénylő, körszimmetrikus minta születhet.",
+        "overview": "A tervezett vászon már rajzolás közben megsokszorozná a vonást a középpont körül. Az alkotás az állókép exportálása után is szerkeszthető maradhatna.",
+        "features": [
+          "Tíz ecset",
+          "Tíz szimmetriabeállítás",
+          "Szerkeszthető galéria és PNG",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Eine Zeichenfläche für leuchtende, kreisförmige Muster aus Fingerstrichen.",
+        "overview": "Ein Strich soll beim Zeichnen um einen Mittelpunkt wiederholt werden. Auch nach dem Bildexport könnte das Werk bearbeitbar bleiben.",
+        "features": [
+          "Zehn Pinsel",
+          "Zehn Symmetrieeinstellungen",
+          "Bearbeitbare Galerie und PNG",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un lienzo para convertir trazos con el dedo en patrones radiales luminosos.",
+        "overview": "El trazo se repetiría alrededor de un centro mientras se dibuja. La obra podría seguir siendo editable tras exportar una imagen fija.",
+        "features": [
+          "Diez pinceles",
+          "Diez ajustes de simetría",
+          "Galería editable y PNG",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un espace de dessin pour transformer un trait du doigt en motifs lumineux autour d’un centre.",
+        "overview": "Le trait se répéterait autour du centre à mesure qu’on le dessine. L’œuvre resterait modifiable après l’export d’une image fixe.",
+        "features": [
+          "Dix pinceaux",
+          "Dix réglages de symétrie",
+          "Galerie modifiable et PNG",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Uma tela para transformar traços do dedo em padrões radiais luminosos.",
+        "overview": "O traço se repetiria ao redor do centro enquanto fosse desenhado. A obra poderia continuar editável depois da exportação de uma imagem estática.",
+        "features": [
+          "Dez pincéis",
+          "Dez ajustes de simetria",
+          "Galeria editável e PNG",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Płótno do tworzenia świetlistych, promienistych wzorów ruchem palca.",
+        "overview": "Kreska ma powtarzać się wokół środka już podczas rysowania. Po wyeksportowaniu obrazu praca nadal mogłaby pozostać edytowalna.",
+        "features": [
+          "Dziesięć pędzli",
+          "Dziesięć ustawień symetrii",
+          "Edytowalna galeria i PNG",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Una tela per trasformare i tratti del dito in motivi luminosi disposti a raggiera.",
+        "overview": "Il tratto si ripeterebbe attorno a un centro mentre si disegna. L’opera potrebbe restare modificabile anche dopo l’esportazione di un’immagine fissa.",
+        "features": [
+          "Dieci pennelli",
+          "Dieci impostazioni di simmetria",
+          "Galleria modificabile e PNG",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "pottery-wheel",
+    "name": "Pottery Wheel: Clay Art",
+    "names": {
+      "en": "Pottery Wheel: Clay Art",
+      "hu": "Fazekasműhely – Korongozás",
+      "de": "Töpfern auf der Drehscheibe",
+      "es": "Torno de alfarero",
+      "fr": "Tour de potier : art en argile",
+      "pt-BR": "Roda de oleiro: arte em argila",
+      "pl": "Koło garncarskie",
+      "it": "Tornio da vasaio"
+    },
+    "status": "creating",
+    "icon": "assets/icons/pottery-wheel.png?v=e415e2fdf31e",
+    "copy": {
+      "en": {
+        "summary": "A virtual pottery wheel for shaping clay and decorating vessels.",
+        "overview": "The planned workshop follows a pot from its first outline to its finish. A saved piece could be reopened to try a different decoration.",
+        "features": [
+          "Ten starting shapes",
+          "Paint and decoration",
+          "Ten glazes and a gallery",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Virtuális fazekaskorong agyagedények formázásához és díszítéséhez.",
+        "overview": "A tervezett műhelyben az első körvonaltól a kész felületig alakítható az edény. A mentett tárgyat újra meg lehetne nyitni másféle díszítéshez.",
+        "features": [
+          "Tíz kiinduló forma",
+          "Festés és díszítés",
+          "Tíz máz és saját galéria",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Eine virtuelle Töpferscheibe zum Formen und Verzieren von Gefäßen.",
+        "overview": "Die geplante Werkstatt begleitet ein Gefäß vom ersten Umriss bis zur fertigen Oberfläche. Ein gespeichertes Stück ließe sich für eine andere Verzierung wieder öffnen.",
+        "features": [
+          "Zehn Ausgangsformen",
+          "Bemalen und Verzieren",
+          "Zehn Glasuren und eine Galerie",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un torno virtual para modelar arcilla y decorar vasijas.",
+        "overview": "El taller previsto acompañaría la pieza desde el contorno inicial hasta el acabado. Sería posible reabrir una obra guardada para probar otra decoración.",
+        "features": [
+          "Diez formas iniciales",
+          "Pintura y decoración",
+          "Diez esmaltes y una galería",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un tour de potier virtuel pour façonner l’argile et décorer des récipients.",
+        "overview": "L’atelier prévu accompagnerait la pièce de la première silhouette à la finition. Une création enregistrée pourrait être rouverte pour essayer un autre décor.",
+        "features": [
+          "Dix formes de départ",
+          "Peinture et motifs",
+          "Dix glaçures et une galerie",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um torno virtual para modelar argila e decorar vasos.",
+        "overview": "A oficina planejada acompanharia a peça do primeiro contorno ao acabamento. Uma criação salva poderia ser reaberta para experimentar outra decoração.",
+        "features": [
+          "Dez formas iniciais",
+          "Pintura e decoração",
+          "Dez esmaltes e uma galeria",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Wirtualne koło garncarskie do formowania gliny i zdobienia naczyń.",
+        "overview": "Planowana pracownia ma prowadzić od zarysu naczynia do wykończenia powierzchni. Zapisaną pracę można byłoby otworzyć ponownie i wypróbować inne zdobienie.",
+        "features": [
+          "Dziesięć form początkowych",
+          "Malowanie i zdobienie",
+          "Dziesięć szkliw i galeria",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un tornio virtuale per modellare l’argilla e decorare i vasi.",
+        "overview": "Il laboratorio previsto seguirebbe il pezzo dal primo profilo alla finitura. Un’opera salvata si potrebbe riaprire per provare una decorazione diversa.",
+        "features": [
+          "Dieci forme iniziali",
+          "Pittura e decorazione",
+          "Dieci smalti e una galleria",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "area-cut",
+    "name": "Area Cut: Territory Arcade",
+    "names": {
+      "en": "Area Cut: Territory Arcade",
+      "hu": "Területfoglaló",
+      "de": "Flächen erobern",
+      "es": "Conquista de territorio",
+      "fr": "Conquête de territoire",
+      "pt-BR": "Conquista de território",
+      "pl": "Podbój terytorium",
+      "it": "Conquista il territorio"
+    },
+    "status": "creating",
+    "icon": "assets/icons/area-cut.png?v=bdbfb0d3802b",
+    "copy": {
+      "en": {
+        "summary": "A territory arcade game about enclosing part of a moving playfield.",
+        "overview": "The planned game starts at the safe border. Leaving it opens a cut that stays exposed until the player returns to the edge.",
+        "features": [
+          "Drawing a cut",
+          "Closing territory",
+          "100 levels and endless play",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Ügyességi területfoglaló, amelyben mozgó ellenfelek mellett kell bekeríteni a pálya egy részét.",
+        "overview": "A tervezett játék a védett peremen indul. A perem elhagyásával megkezdett vágás a visszatérésig sebezhető marad.",
+        "features": [
+          "Vágás rajzolása",
+          "Terület lezárása",
+          "100 pálya és végtelen mód",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Arcade-Spiel, in dem Teile eines Spielfelds mit beweglichen Gegnern eingeschlossen werden.",
+        "overview": "Vom sicheren Rand aus soll ein Schnitt ins freie Feld führen. Bis zur Rückkehr an den Rand bleibt die Linie gefährdet.",
+        "features": [
+          "Eine Linie ziehen",
+          "Flächen schließen",
+          "100 Level und Endlosmodus",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un arcade de conquista de territorio con rivales en movimiento.",
+        "overview": "El juego previsto partiría del borde seguro. Al salir de él se abriría un corte vulnerable hasta volver al borde.",
+        "features": [
+          "Trazar un corte",
+          "Cerrar territorio",
+          "100 niveles y modo sin fin",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu d’arcade où l’on délimite des zones face à des adversaires mobiles.",
+        "overview": "Le jeu prévu partirait du bord protégé. Le quitter ouvrirait une ligne vulnérable jusqu’au retour sur le bord.",
+        "features": [
+          "Tracer une ligne",
+          "Enfermer une zone",
+          "100 niveaux et mode sans fin",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um jogo de fliperama para cercar partes de um campo com adversários em movimento.",
+        "overview": "O jogo planejado começaria na borda segura. Sair dela abriria um corte vulnerável até o retorno à borda.",
+        "features": [
+          "Traçado do corte",
+          "Fechamento de território",
+          "100 fases e modo sem fim",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Gra zręcznościowa o wydzielaniu terytorium na planszy z ruchomymi przeciwnikami.",
+        "overview": "Rozgrywka ma zaczynać się na bezpiecznej krawędzi. Opuszczenie jej otwiera linię narażoną na przerwanie aż do powrotu.",
+        "features": [
+          "Rysowanie linii",
+          "Zamykanie obszaru",
+          "100 plansz i tryb bez końca",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un arcade di conquista del territorio su un campo con avversari in movimento.",
+        "overview": "Si partirebbe dal bordo sicuro. Uscirne aprirebbe un taglio vulnerabile fino al ritorno sul bordo.",
+        "features": [
+          "Tracciare un taglio",
+          "Chiudere un’area",
+          "100 livelli e modalità infinita",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "bubble-arc",
+    "name": "Bubble Arc: Color Match",
+    "names": {
+      "en": "Bubble Arc: Color Match",
+      "hu": "Buboréklövő",
+      "de": "Bubble Arc: Blasenspiel",
+      "es": "Bubble Arc: Dispara burbujas",
+      "fr": "Bubble Arc : Tir à bulles",
+      "pt-BR": "Bubble Arc: Estoure bolhas",
+      "pl": "Bubble Arc: Strzelaj bańkami",
+      "it": "Bubble Arc: Sparabolle"
+    },
+    "status": "creating",
+    "icon": "assets/icons/bubble-arc.png?v=fa78e1892b32",
+    "copy": {
+      "en": {
+        "summary": "A bubble-matching arcade game that pairs colours with pattern markings.",
+        "overview": "The planned board shows the next bubble before each shot. Choosing where it lands could clear a group and release bubbles hanging below it.",
+        "features": [
+          "Aiming and matching",
+          "200 campaign boards",
+          "Endless score mode",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Színek és mintajelek szerint párosítható buborékokból álló ügyességi játék.",
+        "overview": "A tervezett táblán minden lövés előtt látszana a következő buborék. A találkozási pont megválasztásával egy csoport és az alatta függő buborékok is leválhatnak.",
+        "features": [
+          "Célzás és párosítás",
+          "200 kampánypálya",
+          "Végtelen pontgyűjtés",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Arcade-Spiel zum Kombinieren von Blasen anhand von Farben und Mustern.",
+        "overview": "Vor jedem Schuss soll die nächste Blase sichtbar sein. Ein passender Treffer könnte eine Gruppe und die darunter hängenden Blasen lösen.",
+        "features": [
+          "Zielen und Zuordnen",
+          "200 Kampagnenfelder",
+          "Endlose Punktejagd",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un arcade para combinar burbujas identificadas por colores y símbolos.",
+        "overview": "El tablero mostraría la siguiente burbuja antes de cada tiro. Una buena colocación podría soltar un grupo y las burbujas que cuelgan debajo.",
+        "features": [
+          "Puntería y combinaciones",
+          "200 tableros de campaña",
+          "Puntuación sin fin",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu d’arcade pour associer des bulles repérées par couleur et par motif.",
+        "overview": "Le plateau montrerait la prochaine bulle avant chaque tir. Un bon placement pourrait détacher un groupe et les bulles suspendues dessous.",
+        "features": [
+          "Visée et associations",
+          "200 tableaux de campagne",
+          "Score sans fin",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um jogo de combinar bolhas identificadas por cores e padrões.",
+        "overview": "O tabuleiro mostraria a próxima bolha antes de cada disparo. Uma boa colocação poderia soltar um grupo e as bolhas penduradas abaixo dele.",
+        "features": [
+          "Mira e combinações",
+          "200 tabuleiros de campanha",
+          "Pontuação sem fim",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Gra zręcznościowa o dopasowywaniu bąbelków według kolorów i wzorów.",
+        "overview": "Przed każdym strzałem plansza ma pokazywać następny bąbelek. Trafne umieszczenie go pozwoliłoby odczepić grupę i wiszące pod nią bąbelki.",
+        "features": [
+          "Celowanie i dopasowanie",
+          "200 plansz kampanii",
+          "Punktacja bez końca",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un arcade per abbinare bolle contrassegnate da colori e motivi.",
+        "overview": "Il tabellone mostrerebbe la prossima bolla prima di ogni tiro. Un buon posizionamento potrebbe staccare un gruppo e le bolle sospese sotto di esso.",
+        "features": [
+          "Mira e abbinamenti",
+          "200 schemi di campagna",
+          "Punteggio senza fine",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "pdf-redactor",
+    "name": "PDF Redactor: Remove Content",
+    "names": {
+      "en": "PDF Redactor: Remove Content",
+      "hu": "PDF – Biztonságos kitakarás",
+      "de": "PDF-Inhalte schwärzen",
+      "es": "Borrar contenido de PDF",
+      "fr": "Effacer du contenu PDF",
+      "pt-BR": "Remover conteúdo de PDF",
+      "pl": "Usuwanie treści z PDF",
+      "it": "Rimuovi contenuti dai PDF"
+    },
+    "status": "creating",
+    "icon": "assets/icons/pdf-redactor.png?v=d8b3f5fda0c3",
+    "copy": {
+      "en": {
+        "summary": "A planned tool for marking content to remove from a separate copy of a static PDF.",
+        "overview": "The plan starts with checking whether a document can be processed. Redaction results would need independent testing before the app is released.",
+        "features": [
+          "Supported documents",
+          "Marking areas",
+          "Separate output",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Tervezett eszköz statikus PDF-ek kijelölt tartalmának eltávolításához, külön másolatban.",
+        "overview": "Első lépésként az alkalmazás megvizsgálná, hogy feldolgozható-e a dokumentum. A kitakarás eredményét a kiadás előtt független vizsgálattal kell ellenőrizni.",
+        "features": [
+          "Támogatott dokumentumok",
+          "Területek kijelölése",
+          "Külön kimeneti fájl",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein geplantes Werkzeug, um Inhalte in einer separaten Kopie einer statischen PDF-Datei zu schwärzen.",
+        "overview": "Zunächst soll geprüft werden, ob ein Dokument verarbeitet werden kann. Die Ergebnisse der Schwärzung müssen vor der Veröffentlichung unabhängig getestet werden.",
+        "features": [
+          "Unterstützte Dokumente",
+          "Bereiche markieren",
+          "Separate Ausgabedatei",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Herramienta prevista para marcar contenido que se quiere eliminar de una copia independiente de un PDF estático.",
+        "overview": "Primero se comprobaría si el documento se puede procesar. El resultado de la eliminación deberá someterse a pruebas independientes antes del lanzamiento.",
+        "features": [
+          "Documentos compatibles",
+          "Selección de zonas",
+          "Archivo de salida separado",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un outil prévu pour marquer les éléments à retirer d’une copie distincte d’un PDF statique.",
+        "overview": "La première étape consisterait à vérifier si le document peut être traité. Le résultat du caviardage devra faire l’objet de tests indépendants avant la sortie.",
+        "features": [
+          "Documents pris en charge",
+          "Sélection de zones",
+          "Fichier de sortie distinct",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Ferramenta planejada para marcar conteúdo a ser removido de uma cópia separada de um PDF estático.",
+        "overview": "Primeiro seria verificado se o documento pode ser processado. O resultado da remoção precisará de testes independentes antes do lançamento.",
+        "features": [
+          "Documentos compatíveis",
+          "Seleção de áreas",
+          "Arquivo de saída separado",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Planowane narzędzie do zaznaczania treści przeznaczonej do usunięcia z osobnej kopii statycznego pliku PDF.",
+        "overview": "Najpierw aplikacja ma sprawdzać, czy dokument nadaje się do przetworzenia. Wynik usuwania treści wymaga niezależnych testów przed wydaniem.",
+        "features": [
+          "Obsługiwane dokumenty",
+          "Zaznaczanie obszarów",
+          "Osobny plik wynikowy",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Uno strumento previsto per segnare i contenuti da rimuovere da una copia separata di un PDF statico.",
+        "overview": "Per prima cosa verrebbe verificato se il documento può essere elaborato. Il risultato della rimozione richiederà prove indipendenti prima del rilascio.",
+        "features": [
+          "Documenti supportati",
+          "Selezione delle aree",
+          "File di uscita separato",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "garden-planner",
+    "name": "Garden Planner & Weather",
+    "names": {
+      "en": "Garden Planner & Weather",
+      "hu": "Kerttervező és vetésforgó",
+      "de": "Gartenplaner und Wetter",
+      "es": "Plan del huerto y el tiempo",
+      "fr": "Potager : planning et météo",
+      "pt-BR": "Horta: planejamento e clima",
+      "pl": "Plan ogrodu i pogoda",
+      "it": "Pianifica l’orto e il meteo"
+    },
+    "status": "creating",
+    "icon": "assets/icons/garden-planner.png?v=eb6f86b32695",
+    "copy": {
+      "en": {
+        "summary": "A garden planner for beds, crop rotations and harvests across seasons.",
+        "overview": "The planned garden map keeps track of what grew in each bed. Past plantings and harvest notes would help with the next season’s plan.",
+        "features": [
+          "Multi-year beds",
+          "Harvest journal",
+          "Weather and daily tasks",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Kerttervező az ágyások, a vetésforgó és több szezon termésének követésére.",
+        "overview": "A tervezett kerttérképen látszana, melyik ágyásban mi termett. A korábbi ültetések és a szüreti feljegyzések segítenék a következő szezon megtervezését.",
+        "features": [
+          "Többéves ágyásterv",
+          "Termésnapló",
+          "Időjárás és napi teendők",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Gartenplaner für Beete, Fruchtfolgen und Ernten über mehrere Saisons.",
+        "overview": "Der geplante Gartenplan soll zeigen, was in welchem Beet gewachsen ist. Frühere Pflanzungen und Ernten würden bei der nächsten Planung helfen.",
+        "features": [
+          "Mehrjährige Beetplanung",
+          "Erntetagebuch",
+          "Wetter und tägliche Aufgaben",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un planificador de huerto para bancales, rotaciones y cosechas de varias temporadas.",
+        "overview": "El plano previsto mostraría qué creció en cada bancal. Las plantaciones anteriores y las notas de cosecha ayudarían a preparar la siguiente temporada.",
+        "features": [
+          "Bancales a varios años",
+          "Diario de cosechas",
+          "Tiempo y tareas diarias",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un carnet de potager pour les parcelles, la rotation des cultures et les récoltes de plusieurs saisons.",
+        "overview": "Le plan prévu garderait la trace de ce qui a poussé dans chaque parcelle. Les cultures précédentes et les récoltes aideraient à préparer la saison suivante.",
+        "features": [
+          "Parcelles sur plusieurs années",
+          "Journal des récoltes",
+          "Météo et tâches du jour",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um planejador de horta para canteiros, rotação de culturas e colheitas ao longo das safras.",
+        "overview": "O mapa planejado mostraria o que cresceu em cada canteiro. Plantios anteriores e anotações da colheita ajudariam a preparar a próxima safra.",
+        "features": [
+          "Canteiros ao longo dos anos",
+          "Diário da colheita",
+          "Tempo e tarefas do dia",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Planer ogrodu do śledzenia grządek, płodozmianu i zbiorów przez kolejne sezony.",
+        "overview": "Plan ogrodu ma pokazywać, co rosło na każdej grządce. Poprzednie nasadzenia i zapiski o zbiorach pomogłyby przygotować następny sezon.",
+        "features": [
+          "Grządki na wiele lat",
+          "Dziennik zbiorów",
+          "Pogoda i zadania dnia",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un’agenda per l’orto con aiuole, rotazioni e raccolti di più stagioni.",
+        "overview": "La mappa prevista terrebbe traccia di ciò che è cresciuto in ogni aiuola. Gli impianti precedenti e le note sui raccolti aiuterebbero a preparare la stagione seguente.",
+        "features": [
+          "Aiuole su più anni",
+          "Diario dei raccolti",
+          "Meteo e attività giornaliere",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "dog-training",
+    "name": "Dog Training & Progress",
+    "names": {
+      "en": "Dog Training & Progress",
+      "hu": "Kutyakiképzés és trükkök",
+      "de": "Hundetraining und Fortschritt",
+      "es": "Adiestramiento canino",
+      "fr": "Éducation et progrès du chien",
+      "pt-BR": "Adestramento e evolução do cão",
+      "pl": "Szkolenie psa i postępy",
+      "it": "Addestramento del cane"
+    },
+    "status": "creating",
+    "icon": "assets/icons/dog-training.png?v=3e1672d65ff8",
+    "copy": {
+      "en": {
+        "summary": "Short, reward-based dog training lessons with a practice journal.",
+        "overview": "The planned guide would help an owner choose a lesson, practise at the dog’s pace and record what happened for the next session.",
+        "features": [
+          "40 lessons in five topics",
+          "Practice at your own pace",
+          "Progress journal",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Rövid, jutalmazásra épülő kutyás leckék gyakorlási naplóval.",
+        "overview": "A tervezett útmutatóval a gazdi leckét választhatna, a kutya tempójában gyakorolhatna, és feljegyezhetné a tapasztalatokat a következő alkalomra.",
+        "features": [
+          "40 lecke öt témában",
+          "Gyakorlás saját tempóban",
+          "Fejlődési napló",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Kurze Hundetrainingslektionen mit Belohnungen und einem Übungstagebuch.",
+        "overview": "Der geplante Leitfaden soll bei der Lektionswahl helfen. Halter könnten im Tempo ihres Hundes üben und Beobachtungen für die nächste Einheit festhalten.",
+        "features": [
+          "40 Lektionen in fünf Themenbereichen",
+          "Üben im eigenen Tempo",
+          "Fortschrittstagebuch",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Lecciones breves de adiestramiento canino con recompensas y un diario de práctica.",
+        "overview": "La guía permitiría elegir una lección, practicar al ritmo del perro y anotar lo ocurrido para la sesión siguiente.",
+        "features": [
+          "40 lecciones en cinco temas",
+          "Práctica al propio ritmo",
+          "Diario de progreso",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "De courtes leçons d’éducation canine par récompense, avec un carnet de pratique.",
+        "overview": "Le guide prévu aiderait à choisir une leçon, à travailler au rythme du chien et à noter les observations pour la prochaine séance.",
+        "features": [
+          "40 leçons en cinq thèmes",
+          "Pratique à son rythme",
+          "Carnet de progression",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Lições curtas de adestramento com recompensas e um diário de prática.",
+        "overview": "O guia planejado ajudaria o tutor a escolher uma lição, praticar no ritmo do cão e anotar o que aconteceu para a próxima sessão.",
+        "features": [
+          "40 lições em cinco temas",
+          "Prática no próprio ritmo",
+          "Diário de progresso",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Krótkie lekcje szkolenia psa oparte na nagradzaniu, z dziennikiem ćwiczeń.",
+        "overview": "Planowany poradnik pomógłby wybrać lekcję, ćwiczyć w tempie psa i zanotować obserwacje na następne spotkanie.",
+        "features": [
+          "40 lekcji w pięciu grupach tematycznych",
+          "Ćwiczenia we własnym tempie",
+          "Dziennik postępów",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Brevi lezioni di educazione cinofila basate sui premi, con un diario di pratica.",
+        "overview": "La guida prevista aiuterebbe a scegliere una lezione, esercitarsi al ritmo del cane e annotare quanto accaduto per la sessione successiva.",
+        "features": [
+          "40 lezioni in cinque temi",
+          "Pratica al proprio ritmo",
+          "Diario dei progressi",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "health-diary",
+    "name": "Health Diary: BP, Sugar & Meds",
+    "names": {
+      "en": "Health Diary: BP, Sugar & Meds",
+      "hu": "Egészségnapló",
+      "de": "Gesundheitstagebuch",
+      "es": "Diario de salud",
+      "fr": "Carnet de santé",
+      "pt-BR": "Diário de saúde",
+      "pl": "Dziennik zdrowia",
+      "it": "Diario della salute"
+    },
+    "status": "creating",
+    "icon": "assets/icons/health-diary.png?v=32360f2cac0a",
+    "copy": {
+      "en": {
+        "summary": "A personal diary for blood pressure, blood sugar and medication records.",
+        "overview": "The planned diary would record measurements and medication times entered by the user. It is intended for record keeping and would neither diagnose conditions nor calculate doses.",
+        "features": [
+          "Three separate logs",
+          "Free 30-day chart and PDF",
+          "Access to original entries",
+          "Ad-free diary with optional Pro"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Saját napló vérnyomásmérések, vércukorértékek és gyógyszerbevételek feljegyzéséhez.",
+        "overview": "A tervezett napló a felhasználó által megadott méréseket és gyógyszerbevételi időpontokat rögzítené. Naplózásra szolgálna, diagnózis felállítására és gyógyszeradag kiszámítására nem.",
+        "features": [
+          "Három külön napló",
+          "Ingyenes 30 napos grafikon és PDF",
+          "Hozzáférés az eredeti bejegyzésekhez",
+          "Reklámmentes napló választható Pro bővítéssel"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein persönliches Tagebuch für Blutdruck, Blutzucker und Medikamenteneinnahmen.",
+        "overview": "Das geplante Tagebuch würde selbst eingegebene Messwerte und Einnahmezeiten festhalten. Es dient der Dokumentation und soll weder Diagnosen stellen noch Dosierungen berechnen.",
+        "features": [
+          "Drei getrennte Protokolle",
+          "Kostenloses 30-Tage-Diagramm und PDF",
+          "Zugang zu Originaleinträgen",
+          "Werbefreies Tagebuch mit optionaler Pro-Erweiterung"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un diario personal para anotar la presión arterial, la glucemia y la toma de medicamentos.",
+        "overview": "El diario registraría mediciones y horarios introducidos por el usuario. Su finalidad sería llevar un registro, sin diagnosticar enfermedades ni calcular dosis.",
+        "features": [
+          "Tres registros separados",
+          "Gráfico y PDF gratuitos de 30 días",
+          "Acceso a las anotaciones originales",
+          "Diario sin anuncios con Pro opcional"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un carnet personnel pour la tension artérielle, la glycémie et les prises de médicaments.",
+        "overview": "Le carnet prévu consignerait les mesures et les horaires saisis par la personne. Il servirait au suivi des notes, sans poser de diagnostic ni calculer de dose.",
+        "features": [
+          "Trois journaux distincts",
+          "Graphique et PDF gratuits sur 30 jours",
+          "Accès aux entrées d’origine",
+          "Carnet sans publicité avec option Pro"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um diário pessoal para anotar pressão arterial, glicemia e uso de medicamentos.",
+        "overview": "O diário planejado registraria medições e horários informados pela própria pessoa. Serviria para manter registros, sem diagnosticar doenças nem calcular doses.",
+        "features": [
+          "Três registros separados",
+          "Gráfico e PDF gratuitos de 30 dias",
+          "Acesso aos registros originais",
+          "Diário sem anúncios com Pro opcional"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Osobisty dziennik do zapisywania ciśnienia, poziomu cukru i przyjmowania leków.",
+        "overview": "Planowany dziennik miałby rejestrować pomiary i godziny przyjęcia leków podane przez użytkownika. Służyłby do zapisu, bez stawiania diagnoz i obliczania dawek.",
+        "features": [
+          "Trzy osobne dzienniki",
+          "Bezpłatny wykres i PDF z 30 dni",
+          "Dostęp do pierwotnych wpisów",
+          "Dziennik bez reklam z opcjonalnym Pro"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un diario personale per registrare pressione arteriosa, glicemia e assunzione di farmaci.",
+        "overview": "Il diario previsto registrerebbe misurazioni e orari inseriti dalla persona. Servirebbe a tenere traccia dei dati, senza formulare diagnosi o calcolare dosi.",
+        "features": [
+          "Tre registri separati",
+          "Grafico e PDF gratuiti di 30 giorni",
+          "Accesso alle registrazioni originali",
+          "Diario senza pubblicità con Pro facoltativo"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "arrow-exit",
+    "name": "Arrow Exit: Logic Puzzle",
+    "names": {
+      "en": "Arrow Exit: Logic Puzzle",
+      "hu": "Nyíllabirintus – Fejtörő",
+      "de": "Pfeillabyrinth: Logikrätsel",
+      "es": "Laberinto de flechas",
+      "fr": "Labyrinthe de flèches",
+      "pt-BR": "Labirinto de setas",
+      "pl": "Labirynt strzałek",
+      "it": "Labirinto di frecce"
+    },
+    "status": "creating",
+    "icon": "assets/icons/arrow-exit.png?v=cdf06a387f87",
+    "copy": {
+      "en": {
+        "summary": "A logic puzzle about finding the order in which arrows can leave a crowded board.",
+        "overview": "Each arrow’s head points towards its exit. The planned puzzle asks which path is clear now and which will open after another arrow leaves.",
+        "features": [
+          "Straight exits",
+          "Blocked paths",
+          "500 puzzles",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Logikai fejtörő, amelyben a nyilak távozási sorrendjét kell megtalálni egy zsúfolt táblán.",
+        "overview": "Minden nyíl hegye a saját kijárata felé mutat. A tervezett feladatban fel kell ismerni, melyik út szabad, és melyik nyílik meg egy másik nyíl távozása után.",
+        "features": [
+          "Egyenes kijutás",
+          "Elzárt útvonalak",
+          "500 feladvány",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Logikrätsel über die Reihenfolge, in der Pfeile ein dichtes Feld verlassen können.",
+        "overview": "Jede Pfeilspitze weist zum eigenen Ausgang. Gesucht wäre ein freier Weg oder ein Pfeil, dessen Entfernung einen anderen Weg öffnet.",
+        "features": [
+          "Gerade Ausgänge",
+          "Blockierte Wege",
+          "500 Rätsel",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un puzle de lógica para descubrir en qué orden pueden salir las flechas de un tablero lleno.",
+        "overview": "La punta de cada flecha indica su salida. Habría que distinguir los caminos libres de los que se abren al retirar otra flecha.",
+        "features": [
+          "Salidas rectas",
+          "Caminos bloqueados",
+          "500 puzles",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu de logique pour trouver dans quel ordre des flèches peuvent quitter un plateau encombré.",
+        "overview": "Chaque pointe indique la direction de sortie. Il faudrait repérer les passages libres et ceux qu’une autre flèche peut dégager.",
+        "features": [
+          "Sorties en ligne droite",
+          "Passages bloqués",
+          "500 énigmes",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um quebra-cabeça de lógica para descobrir a ordem de saída das setas em um tabuleiro cheio.",
+        "overview": "A ponta de cada seta indica a saída. Seria preciso distinguir os caminhos livres daqueles que se abrem quando outra seta sai.",
+        "features": [
+          "Saídas em linha reta",
+          "Caminhos bloqueados",
+          "500 desafios",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Łamigłówka logiczna o kolejności, w jakiej strzałki mogą opuścić zatłoczoną planszę.",
+        "overview": "Grot każdej strzałki wskazuje jej wyjście. Trzeba rozpoznać wolne drogi i te, które otworzą się po usunięciu innej strzałki.",
+        "features": [
+          "Wyjście na wprost",
+          "Zablokowane drogi",
+          "500 zagadek",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un rompicapo logico per trovare l’ordine in cui le frecce possono uscire da un tabellone affollato.",
+        "overview": "La punta di ogni freccia indica l’uscita. Occorrerebbe riconoscere i passaggi liberi e quelli che si aprono rimuovendo un’altra freccia.",
+        "features": [
+          "Uscite in linea retta",
+          "Percorsi bloccati",
+          "500 rompicapi",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "ring-unlock",
+    "name": "Ring Unlock: Logic Puzzle",
+    "names": {
+      "en": "Ring Unlock: Logic Puzzle",
+      "hu": "Gyűrűforgató – Fejtörő",
+      "de": "Ringe lösen: Logikrätsel",
+      "es": "Libera los anillos",
+      "fr": "Démêle les anneaux",
+      "pt-BR": "Solte os anéis",
+      "pl": "Uwolnij pierścienie",
+      "it": "Libera gli anelli"
+    },
+    "status": "creating",
+    "icon": "assets/icons/ring-unlock.png?v=09e0ad7e7ef8",
+    "copy": {
+      "en": {
+        "summary": "A logic puzzle about rotating interlocked rings until they can be lifted free.",
+        "overview": "The planned board shows the gaps and connecting points of each ring. A rotation would line up an opening, while a separate action would lift the ring.",
+        "features": [
+          "Aligning gaps",
+          "Lifting a ring",
+          "500 puzzles with up to ten rings",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Logikai fejtörő, amelyben összekapcsolt gyűrűket kell elforgatni, majd kiemelni.",
+        "overview": "A tervezett táblán látszanak a rések és a kapcsolópontok. A forgatás beállítaná a nyílást, majd külön mozdulattal lehetne kiemelni a gyűrűt.",
+        "features": [
+          "A rések beállítása",
+          "Gyűrű kiemelése",
+          "500 feladvány, legfeljebb tíz gyűrűvel",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Ein Logikrätsel, bei dem sich verschlungene Ringe durch Drehen und Herausheben lösen lassen.",
+        "overview": "Das geplante Feld zeigt Lücken und Verbindungspunkte. Eine Drehung würde eine Öffnung ausrichten, ein eigener Schritt den Ring herausheben.",
+        "features": [
+          "Lücken ausrichten",
+          "Einen Ring herausheben",
+          "500 Rätsel mit bis zu zehn Ringen",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Un puzle de lógica para girar anillos entrelazados hasta poder extraerlos.",
+        "overview": "El tablero mostraría las aberturas y los puntos de unión. Un giro alinearía la abertura y otra acción extraería el anillo.",
+        "features": [
+          "Alinear aberturas",
+          "Extraer un anillo",
+          "500 puzles de hasta diez anillos",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Un jeu de logique où l’on tourne des anneaux imbriqués pour pouvoir les retirer.",
+        "overview": "Le plateau montrerait les ouvertures et les points de liaison. Une rotation alignerait l’ouverture et une action distincte retirerait l’anneau.",
+        "features": [
+          "Aligner les ouvertures",
+          "Retirer un anneau",
+          "500 énigmes jusqu’à dix anneaux",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Um quebra-cabeça de lógica para girar anéis entrelaçados até conseguir retirá-los.",
+        "overview": "O tabuleiro mostraria as aberturas e os pontos de conexão. Um giro alinharia a abertura e uma ação separada retiraria o anel.",
+        "features": [
+          "Alinhamento das aberturas",
+          "Retirada de um anel",
+          "500 desafios com até dez anéis",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Łamigłówka logiczna o obracaniu splecionych pierścieni tak, aby można było je wyjąć.",
+        "overview": "Plansza ma pokazywać szczeliny i punkty połączenia. Obrót ustawiałby szczelinę, a osobna czynność wyjmowałaby pierścień.",
+        "features": [
+          "Ustawianie szczelin",
+          "Wyjmowanie pierścienia",
+          "500 zagadek z maksymalnie dziesięcioma pierścieniami",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Un rompicapo logico per ruotare anelli intrecciati finché sia possibile sfilarli.",
+        "overview": "Il tabellone mostrerebbe aperture e punti di collegamento. Una rotazione allineerebbe l’apertura, mentre un’azione separata solleverebbe l’anello.",
+        "features": [
+          "Allineare le aperture",
+          "Sfilare un anello",
+          "500 rompicapi con un massimo di dieci anelli",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
+  },
+  {
+    "id": "mini-games-2",
+    "name": "Mini Games 2",
+    "names": {
+      "en": "Mini Games 2",
+      "hu": "Minijátékok 2",
+      "de": "Minispiele 2",
+      "es": "Minijuegos 2",
+      "fr": "Mini-jeux 2",
+      "pt-BR": "Minijogos 2",
+      "pl": "Minigry 2",
+      "it": "Minigiochi 2"
+    },
+    "status": "creating",
+    "icon": "assets/icons/mini-games-2.png?v=46439d8272d0",
+    "copy": {
+      "en": {
+        "summary": "Nine logic games in one collection, each with its own saved progress.",
+        "overview": "The planned collection lets a player switch puzzles and pick up each game where it was left. Seven games would use fixed boards and two would generate new rounds locally.",
+        "features": [
+          "Six sets of 500 boards",
+          "100 peg solitaire boards",
+          "Code breaking and memory pairs",
+          "Free features and optional banner removal"
+        ],
+        "availability": "This app is being planned and is not yet available to download. The description presents its intended functions."
+      },
+      "hu": {
+        "summary": "Kilenc logikai játék egy gyűjteményben, játékonként külön mentett haladással.",
+        "overview": "A tervezett gyűjteményben a játékos válthatna a feladatok között, és mindegyiket ott folytathatná, ahol abbahagyta. Hét játéknak rögzített pályái lennének, kettő helyben állítana elő új meneteket.",
+        "features": [
+          "Hat, egyenként 500 pályás készlet",
+          "100 Peg Solitaire-feladvány",
+          "Színkód-fejtörő és Memóriapárok",
+          "Minden funkció ingyenes, a banner eltávolítása választható"
+        ],
+        "availability": "Az alkalmazás tervezés alatt áll, még nem tölthető le. A bemutató a tervezett működését ismerteti."
+      },
+      "de": {
+        "summary": "Neun Logikspiele in einer Sammlung mit jeweils eigenem Spielstand.",
+        "overview": "Beim Wechsel zwischen Rätseln soll jedes Spiel an seiner letzten Stelle fortgesetzt werden können. Sieben Spiele hätten feste Felder, zwei würden neue Runden auf dem Gerät erzeugen.",
+        "features": [
+          "Sechs Reihen mit je 500 Feldern",
+          "100 Solitärrätsel mit Stiften",
+          "Codes knacken und Paare finden",
+          "Alle Funktionen kostenlos, Banner optional entfernbar"
+        ],
+        "availability": "Diese App wird geplant und ist noch nicht zum Download verfügbar. Die Beschreibung erläutert ihre vorgesehenen Funktionen."
+      },
+      "es": {
+        "summary": "Nueve juegos de lógica en una colección con progreso independiente para cada uno.",
+        "overview": "Se podría cambiar de puzle y reanudar cada juego donde se dejó. Siete juegos tendrían tableros fijos y dos generarían rondas en el dispositivo.",
+        "features": [
+          "Seis colecciones de 500 tableros",
+          "100 tableros de solitario de clavijas",
+          "Descifrar códigos y encontrar parejas",
+          "Funciones gratuitas y retirada opcional del banner"
+        ],
+        "availability": "Esta app está en preparación y aún no se puede descargar. La descripción explica las funciones previstas."
+      },
+      "fr": {
+        "summary": "Neuf jeux de logique dans une collection, chacun avec sa propre progression.",
+        "overview": "On pourrait passer d’une énigme à l’autre puis reprendre chaque jeu où on l’a laissé. Sept jeux auraient des grilles fixes et deux créeraient leurs manches sur l’appareil.",
+        "features": [
+          "Six séries de 500 grilles",
+          "100 grilles de solitaire à pions",
+          "Codes secrets et paires à retrouver",
+          "Fonctions gratuites et retrait facultatif de la bannière"
+        ],
+        "availability": "Cette application est en préparation et ne peut pas encore être téléchargée. La description présente les fonctions prévues."
+      },
+      "pt-BR": {
+        "summary": "Nove jogos de lógica em uma coleção, cada um com progresso próprio.",
+        "overview": "Seria possível trocar de desafio e retomar cada jogo de onde parou. Sete jogos teriam tabuleiros fixos e dois gerariam novas rodadas no aparelho.",
+        "features": [
+          "Seis conjuntos com 500 tabuleiros",
+          "100 tabuleiros de resta um",
+          "Código secreto e jogo da memória",
+          "Funções gratuitas e remoção opcional do banner"
+        ],
+        "availability": "Este app está em planejamento e ainda não está disponível para download. A descrição apresenta as funções previstas."
+      },
+      "pl": {
+        "summary": "Dziewięć gier logicznych w jednym zbiorze, każda z osobnym zapisem postępów.",
+        "overview": "Można byłoby zmieniać zagadki i wracać do każdej gry w miejscu przerwania. Siedem gier miałoby stałe plansze, a dwie generowałyby rundy na urządzeniu.",
+        "features": [
+          "Sześć zestawów po 500 plansz",
+          "100 plansz samotnika",
+          "Łamanie kodu i dobieranie par",
+          "Bezpłatne funkcje i opcjonalne usunięcie banera"
+        ],
+        "availability": "Aplikacja jest w fazie planowania i nie można jej jeszcze pobrać. Opis przedstawia zamierzone funkcje."
+      },
+      "it": {
+        "summary": "Nove giochi di logica in una raccolta, ciascuno con progressi salvati separatamente.",
+        "overview": "Si potrebbe cambiare rompicapo e riprendere ogni gioco dal punto lasciato. Sette giochi avrebbero schemi fissi e due genererebbero nuove partite sul dispositivo.",
+        "features": [
+          "Sei raccolte da 500 schemi",
+          "100 schemi di solitario con pedine",
+          "Codice segreto e coppie di memoria",
+          "Funzioni gratuite e rimozione facoltativa del banner"
+        ],
+        "availability": "Questa app è in preparazione e non è ancora scaricabile. La descrizione presenta le funzioni previste."
+      }
+    },
+    "playUrl": null,
+    "productStage": "planned"
   }
 ];
 

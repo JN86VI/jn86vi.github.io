@@ -1,6 +1,8 @@
 """Generate all public app pages from the shared portfolio and one template."""
 import html
 import json
+from functools import lru_cache
+from datetime import date
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import re
@@ -53,10 +55,12 @@ def app_data():
     return json.JSONDecoder().raw_decode(source.split('const portfolioApps = ', 1)[1])[0]
 
 
+@lru_cache(maxsize=1)
 def extended_data():
     return json.loads((ROOT / 'assets/app-pages.json').read_text())
 
 
+@lru_cache(maxsize=1)
 def detail_data():
     return json.loads((ROOT / 'assets/app-details.json').read_text())
 
@@ -202,11 +206,42 @@ def dedicated_privacy_page(app):
 '''
 
 
+def preliminary_privacy_page(app, entry, data):
+    esc = html.escape
+    labels = data['preliminaryLabels']['en']
+    common = data['labels']['en']
+    name = esc(app['name'])
+    purpose = esc(entry['copy']['en']['purpose'])
+    updated = date.fromisoformat(entry['updated'])
+    display_date = f'{updated:%B} {updated.day}, {updated.year}'
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B0F14">
+<meta name="description" content="{esc(labels['title'])} — {name}. {purpose}"><link rel="canonical" href="{SITE}/privacy/{app['id']}.html">
+<title>{name} — {esc(labels['title'])} — JN86</title><link rel="icon" type="image/png" href="../assets/JN86_Logo_Lockup_White_Transparent.png"><link rel="stylesheet" href="../assets/style.css?v=10"><link rel="stylesheet" href="../assets/pages.css?v=3"></head>
+<body data-policy-app="{app['id']}">{header()}
+<main><section class="page-hero"><div class="wrap">
+<p class="eyebrow" data-policy-name>{name}</p><h1 data-preliminary="title">{esc(labels['title'])}</h1>
+<p class="lead" data-preliminary="status">{esc(labels['status'])}</p><p data-detail="purpose">{purpose}</p>
+</div></section><section class="section"><div class="wrap">
+<p data-preliminary="final">{esc(labels['final'])}</p>
+<p><span data-preliminary="updated">{esc(labels['updated'])}</span> · <time datetime="{updated.isoformat()}">{display_date}</time></p>
+<p><span data-i18n="developer">Developer: JN86VI</span> · <a href="mailto:jn86apps@outlook.com">jn86apps@outlook.com</a></p>
+<div class="hero-actions"><a class="btn secondary" href="../apps/{app['id']}.html" data-detail-label="backDetails">{esc(common['backDetails'])}</a>
+<a class="btn secondary" href="../privacy.html" data-i18n="nav_privacy">Privacy</a><a class="btn secondary" href="../contact.html" data-i18n="nav_contact">Contact</a></div>
+</div></section></main><footer><div class="wrap footer"><p>© <span id="year"></span> JN86VI</p><p>Fast. Simple. Reliable.</p></div></footer>
+<script src="../assets/site.js?v=20261130"></script><script src="../assets/portfolio-v2.js?v=20261130"></script>
+<script src="../assets/app-pages-data.js?v=20261130"></script><script src="../assets/app-pages.js?v=20261130"></script>
+<script src="../assets/mobile-menu.js?v=6"></script></body></html>
+'''
+
+
 def privacy_page(app):
     if app['id'] in DEDICATED_PRIVACY:
         return dedicated_privacy_page(app)
     data = extended_data()
     entry = data['apps'][app['id']]
+    if entry.get('privacyMode') == 'preliminary':
+        return preliminary_privacy_page(app, entry, data)
     text = entry['copy']['en']
     labels = data['labels']['en']
     sections = [('dataTitle', 'data'), ('permissionsTitle', 'permissions')]
@@ -253,6 +288,10 @@ def screenshot_gallery(app):
 def page(app):
     revision = {'mini-games': '?v=20261124-2', 'age-date-toolkit': '?v=20261127'}.get(app['id'], '?v=20261121')
     detail_revision = '20261127' if app.get('gallery') else '4'
+    site_revision = '9'
+    if app.get('names'):
+        revision = '?v=20261130'
+        detail_revision = site_revision = '20261130'
     detail_style = f'<link rel="stylesheet" href="../assets/app-details.css{revision}">'
     detail_scripts = f'<script src="../assets/app-details-data.js{revision}"></script>\n<script src="../assets/app-details.js{revision}"></script>'
     if app['id'] == 'unit-converter':
@@ -274,6 +313,8 @@ def page(app):
     availability = {'soon': 'Coming soon. This app is not yet available to download.',
                     'creating': 'This app is being created. The features described here are planned; it is not yet available to download.',
                     'released': 'This app has been publicly released.'}[app['status']]
+    if app['status'] == 'creating' and app['productStage'] == 'planned':
+        availability = esc(copy.get('availability', availability))
     entry = extended_data()['apps'].get(app['id'])
     review_notice = closed_test_review_notice(app)
     if review_notice:
@@ -330,7 +371,7 @@ def page(app):
   </div></section>{screenshot_gallery(app)}
 </main>
 <footer><div class="wrap footer"><div><img src="../assets/JN86_Logo_Lockup_White_Transparent.png" alt="JN86" class="footer-logo"><p>Fast. Simple. Reliable.</p></div><p>© <span id="year"></span> JN86 · <span data-i18n="developer">Developer: JN86VI</span></p></div></footer>
-<script src="../assets/site.js?v=9"></script>
+<script src="../assets/site.js?v={site_revision}"></script>
 <script src="../assets/portfolio-v2.js{revision}"></script>
 <script src="../assets/mobile-menu.js?v=6"></script>
 <script src="../assets/app-detail.js?v={detail_revision}"></script>
@@ -341,17 +382,22 @@ def page(app):
 '''
 
 
+def catalog_card(app):
+    esc = html.escape
+    name = esc(app['name'])
+    image = f'<img class="app-icon" src="{app["icon"]}" width="70" height="70" alt="">' if app['icon'] else ''
+    status = app['status']
+    label = {'released': 'Available', 'soon': 'Coming soon', 'creating': 'In the works'}[status]
+    stage_name = 'Planned' if app['productStage'] == 'planned' else 'In development'
+    stage = f'<span class="badge neutral" data-app-stage>{stage_name}</span>' if status != 'released' else ''
+    featured = ' featured' if status == 'soon' else ''
+    url = play_url(app)
+    play = f'<a class="btn secondary play-link" href="{esc(url, quote=True)}" aria-label="View on Google Play: {name}">View on Google Play</a>' if url else ''
+    return f'''<article class="app-card{featured}" data-app="{app['id']}">{image}<span class="badge {status}">{label}</span>{stage}<h2>{name}</h2><p>{esc(app['copy']['en']['summary'])}</p><a class="more" href="apps/{app['id']}.html" aria-label="Details: {name}">Details →</a>{play}</article>'''
+
+
 def released_page(apps):
-    cards = []
-    for app in apps:
-        if app['status'] != 'released':
-            continue
-        esc = html.escape
-        name = esc(app['name'])
-        image = f'<img class="app-icon" src="{app["icon"]}" width="70" height="70" alt="">' if app['icon'] else ''
-        url = play_url(app)
-        play = f'<a class="btn secondary play-link" href="{esc(url, quote=True)}" aria-label="View on Google Play: {name}">View on Google Play</a>' if url else ''
-        cards.append(f'''<article class="app-card" data-app="{app['id']}">{image}<span class="badge released">Available</span><h2>{name}</h2><p>{esc(app['copy']['en']['summary'])}</p><a class="more" href="apps/{app['id']}.html" aria-label="Details: {name}">Details →</a>{play}</article>''')
+    cards = [catalog_card(app) for app in apps if app['status'] == 'released']
     return f'''<!doctype html>
 <!-- Generated by scripts/build-details.py from the shared portfolio data. -->
 <html lang="en">
@@ -383,12 +429,39 @@ def released_page(apps):
 '''
 
 
+def catalog_region(filename, region, content):
+    source = (ROOT / filename).read_text()
+    start, end = f'<!-- {region}:start -->', f'<!-- {region}:end -->'
+    if source.count(start) != 1 or source.count(end) != 1:
+        raise ValueError(f'Missing or duplicate {region} markers in {filename}')
+    prefix, rest = source.split(start)
+    _, suffix = rest.split(end)
+    return prefix + start + '\n' + content + '\n' + end + suffix
+
+
+def privacy_catalog(apps, labels):
+    esc = html.escape
+    cards = []
+    for app in apps:
+        names = app.get('names')
+        attribute = f' data-localized-names="{esc(json.dumps(names, ensure_ascii=False), quote=True)}"' if names else ''
+        cards.append(f'<div class="panel"><h3{attribute}>{esc(app["name"])}</h3><a class="btn secondary" href="privacy/{app["id"]}.html" data-privacy="openPolicy">{esc(labels["openPolicy"])}</a></div>')
+    intro = f'<p data-privacy="catalogIntro">{esc(labels["catalogIntro"])}</p></div></div>'
+    return catalog_region('privacy.html', 'privacy-catalog', intro + '<div class="app-grid">\n' + '\n'.join(cards) + '\n</div>')
+
+
 def outputs():
     apps = app_data()
     if set(detail_data()['apps']) != {app['id'] for app in apps}:
         raise ValueError('Detailed descriptions must cover the entire portfolio')
     pages = {ROOT / f"apps/{app['id']}.html": page(app) for app in apps}
     data = extended_data()
+    pages[ROOT / 'privacy.html'] = privacy_catalog(apps, data['labels']['en'])
+    pages[ROOT / 'apps.html'] = catalog_region('apps.html', 'app-cards', '\n'.join(map(catalog_card, apps)))
+    counts = {status: sum(app['status'] == status for app in apps) for status in ('soon', 'released', 'creating')}
+    counts['all'] = len(apps)
+    index = ROOT / 'index.html'
+    pages[index] = re.sub(r'(data-app-count="(\w+)">)\d+(?=<)', lambda m: m[1] + str(counts[m[2]]), index.read_text())
     pages[ROOT / 'assets/app-pages-data.js'] = '// Generated from app-pages.json.\nconst appPages = ' + json.dumps(data, ensure_ascii=False, indent=2) + ';\n'
     if detail_data()['apps']:
         pages[ROOT / 'assets/app-details-data.js'] = '// Generated from app-details.json.\nconst appDetails = ' + json.dumps(detail_data(), ensure_ascii=False, indent=2) + ';\n'

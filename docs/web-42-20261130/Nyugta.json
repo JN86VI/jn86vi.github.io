@@ -1,0 +1,210 @@
+{
+  "local": "PASS",
+  "catalog": {
+    "all": 42,
+    "released": 3,
+    "soon": 3,
+    "creating": 36
+  },
+  "plannedAdditions": 17,
+  "preliminaryPolicies": 17,
+  "locales": 8,
+  "sourceAppLanguages": 136,
+  "sourcePrivacyLanguages": 136,
+  "protectedFiles": 97,
+  "baselineWeb": "d0e0790bd3e7cac66abb83dbcf6f2168a3424b7a",
+  "canonicalArtCommit": "1c4891751485ed87088cf2cfe40a8a5793d210ca",
+  "browser": {
+    "apps": 42,
+    "canonicalIcons": 42,
+    "translations": 336,
+    "states": 2280,
+    "lifecycleStates": 72,
+    "releasedApps": 3,
+    "localLinks": 2239,
+    "renderedLinks": 174,
+    "navigationPairs": 336,
+    "widths": [
+      320,
+      768,
+      1440
+    ],
+    "errors": []
+  },
+  "detailStates": 1008,
+  "targeted": {
+    "catalogSize": 42,
+    "appLanguages": 272,
+    "privacyLanguages": 272,
+    "oldRouteLanguages": 400,
+    "catalogLanguages": 64,
+    "noScriptRoutes": 37,
+    "approvedIcons": 17,
+    "legacyComparisons": 400,
+    "errors": []
+  },
+  "negativeControls": [
+    "missing app",
+    "duplicate slug",
+    "missing language",
+    "missing privacy language",
+    "missing icon",
+    "foreign icon",
+    "missing privacy page",
+    "missing privacy link",
+    "wrong status",
+    "planned Play URL",
+    "banner on health diary",
+    "final policy mode",
+    "final policy wording",
+    "old app edited",
+    "old icon replaced",
+    "duplicate sitemap URL",
+    "missing sitemap URL"
+  ],
+  "priorCampaign": {
+    "states": 96,
+    "utcSequences": 6,
+    "historicalNovember13": {
+      "commit": "1d41d4113e4285fa6f2f8a1ab436ccc78d9ecd7e",
+      "states": 144,
+      "timing": [
+        {
+          "timezoneId": "UTC",
+          "case": "publication",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "UTC",
+          "case": "before",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "UTC",
+          "case": "exact",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "UTC",
+          "case": "after",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "UTC",
+          "case": "open page exact deadline + cached/background resume",
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Europe/Budapest",
+          "case": "publication",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Europe/Budapest",
+          "case": "before",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Europe/Budapest",
+          "case": "exact",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Europe/Budapest",
+          "case": "after",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Europe/Budapest",
+          "case": "open page exact deadline + cached/background resume",
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "America/Los_Angeles",
+          "case": "publication",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "America/Los_Angeles",
+          "case": "before",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "America/Los_Angeles",
+          "case": "exact",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "America/Los_Angeles",
+          "case": "after",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "America/Los_Angeles",
+          "case": "open page exact deadline + cached/background resume",
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Pacific/Kiritimati",
+          "case": "publication",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Pacific/Kiritimati",
+          "case": "before",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Pacific/Kiritimati",
+          "case": "exact",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Pacific/Kiritimati",
+          "case": "after",
+          "languages": 8,
+          "reload": true,
+          "result": "PASS"
+        },
+        {
+          "timezoneId": "Pacific/Kiritimati",
+          "case": "open page exact deadline + cached/background resume",
+          "result": "PASS"
+        }
+      ]
+    }
+  },
+  "publication": {
+    "state": "awaiting-publication"
+  }
+}

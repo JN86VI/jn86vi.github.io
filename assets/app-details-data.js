@@ -9813,6 +9813,2148 @@ const appDetails = {
           ]
         }
       ]
+    },
+    "warehouse-robot": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Moving and waiting",
+                "hu": "Lépés és várakozás",
+                "de": "Gehen und Warten",
+                "es": "Moverse y esperar",
+                "fr": "Avancer ou attendre",
+                "pt-BR": "Mover ou esperar",
+                "pl": "Ruch i czekanie",
+                "it": "Muoversi o attendere"
+              },
+              "text": {
+                "en": "A move or a wait advances the belts by one turn. A crate can be pushed into an empty square, so leaving space matters.",
+                "hu": "Egy lépés vagy várakozás egy körrel továbbviszi a szalagokat. A robot egy ládát üres mezőre tolhat.",
+                "de": "Ein Schritt oder eine Warteaktion bewegt die Bänder um eine Runde weiter. Eine Kiste lässt sich auf ein freies Feld schieben.",
+                "es": "Un paso o una espera hace avanzar las cintas un turno. Solo se puede empujar una caja hacia una casilla libre.",
+                "fr": "Un pas ou une attente fait avancer les tapis d’un tour. Une caisse ne peut être poussée que sur une case libre.",
+                "pt-BR": "Um passo ou uma espera faz as esteiras avançarem um turno. Só é possível empurrar uma caixa para uma casa livre.",
+                "pl": "Krok lub odczekanie tury przesuwa taśmy. Skrzynię można popchnąć tylko na puste pole.",
+                "it": "Un passo o un’attesa fa avanzare i nastri di un turno. Una cassa si può spingere solo su una casella libera."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Gates and repair bays",
+                "hu": "Kapuk és javítóállások",
+                "de": "Tore und Reparaturplätze",
+                "es": "Puertas y puestos de reparación",
+                "fr": "Portes et postes de réparation",
+                "pt-BR": "Portões e postos de reparo",
+                "pl": "Bramy i stanowiska naprawcze",
+                "it": "Porte e postazioni di riparazione"
+              },
+              "text": {
+                "en": "Pressure plates change which gates open. Each damaged machine needs to reach the repair bay with its matching symbol.",
+                "hu": "A nyomólapok vezérlik a kapukat. Minden sérült gépnek a vele azonos jelű javítóállásra kell eljutnia.",
+                "de": "Druckplatten steuern die Tore. Jede beschädigte Maschine gehört auf den Reparaturplatz mit dem passenden Symbol.",
+                "es": "Las placas de presión controlan las puertas. Cada máquina debe llegar al puesto que lleva su mismo símbolo.",
+                "fr": "Des plaques de pression commandent les portes. Chaque machine doit rejoindre le poste portant le même symbole.",
+                "pt-BR": "Placas de pressão controlam os portões. Cada máquina precisa chegar ao posto identificado pelo mesmo símbolo.",
+                "pl": "Płyty naciskowe sterują bramami. Każdą maszynę trzeba dostarczyć na stanowisko oznaczone tym samym symbolem.",
+                "it": "Le pedane a pressione comandano le porte. Ogni macchina va portata alla postazione con il simbolo corrispondente."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "100 solo puzzles",
+                "hu": "100 egyjátékos pálya",
+                "de": "100 Einzelspieler-Rätsel",
+                "es": "100 puzles individuales",
+                "fr": "100 énigmes en solo",
+                "pt-BR": "100 desafios individuais",
+                "pl": "100 zagadek dla jednej osoby",
+                "it": "100 rompicapi in solitaria"
+              },
+              "text": {
+                "en": "The offline campaign is planned in five chapters of 20 puzzles. Undo would restore the whole previous turn, including the energy spent.",
+                "hu": "Az offline kampány öt, egyenként húszpályás fejezetből állna. A visszavonás a teljes előző kört és az elhasznált energiát is helyreállítaná.",
+                "de": "Geplant sind fünf Offline-Kapitel mit je 20 Rätseln. Das Zurücknehmen eines Zuges würde auch die verbrauchte Energie wiederherstellen.",
+                "es": "La campaña sin conexión tendría cinco capítulos de 20 puzles. Al deshacer un turno también se recuperaría la energía gastada.",
+                "fr": "La campagne hors ligne compterait cinq chapitres de 20 énigmes. Annuler un tour rétablirait aussi l’énergie dépensée.",
+                "pt-BR": "A campanha offline teria cinco capítulos com 20 desafios cada. Desfazer um turno também devolveria a energia gasta.",
+                "pl": "Kampania offline ma obejmować pięć rozdziałów po 20 zagadek. Cofnięcie tury przywróciłoby także zużytą energię.",
+                "it": "La campagna offline prevederebbe cinque capitoli da 20 rompicapi. Annullare un turno ripristinerebbe anche l’energia spesa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "rockfall-rescue": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Digging and rescue",
+                "hu": "Ásás és mentés",
+                "de": "Graben und Retten",
+                "es": "Excavación y rescate",
+                "fr": "Creuser et secourir",
+                "pt-BR": "Escavação e resgate",
+                "pl": "Kopanie i ratunek",
+                "it": "Scavi e salvataggi"
+              },
+              "text": {
+                "en": "Open a passage to the miners and keep a route to the exit as rocks fall or roll.",
+                "hu": "Járatot kell nyitni a bányászokhoz, és az eső vagy gördülő kövek mellett is meg kell őrizni a kijárathoz vezető utat.",
+                "de": "Ein Gang muss zu den Bergleuten führen, während fallende und rollende Steine den Weg zum Ausgang verändern.",
+                "es": "Hay que abrir un paso hasta los mineros y mantener una salida entre rocas que caen o ruedan.",
+                "fr": "Il faudrait atteindre les mineurs tout en gardant un chemin vers la sortie malgré les pierres qui tombent ou roulent.",
+                "pt-BR": "Seria preciso abrir caminho até os mineiros e manter uma rota de saída entre pedras que caem ou rolam.",
+                "pl": "Trzeba wydrążyć przejście do górników i zachować drogę do wyjścia mimo spadających lub toczących się głazów.",
+                "it": "Occorrerebbe aprire un varco fino ai minatori e mantenere una via d’uscita fra le rocce che cadono o rotolano."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "100 solo levels",
+                "hu": "100 egyjátékos pálya",
+                "de": "100 Sololevel",
+                "es": "100 niveles en solitario",
+                "fr": "100 niveaux en solo",
+                "pt-BR": "100 fases individuais",
+                "pl": "100 plansz solo",
+                "it": "100 livelli in solitaria"
+              },
+              "text": {
+                "en": "Five chapters of 20 levels would make up the offline single-player campaign.",
+                "hu": "Az offline egyjátékos kampány öt, egyenként húszpályás fejezetet tartalmazna.",
+                "de": "Die Offline-Kampagne für eine Person soll fünf Kapitel mit je 20 Leveln umfassen.",
+                "es": "La campaña individual sin conexión tendría cinco capítulos de 20 niveles cada uno.",
+                "fr": "La campagne solo hors ligne compterait cinq chapitres de 20 niveaux chacun.",
+                "pt-BR": "A campanha individual offline teria cinco capítulos de 20 fases cada.",
+                "pl": "Kampania offline dla jednej osoby ma mieć pięć rozdziałów po 20 plansz.",
+                "it": "La campagna offline per un giocatore comprenderebbe cinque capitoli da 20 livelli."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Local team play and races",
+                "hu": "Helyi csapatjáték és verseny",
+                "de": "Lokales Teamspiel und Rennen",
+                "es": "Cooperación y carreras locales",
+                "fr": "Coopération et courses locales",
+                "pt-BR": "Cooperação e corridas locais",
+                "pl": "Lokalna współpraca i wyścigi",
+                "it": "Cooperazione e gare locali"
+              },
+              "text": {
+                "en": "Two to four phones on one local network could share 50 cooperative rescue levels or compete on 50 separate race levels.",
+                "hu": "Azonos helyi hálózaton 2–4 telefonnal 50 közös mentőpályán lehetne együtt játszani, vagy 50 külön versenypályán versenyezni.",
+                "de": "Zwei bis vier Handys im selben lokalen Netz könnten 50 Rettungslevel gemeinsam spielen oder auf 50 eigenen Rennstrecken gegeneinander antreten.",
+                "es": "Entre dos y cuatro teléfonos en la misma red local podrían compartir 50 rescates cooperativos o competir en 50 niveles de carreras distintos.",
+                "fr": "Deux à quatre téléphones sur le même réseau local pourraient partager 50 sauvetages en équipe ou s’affronter sur 50 parcours de course distincts.",
+                "pt-BR": "De dois a quatro celulares na mesma rede local poderiam compartilhar 50 resgates cooperativos ou competir em 50 fases de corrida distintas.",
+                "pl": "Od dwóch do czterech telefonów w jednej sieci lokalnej pozwoliłoby na wspólną grę na 50 planszach ratunkowych lub rywalizację na 50 osobnych planszach wyścigowych.",
+                "it": "Da due a quattro telefoni sulla stessa rete locale permetterebbero di affrontare 50 salvataggi insieme o sfidarsi in 50 livelli di gara distinti."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "beach-defense": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "On-screen aiming",
+                "hu": "Célzás a képernyőn",
+                "de": "Zielen auf dem Bildschirm",
+                "es": "Puntería en pantalla",
+                "fr": "Visée à l’écran",
+                "pt-BR": "Mira na tela",
+                "pl": "Celowanie na ekranie",
+                "it": "Mira sullo schermo"
+              },
+              "text": {
+                "en": "The player would move the reticle by hand and choose when to act while watching the heat indicator.",
+                "hu": "A játékos kézzel mozgatná a céljelet, a hőjelzőt figyelve időzíthetné az akcióit.",
+                "de": "Das Fadenkreuz würde von Hand bewegt. Die Wärmeanzeige hilft dabei, den nächsten Einsatz abzupassen.",
+                "es": "El jugador movería la mira a mano y elegiría cuándo actuar observando el indicador de calor.",
+                "fr": "Le joueur déplacerait le viseur à la main et choisirait quand agir en surveillant la jauge de chaleur.",
+                "pt-BR": "O jogador moveria a mira manualmente e escolheria quando agir observando o indicador de calor.",
+                "pl": "Gracz miałby ręcznie przesuwać celownik i wybierać moment działania, obserwując wskaźnik ciepła.",
+                "it": "Il giocatore sposterebbe manualmente il mirino e sceglierebbe quando agire osservando l’indicatore di calore."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "50 missions",
+                "hu": "50 küldetés",
+                "de": "50 Missionen",
+                "es": "50 misiones",
+                "fr": "50 missions",
+                "pt-BR": "50 missões",
+                "pl": "50 misji",
+                "it": "50 missioni"
+              },
+              "text": {
+                "en": "Five chapters of ten missions would each lead to a defined objective and a result screen.",
+                "hu": "Öt fejezetben tíz-tíz küldetés kapna saját célt és a végén eredményképernyőt.",
+                "de": "Fünf Kapitel mit je zehn Missionen sollen festgelegte Ziele und eine Ergebnisanzeige haben.",
+                "es": "Habría cinco capítulos de diez misiones, con objetivos concretos y una pantalla de resultados.",
+                "fr": "Cinq chapitres de dix missions proposeraient des objectifs précis et un écran de résultats.",
+                "pt-BR": "Seriam cinco capítulos de dez missões, com objetivos definidos e uma tela de resultado.",
+                "pl": "Pięć rozdziałów po dziesięć misji ma zawierać określone cele i ekran wyników.",
+                "it": "Cinque capitoli di dieci missioni avrebbero obiettivi definiti e una schermata dei risultati."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Endless survival",
+                "hu": "Végtelen túlélőmód",
+                "de": "Endloses Überleben",
+                "es": "Supervivencia sin fin",
+                "fr": "Survie sans fin",
+                "pt-BR": "Sobrevivência sem fim",
+                "pl": "Przetrwanie bez końca",
+                "it": "Sopravvivenza senza fine"
+              },
+              "text": {
+                "en": "A separate survival mode would keep sending new groups and record how long the player lasts.",
+                "hu": "A külön túlélőmódban újabb csoportok érkeznének, és a játék nyilvántartaná, meddig tartott a menet.",
+                "de": "In einem eigenen Modus würden weitere Gruppen eintreffen, während die Dauer des Durchhaltens erfasst wird.",
+                "es": "En este modo separado seguirían llegando nuevos grupos y se registraría cuánto dura la partida.",
+                "fr": "Dans ce mode distinct, de nouveaux groupes continueraient d’arriver et la durée de la partie serait enregistrée.",
+                "pt-BR": "Novos grupos continuariam chegando nesse modo separado, que registraria quanto tempo dura a partida.",
+                "pl": "W osobnym trybie mają pojawiać się kolejne grupy, a gra zapisywałaby czas przetrwania.",
+                "it": "In questa modalità separata arriverebbero nuovi gruppi e il gioco registrerebbe la durata della partita."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "package-catcher": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Sideways movement",
+                "hu": "Oldalirányú mozgás",
+                "de": "Seitlich bewegen",
+                "es": "Movimiento lateral",
+                "fr": "Déplacement latéral",
+                "pt-BR": "Movimento lateral",
+                "pl": "Ruch na boki",
+                "it": "Movimento laterale"
+              },
+              "text": {
+                "en": "Move the basket left or right to line it up with the next falling parcel.",
+                "hu": "A kosarat jobbra vagy balra mozgatva lehet a következő hulló csomag alá állni.",
+                "de": "Der Korb lässt sich nach links oder rechts unter das nächste fallende Paket schieben.",
+                "es": "La cesta se desplazaría a izquierda o derecha para situarse bajo el siguiente paquete.",
+                "fr": "Le panier glisserait à gauche ou à droite pour se placer sous le prochain colis.",
+                "pt-BR": "O cesto deslizaria para a esquerda ou para a direita até ficar embaixo do próximo pacote.",
+                "pl": "Kosz przesuwałby się w lewo lub w prawo pod kolejną spadającą paczkę.",
+                "it": "Il cesto scorrerebbe a sinistra o a destra per posizionarsi sotto il pacco successivo."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "50 challenges",
+                "hu": "50 kihívás",
+                "de": "50 Herausforderungen",
+                "es": "50 desafíos",
+                "fr": "50 défis",
+                "pt-BR": "50 desafios",
+                "pl": "50 wyzwań",
+                "it": "50 sfide"
+              },
+              "text": {
+                "en": "The planned challenges gradually change the pace and test which objects you choose to catch.",
+                "hu": "A fokozatos kihívásokban változna a tempó, és egyre fontosabbá válna a megfelelő tárgy kiválasztása.",
+                "de": "Das Tempo soll schrittweise wechseln und die Auswahl der richtigen Gegenstände anspruchsvoller werden.",
+                "es": "Los desafíos modificarían el ritmo poco a poco y pondrían a prueba la elección de los objetos.",
+                "fr": "Les défis feraient varier le rythme progressivement et mettraient à l’épreuve le choix des objets.",
+                "pt-BR": "Os desafios mudariam o ritmo aos poucos e testariam a escolha dos objetos a pegar.",
+                "pl": "Wyzwania mają stopniowo zmieniać tempo i sprawdzać dobór łapanych przedmiotów.",
+                "it": "Le sfide cambierebbero gradualmente ritmo e metterebbero alla prova la scelta degli oggetti."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "15 basket designs and endless play",
+                "hu": "15 kosárminta és végtelen játék",
+                "de": "15 Korbmuster und Endlosrunde",
+                "es": "15 diseños de cesta y juego sin fin",
+                "fr": "15 motifs de panier et partie sans fin",
+                "pt-BR": "15 estampas de cesto e modo sem fim",
+                "pl": "15 wzorów kosza i gra bez końca",
+                "it": "15 motivi per il cesto e gioco infinito"
+              },
+              "text": {
+                "en": "Playing would unlock 15 basket designs. A separate endless run would keep its own high score.",
+                "hu": "A 15 kosármintát játékkal lehetne megszerezni. A külön végtelen pontfutam saját rekordot tárolna.",
+                "de": "Durch Spielen sollen 15 Korbmuster freigeschaltet werden. Eine eigene Endlosrunde hätte ihren eigenen Rekord.",
+                "es": "Jugando se podrían desbloquear 15 diseños de cesta. Una partida sin fin tendría su propio récord.",
+                "fr": "Jouer permettrait de débloquer 15 motifs de panier. Un parcours sans fin aurait son propre record.",
+                "pt-BR": "Jogar permitiria desbloquear 15 estampas de cesto. Uma partida sem fim teria seu próprio recorde.",
+                "pl": "Gra pozwalałaby odblokować 15 wzorów kosza. Osobny tryb bez końca miałby własny rekord.",
+                "it": "Giocando si potrebbero sbloccare 15 motivi per il cesto. Una partita infinita avrebbe un record separato."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "paddle-vault": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Paddle control",
+                "hu": "Az ütő irányítása",
+                "de": "Schlägersteuerung",
+                "es": "Control de la pala",
+                "fr": "Contrôle de la raquette",
+                "pt-BR": "Controle da raquete",
+                "pl": "Sterowanie paletką",
+                "it": "Controllo della racchetta"
+              },
+              "text": {
+                "en": "Moving the paddle before contact would let the player aim the rebound at another part of the board.",
+                "hu": "Az ütőt az érintkezés előtt elmozdítva a labda a tábla másik részére irányítható.",
+                "de": "Eine Bewegung vor dem Kontakt würde den Ball in einen anderen Bereich des Felds lenken.",
+                "es": "Mover la pala antes del impacto permitiría dirigir la pelota hacia otra parte del tablero.",
+                "fr": "Déplacer la raquette avant le contact orienterait la balle vers une autre zone du plateau.",
+                "pt-BR": "Mover a raquete antes do contato permitiria direcionar a bola para outra parte do tabuleiro.",
+                "pl": "Przesunięcie paletki przed kontaktem pozwalałoby skierować piłkę w inną część planszy.",
+                "it": "Spostare la racchetta prima del contatto permetterebbe di indirizzare la palla in un’altra zona."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "100 campaign levels",
+                "hu": "100 kampánypálya",
+                "de": "100 Kampagnenlevel",
+                "es": "100 niveles de campaña",
+                "fr": "100 niveaux de campagne",
+                "pt-BR": "100 fases de campanha",
+                "pl": "100 poziomów kampanii",
+                "it": "100 livelli di campagna"
+              },
+              "text": {
+                "en": "Five chapters with 20 boards each would introduce different brick arrangements.",
+                "hu": "Öt fejezetben húsz-húsz tábla mutatna be eltérő téglaalakzatokat.",
+                "de": "Fünf Kapitel mit je 20 Spielfeldern sollen unterschiedliche Ziegelmuster bieten.",
+                "es": "Cinco capítulos de 20 tableros presentarían diferentes formaciones de ladrillos.",
+                "fr": "Cinq chapitres de 20 tableaux proposeraient différentes dispositions de briques.",
+                "pt-BR": "Cinco capítulos de 20 tabuleiros apresentariam diferentes disposições dos tijolos.",
+                "pl": "Pięć rozdziałów po 20 plansz ma przedstawiać różne układy cegieł.",
+                "it": "Cinque capitoli da 20 schemi presenterebbero diverse disposizioni dei mattoni."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Endless score chase",
+                "hu": "Végtelen pontfutam",
+                "de": "Endlose Punktejagd",
+                "es": "Puntuación sin fin",
+                "fr": "Course au score sans fin",
+                "pt-BR": "Pontuação sem fim",
+                "pl": "Gra na rekord bez końca",
+                "it": "Caccia al record senza fine"
+              },
+              "text": {
+                "en": "A separate endless run would keep its own high score apart from campaign progress.",
+                "hu": "A külön végtelen menetben elért rekord a kampány előrehaladásától függetlenül követhető.",
+                "de": "Eine eigene Endlosrunde hätte einen vom Kampagnenfortschritt getrennten Rekord.",
+                "es": "Una partida sin fin mantendría su propio récord, separado del avance en la campaña.",
+                "fr": "Une partie sans fin aurait son propre record, distinct de la progression en campagne.",
+                "pt-BR": "Uma partida sem fim teria seu próprio recorde, separado do progresso na campanha.",
+                "pl": "Osobna rozgrywka bez końca miałaby rekord niezależny od postępów kampanii.",
+                "it": "Una partita senza fine avrebbe un record proprio, separato dai progressi nella campagna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "clean-and-mess": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "20 surfaces",
+                "hu": "20 felület",
+                "de": "20 Oberflächen",
+                "es": "20 superficies",
+                "fr": "20 surfaces",
+                "pt-BR": "20 superfícies",
+                "pl": "20 powierzchni",
+                "it": "20 superfici"
+              },
+              "text": {
+                "en": "Changing the surface would give the same gesture a different texture and appearance.",
+                "hu": "Másik felületen ugyanaz a kézmozdulat eltérő anyaghatást és látványt adna.",
+                "de": "Auf einem anderen Material soll dieselbe Bewegung eine andere Struktur und Wirkung zeigen.",
+                "es": "En otro material, el mismo gesto produciría una textura y un aspecto diferentes.",
+                "fr": "Sur un autre matériau, le même geste produirait une texture et un aspect différents.",
+                "pt-BR": "Em outro material, o mesmo gesto produziria uma textura e um resultado visual diferentes.",
+                "pl": "Na innym materiale ten sam gest dawałby inny ślad i wygląd powierzchni.",
+                "it": "Cambiando materiale, lo stesso gesto produrrebbe una trama e un effetto visivo diversi."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Five cleaning tools",
+                "hu": "Öt tisztítóeszköz",
+                "de": "Fünf Reinigungswerkzeuge",
+                "es": "Cinco herramientas de limpieza",
+                "fr": "Cinq outils de nettoyage",
+                "pt-BR": "Cinco ferramentas de limpeza",
+                "pl": "Pięć narzędzi do czyszczenia",
+                "it": "Cinque strumenti per pulire"
+              },
+              "text": {
+                "en": "Wiping a chosen area would change the surface along the path of the finger.",
+                "hu": "A kiválasztott részen a törlés az ujj útvonalát követve változtatná meg a felületet.",
+                "de": "Beim Wischen würde sich die Oberfläche entlang der Fingerspur verändern.",
+                "es": "Al pasar el dedo, la zona elegida cambiaría a lo largo del recorrido.",
+                "fr": "En frottant, la zone choisie changerait le long du trajet du doigt.",
+                "pt-BR": "Ao passar o dedo, a área escolhida mudaria ao longo do trajeto do movimento.",
+                "pl": "Przetarcie wybranego obszaru zmieniałoby powierzchnię wzdłuż ruchu palca.",
+                "it": "Passando il dito, l’area scelta cambierebbe lungo il percorso del movimento."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Five tools for making a mess",
+                "hu": "Öt koszolóeszköz",
+                "de": "Fünf Werkzeuge für neue Spuren",
+                "es": "Cinco herramientas para ensuciar",
+                "fr": "Cinq outils pour salir",
+                "pt-BR": "Cinco ferramentas para sujar",
+                "pl": "Pięć narzędzi do brudzenia",
+                "it": "Cinque strumenti per sporcare"
+              },
+              "text": {
+                "en": "Switching tools would let the player add marks again and keep experimenting on the same surface.",
+                "hu": "Eszközt váltva új nyomokat lehetne hagyni, és ugyanazon a felületen tovább kísérletezni.",
+                "de": "Nach einem Werkzeugwechsel ließen sich wieder Spuren hinzufügen und dieselbe Fläche weiter gestalten.",
+                "es": "Cambiar de herramienta permitiría añadir marcas y seguir experimentando en la misma superficie.",
+                "fr": "Changer d’outil permettrait d’ajouter des traces et de poursuivre sur la même surface.",
+                "pt-BR": "Trocar de ferramenta permitiria acrescentar marcas e continuar experimentando na mesma superfície.",
+                "pl": "Po zmianie narzędzia można byłoby znów dodawać ślady i dalej bawić się na tej samej powierzchni.",
+                "it": "Cambiare strumento permetterebbe di aggiungere segni e continuare a sperimentare sulla stessa superficie."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "neon-kaleidoscope": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Ten brushes",
+                "hu": "Tíz ecset",
+                "de": "Zehn Pinsel",
+                "es": "Diez pinceles",
+                "fr": "Dix pinceaux",
+                "pt-BR": "Dez pincéis",
+                "pl": "Dziesięć pędzli",
+                "it": "Dieci pennelli"
+              },
+              "text": {
+                "en": "Choose a brush, colour, line width and brightness to change the appearance of the next stroke.",
+                "hu": "Az ecset, a szín, a vonalvastagság és a fényerő a következő vonás megjelenését alakítaná.",
+                "de": "Pinsel, Farbe, Strichstärke und Helligkeit würden das Aussehen des nächsten Strichs bestimmen.",
+                "es": "El pincel, el color, el grosor y el brillo determinarían el aspecto del siguiente trazo.",
+                "fr": "Le pinceau, la couleur, l’épaisseur et la luminosité détermineraient l’aspect du prochain trait.",
+                "pt-BR": "Pincel, cor, espessura e brilho definiriam a aparência do próximo traço.",
+                "pl": "Pędzel, kolor, grubość i jasność mają określać wygląd następnej kreski.",
+                "it": "Pennello, colore, spessore e luminosità definirebbero l’aspetto del tratto successivo."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Ten symmetry settings",
+                "hu": "Tíz szimmetriabeállítás",
+                "de": "Zehn Symmetrieeinstellungen",
+                "es": "Diez ajustes de simetría",
+                "fr": "Dix réglages de symétrie",
+                "pt-BR": "Dez ajustes de simetria",
+                "pl": "Dziesięć ustawień symetrii",
+                "it": "Dieci impostazioni di simmetria"
+              },
+              "text": {
+                "en": "Radial repetition and optional mirroring would turn a single movement into a kaleidoscopic pattern.",
+                "hu": "A körkörös ismétlés és a választható tükrözés egy mozdulatból kaleidoszkópmintát képezne.",
+                "de": "Kreisförmige Wiederholung und optionale Spiegelung würden eine Bewegung in ein Kaleidoskopmuster verwandeln.",
+                "es": "La repetición radial y el reflejo opcional convertirían un gesto en un patrón de caleidoscopio.",
+                "fr": "La répétition radiale et le reflet facultatif transformeraient un geste en motif de kaléidoscope.",
+                "pt-BR": "A repetição radial e o espelhamento opcional transformariam um gesto em um padrão de caleidoscópio.",
+                "pl": "Powielanie wokół środka i opcjonalne odbicie zmieniałyby jeden gest we wzór kalejdoskopu.",
+                "it": "La ripetizione radiale e il riflesso facoltativo trasformerebbero un gesto in un motivo da caleidoscopio."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Editable gallery and PNG",
+                "hu": "Szerkeszthető galéria és PNG",
+                "de": "Bearbeitbare Galerie und PNG",
+                "es": "Galería editable y PNG",
+                "fr": "Galerie modifiable et PNG",
+                "pt-BR": "Galeria editável e PNG",
+                "pl": "Edytowalna galeria i PNG",
+                "it": "Galleria modificabile e PNG"
+              },
+              "text": {
+                "en": "Reopen a gallery drawing to change it, or export a still PNG for use outside the app.",
+                "hu": "A galériából újranyitható lenne a rajz, vagy álló PNG-kép készülhetne belőle külső használatra.",
+                "de": "Eine Zeichnung ließe sich erneut öffnen oder als statisches PNG für andere Zwecke exportieren.",
+                "es": "Se podría reabrir un dibujo para modificarlo o exportar una imagen PNG fija para usarla fuera de la aplicación.",
+                "fr": "Un dessin pourrait être rouvert pour le modifier ou exporté en PNG fixe pour un autre usage.",
+                "pt-BR": "Seria possível reabrir um desenho para editar ou exportar um PNG estático para usar fora do aplicativo.",
+                "pl": "Rysunek można byłoby ponownie otworzyć do edycji lub wyeksportować jako statyczny obraz PNG.",
+                "it": "Un disegno si potrebbe riaprire per modificarlo oppure esportare come PNG statico da usare altrove."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "pottery-wheel": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Ten starting shapes",
+                "hu": "Tíz kiinduló forma",
+                "de": "Zehn Ausgangsformen",
+                "es": "Diez formas iniciales",
+                "fr": "Dix formes de départ",
+                "pt-BR": "Dez formas iniciais",
+                "pl": "Dziesięć form początkowych",
+                "it": "Dieci forme iniziali"
+              },
+              "text": {
+                "en": "Shape the side of a rotating piece of clay by hand, beginning with one of ten forms.",
+                "hu": "A forgó agyag oldalát kézzel lehetne alakítani a tíz alapforma egyikéből indulva.",
+                "de": "Von einer der zehn Formen aus ließe sich die Seite des rotierenden Tons von Hand gestalten.",
+                "es": "Partiendo de una de diez formas, se podría modelar a mano el lateral de la arcilla en rotación.",
+                "fr": "À partir de l’une des dix formes, on pourrait modeler à la main le flanc de l’argile en rotation.",
+                "pt-BR": "Partindo de uma das dez formas, seria possível modelar à mão a lateral da argila em rotação.",
+                "pl": "Wybór jednej z dziesięciu form pozwalałby ręcznie kształtować bok obracającej się gliny.",
+                "it": "Partendo da una delle dieci forme, si potrebbe modellare a mano il fianco dell’argilla in rotazione."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Paint and decoration",
+                "hu": "Festés és díszítés",
+                "de": "Bemalen und Verzieren",
+                "es": "Pintura y decoración",
+                "fr": "Peinture et motifs",
+                "pt-BR": "Pintura e decoração",
+                "pl": "Malowanie i zdobienie",
+                "it": "Pittura e decorazione"
+              },
+              "text": {
+                "en": "Free colour choice and 20 decorative patterns would let the maker customise the surface.",
+                "hu": "Szabad színválasztással és húsz díszítőmintával lehetne egyedivé tenni a felületet.",
+                "de": "Freie Farbwahl und 20 Dekormuster sollen eine individuelle Oberfläche ermöglichen.",
+                "es": "La libre elección de colores y los 20 patrones decorativos permitirían personalizar la superficie.",
+                "fr": "Le libre choix des couleurs et 20 motifs décoratifs permettraient de personnaliser la surface.",
+                "pt-BR": "A escolha livre de cores e as 20 estampas decorativas permitiriam personalizar a superfície.",
+                "pl": "Swobodny wybór kolorów i 20 wzorów dekoracyjnych pozwoliłyby ozdobić powierzchnię.",
+                "it": "La libera scelta dei colori e 20 motivi decorativi permetterebbero di personalizzare la superficie."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Ten glazes and a gallery",
+                "hu": "Tíz máz és saját galéria",
+                "de": "Zehn Glasuren und eine Galerie",
+                "es": "Diez esmaltes y una galería",
+                "fr": "Dix glaçures et une galerie",
+                "pt-BR": "Dez esmaltes e uma galeria",
+                "pl": "Dziesięć szkliw i galeria",
+                "it": "Dieci smalti e una galleria"
+              },
+              "text": {
+                "en": "Try different glazes, undo a change and save an editable piece to the personal gallery.",
+                "hu": "Különböző mázak próbálhatók ki, a módosítás visszavonható, a tárgy szerkeszthető formában menthető.",
+                "de": "Glasuren ließen sich ausprobieren, Änderungen zurücknehmen und bearbeitbare Stücke in der eigenen Galerie speichern.",
+                "es": "Se podrían probar esmaltes, deshacer cambios y guardar la pieza editable en la galería personal.",
+                "fr": "On pourrait essayer des glaçures, annuler une modification et garder une pièce modifiable dans sa galerie.",
+                "pt-BR": "Seria possível testar esmaltes, desfazer alterações e salvar uma peça editável na galeria pessoal.",
+                "pl": "Można byłoby wypróbować szkliwa, cofnąć zmianę i zapisać edytowalną pracę we własnej galerii.",
+                "it": "Si potrebbero provare smalti, annullare modifiche e salvare il pezzo modificabile nella propria galleria."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "area-cut": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Drawing a cut",
+                "hu": "Vágás rajzolása",
+                "de": "Eine Linie ziehen",
+                "es": "Trazar un corte",
+                "fr": "Tracer une ligne",
+                "pt-BR": "Traçado do corte",
+                "pl": "Rysowanie linii",
+                "it": "Tracciare un taglio"
+              },
+              "text": {
+                "en": "Choose a route through open space while watching where the moving opponents are.",
+                "hu": "A nyílt térben úgy kell útvonalat választani, hogy közben a mozgó ellenfelek helyzete is követhető legyen.",
+                "de": "Beim Planen des Wegs durch die freie Fläche müssen die beweglichen Gegner im Blick bleiben.",
+                "es": "Habría que elegir un recorrido por el espacio libre vigilando la posición de los rivales.",
+                "fr": "Il faudrait choisir un chemin dans l’espace ouvert en surveillant les adversaires en mouvement.",
+                "pt-BR": "Seria preciso escolher um caminho no espaço aberto observando a posição dos adversários.",
+                "pl": "Trzeba wybierać trasę przez wolną przestrzeń, obserwując położenie poruszających się przeciwników.",
+                "it": "Occorrerebbe scegliere un percorso nello spazio libero osservando gli avversari in movimento."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Closing territory",
+                "hu": "Terület lezárása",
+                "de": "Flächen schließen",
+                "es": "Cerrar territorio",
+                "fr": "Enfermer une zone",
+                "pt-BR": "Fechamento de território",
+                "pl": "Zamykanie obszaru",
+                "it": "Chiudere un’area"
+              },
+              "text": {
+                "en": "Returning to the border would close the path. The opponents’ positions determine which area can be claimed.",
+                "hu": "A peremre visszaérve zárulna a vonal. Az ellenfelek helye határozná meg, melyik terület foglalható el.",
+                "de": "Die Rückkehr zum Rand würde die Linie schließen. Die Position der Gegner bestimmt die gewinnbare Fläche.",
+                "es": "Volver al borde cerraría el trazo. La posición de los rivales determinaría qué zona se puede conquistar.",
+                "fr": "Revenir au bord fermerait le tracé. La position des adversaires déterminerait la surface à conquérir.",
+                "pt-BR": "Voltar à borda fecharia o traço. A posição dos adversários determinaria a área que poderia ser conquistada.",
+                "pl": "Powrót do brzegu zamykałby linię. Pozycje przeciwników decydowałyby o możliwym do zajęcia obszarze.",
+                "it": "Tornare al bordo chiuderebbe il tracciato. La posizione degli avversari determinerebbe l’area conquistabile."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "100 levels and endless play",
+                "hu": "100 pálya és végtelen mód",
+                "de": "100 Level und Endlosmodus",
+                "es": "100 niveles y modo sin fin",
+                "fr": "100 niveaux et mode sans fin",
+                "pt-BR": "100 fases e modo sem fim",
+                "pl": "100 plansz i tryb bez końca",
+                "it": "100 livelli e modalità infinita"
+              },
+              "text": {
+                "en": "Five chapters of 20 levels would vary the targets and speeds. A separate endless mode would track a high score.",
+                "hu": "Öt húszpályás fejezetben változnának a célok és a sebességek. A külön végtelen mód saját rekordot követne.",
+                "de": "Fünf Kapitel mit je 20 Leveln sollen Ziele und Tempo variieren. Ein Endlosmodus hätte einen eigenen Rekord.",
+                "es": "Cinco capítulos de 20 niveles variarían las metas y velocidades. El modo sin fin registraría su propio récord.",
+                "fr": "Cinq chapitres de 20 niveaux feraient varier objectifs et vitesses. Le mode sans fin aurait son propre record.",
+                "pt-BR": "Cinco capítulos de 20 fases variariam metas e velocidades. O modo sem fim teria um recorde próprio.",
+                "pl": "Pięć rozdziałów po 20 plansz ma różnicować cele i tempo. Osobny tryb bez końca miałby własny rekord.",
+                "it": "Cinque capitoli da 20 livelli varierebbero obiettivi e velocità. La modalità infinita avrebbe un proprio record."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "bubble-arc": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Aiming and matching",
+                "hu": "Célzás és párosítás",
+                "de": "Zielen und Zuordnen",
+                "es": "Puntería y combinaciones",
+                "fr": "Visée et associations",
+                "pt-BR": "Mira e combinações",
+                "pl": "Celowanie i dopasowanie",
+                "it": "Mira e abbinamenti"
+              },
+              "text": {
+                "en": "The player would aim for bubbles with the same marking and could use a bounce off the side wall.",
+                "hu": "Azonos jelű buborékokat kellene elérni, akár az oldalfalról visszapattanó lövéssel.",
+                "de": "Ziel wären Blasen mit demselben Zeichen. Auch ein Abpraller von der Seitenwand wäre möglich.",
+                "es": "Se apuntaría a burbujas con el mismo símbolo, incluso aprovechando un rebote en la pared lateral.",
+                "fr": "Il faudrait viser les bulles portant le même signe, avec la possibilité de rebondir sur la paroi latérale.",
+                "pt-BR": "Seria preciso mirar em bolhas com o mesmo símbolo, podendo usar o rebote na parede lateral.",
+                "pl": "Celem byłyby bąbelki z tym samym oznaczeniem, również po odbiciu od bocznej ściany.",
+                "it": "Si mirerebbe alle bolle con lo stesso simbolo, anche sfruttando un rimbalzo sulla parete laterale."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "200 campaign boards",
+                "hu": "200 kampánypálya",
+                "de": "200 Kampagnenfelder",
+                "es": "200 tableros de campaña",
+                "fr": "200 tableaux de campagne",
+                "pt-BR": "200 tabuleiros de campanha",
+                "pl": "200 plansz kampanii",
+                "it": "200 schemi di campagna"
+              },
+              "text": {
+                "en": "Ten chapters of 20 puzzles would use between three and seven colours, each with a visual marking.",
+                "hu": "Tíz húszpályás fejezet három–hét buborékszínt használna, mindegyikhez külön mintajellel.",
+                "de": "Zehn Kapitel zu je 20 Rätseln sollen drei bis sieben Farben mit eigenen Musterzeichen verwenden.",
+                "es": "Diez capítulos de 20 puzles usarían de tres a siete colores, cada uno con una marca visual propia.",
+                "fr": "Dix chapitres de 20 énigmes utiliseraient trois à sept couleurs, chacune accompagnée d’un motif.",
+                "pt-BR": "Dez capítulos de 20 desafios usariam entre três e sete cores, cada uma com uma marca visual própria.",
+                "pl": "Dziesięć rozdziałów po 20 zagadek ma używać od trzech do siedmiu kolorów, każdy z własnym wzorem.",
+                "it": "Dieci capitoli da 20 rompicapi userebbero da tre a sette colori, ciascuno con un segno visivo proprio."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Endless score mode",
+                "hu": "Végtelen pontgyűjtés",
+                "de": "Endlose Punktejagd",
+                "es": "Puntuación sin fin",
+                "fr": "Score sans fin",
+                "pt-BR": "Pontuação sem fim",
+                "pl": "Punktacja bez końca",
+                "it": "Punteggio senza fine"
+              },
+              "text": {
+                "en": "A separate endless mode would offer new boards and keep its record apart from campaign progress.",
+                "hu": "A külön végtelen mód újabb táblákat adna, és a kampánytól függetlenül követné a rekordot.",
+                "de": "Ein eigener Endlosmodus würde neue Felder bieten und den Rekord getrennt von der Kampagne führen.",
+                "es": "Un modo sin fin ofrecería nuevos tableros y guardaría su récord por separado de la campaña.",
+                "fr": "Un mode sans fin proposerait de nouveaux plateaux et garderait son record à part de la campagne.",
+                "pt-BR": "Um modo sem fim ofereceria novos tabuleiros e guardaria seu recorde separado da campanha.",
+                "pl": "Osobny tryb bez końca dawałby nowe plansze i zapisywał rekord niezależny od kampanii.",
+                "it": "Una modalità infinita proporrebbe altri schemi e terrebbe un record distinto dai progressi nella campagna."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "pdf-redactor": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Using the app",
+            "hu": "Az alkalmazás használata",
+            "de": "Bedienung",
+            "es": "Uso de la aplicación",
+            "fr": "Utilisation de l’application",
+            "pt-BR": "Uso do aplicativo",
+            "pl": "Korzystanie z aplikacji",
+            "it": "Uso dell’app"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Supported documents",
+                "hu": "Támogatott dokumentumok",
+                "de": "Unterstützte Dokumente",
+                "es": "Documentos compatibles",
+                "fr": "Documents pris en charge",
+                "pt-BR": "Documentos compatíveis",
+                "pl": "Obsługiwane dokumenty",
+                "it": "Documenti supportati"
+              },
+              "text": {
+                "en": "The first version is intended only for readable static PDFs that are neither encrypted nor digitally signed.",
+                "hu": "Az első változat olvasható, statikus, titkosítás és digitális aláírás nélküli PDF-ekhez készülne.",
+                "de": "Die erste Fassung ist für lesbare statische PDFs ohne Verschlüsselung und ohne digitale Signatur vorgesehen.",
+                "es": "La primera versión estaría destinada únicamente a PDF estáticos legibles, sin cifrado ni firma digital.",
+                "fr": "La première version viserait uniquement les PDF statiques lisibles, sans chiffrement ni signature numérique.",
+                "pt-BR": "A primeira versão seria destinada apenas a PDFs estáticos legíveis, sem criptografia nem assinatura digital.",
+                "pl": "Pierwsza wersja ma obejmować tylko czytelne, statyczne pliki PDF bez szyfrowania i podpisu cyfrowego.",
+                "it": "La prima versione sarebbe destinata solo a PDF statici leggibili, senza cifratura né firma digitale."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Marking areas",
+                "hu": "Területek kijelölése",
+                "de": "Bereiche markieren",
+                "es": "Selección de zonas",
+                "fr": "Sélection de zones",
+                "pt-BR": "Seleção de áreas",
+                "pl": "Zaznaczanie obszarów",
+                "it": "Selezione delle aree"
+              },
+              "text": {
+                "en": "Select parts of a page in the preview, then review the areas and any content that the selection touches.",
+                "hu": "Az oldal előnézetén kijelölhető lenne a terület, majd áttekinthető a határa és a kijelölés által érintett tartalom.",
+                "de": "In der Seitenvorschau ließen sich Bereiche markieren und die davon berührten Inhalte prüfen.",
+                "es": "En la vista previa se podrían marcar partes de una página y revisar el contenido afectado por la selección.",
+                "fr": "L’aperçu permettrait de marquer certaines parties de la page puis d’examiner le contenu touché par la sélection.",
+                "pt-BR": "Na prévia seria possível marcar partes de uma página e conferir o conteúdo atingido pela seleção.",
+                "pl": "W podglądzie można byłoby zaznaczyć część strony i przejrzeć treści objęte zaznaczeniem.",
+                "it": "Nell’anteprima si potrebbero segnare parti della pagina e controllare i contenuti interessati dalla selezione."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Separate output",
+                "hu": "Külön kimeneti fájl",
+                "de": "Separate Ausgabedatei",
+                "es": "Archivo de salida separado",
+                "fr": "Fichier de sortie distinct",
+                "pt-BR": "Arquivo de saída separado",
+                "pl": "Osobny plik wynikowy",
+                "it": "File di uscita separato"
+              },
+              "text": {
+                "en": "The intended workflow preserves the original and writes a separate file. Unsupported documents would be declined before export.",
+                "hu": "A terv szerint az eredeti megmarad, és külön fájl készül. Nem támogatott dokumentumnál az export előtt leállna a folyamat.",
+                "de": "Das Original soll erhalten bleiben und eine eigene Datei entstehen. Nicht unterstützte Dokumente würden vor dem Export abgelehnt.",
+                "es": "Se conservaría el original y se escribiría otro archivo. Los documentos incompatibles se rechazarían antes de la exportación.",
+                "fr": "L’original serait conservé et un autre fichier serait créé. Les documents incompatibles seraient refusés avant l’export.",
+                "pt-BR": "O original seria preservado e outro arquivo seria criado. Documentos incompatíveis seriam recusados antes da exportação.",
+                "pl": "Oryginał miałby pozostać zachowany, a wynik trafić do osobnego pliku. Nieobsługiwane dokumenty byłyby odrzucane przed eksportem.",
+                "it": "L’originale verrebbe conservato e si scriverebbe un file separato. I documenti non supportati sarebbero rifiutati prima dell’esportazione."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "garden-planner": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Using the app",
+            "hu": "Az alkalmazás használata",
+            "de": "Bedienung",
+            "es": "Uso de la aplicación",
+            "fr": "Utilisation de l’application",
+            "pt-BR": "Uso do aplicativo",
+            "pl": "Korzystanie z aplikacji",
+            "it": "Uso dell’app"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Multi-year beds",
+                "hu": "Többéves ágyásterv",
+                "de": "Mehrjährige Beetplanung",
+                "es": "Bancales a varios años",
+                "fr": "Parcelles sur plusieurs années",
+                "pt-BR": "Canteiros ao longo dos anos",
+                "pl": "Grządki na wiele lat",
+                "it": "Aiuole su più anni"
+              },
+              "text": {
+                "en": "Plan beds and plantings across years, with rotation guidance specific to the crop and region.",
+                "hu": "Az ágyások és ültetések évekre tervezhetők lennének, növényfajhoz és térséghez igazított vetésforgóval.",
+                "de": "Beete und Pflanzungen sollen sich über Jahre planen lassen, mit Fruchtfolgehinweisen nach Art und Region.",
+                "es": "Se podrían planificar bancales y plantaciones durante varios años, con pautas de rotación por especie y región.",
+                "fr": "Les plantations pourraient être planifiées sur plusieurs années, avec des indications de rotation par espèce et région.",
+                "pt-BR": "Seria possível planejar canteiros e plantios por vários anos, com orientações de rotação por espécie e região.",
+                "pl": "Grządki i nasadzenia można byłoby rozplanować na lata, ze wskazówkami dotyczącymi płodozmianu dla gatunku i regionu.",
+                "it": "Si potrebbero pianificare aiuole e colture su più anni, con indicazioni di rotazione per specie e regione."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Harvest journal",
+                "hu": "Termésnapló",
+                "de": "Erntetagebuch",
+                "es": "Diario de cosechas",
+                "fr": "Journal des récoltes",
+                "pt-BR": "Diário da colheita",
+                "pl": "Dziennik zbiorów",
+                "it": "Diario dei raccolti"
+              },
+              "text": {
+                "en": "Record quantities for each picking and compare seasons while keeping different measurement units separate.",
+                "hu": "Szedésenként rögzíthető lenne a mennyiség, a szezonok pedig külön mértékegységenként hasonlíthatók össze.",
+                "de": "Mengen ließen sich für jede Ernte eintragen und nach Saison vergleichen, getrennt nach Maßeinheit.",
+                "es": "Se registraría la cantidad de cada recolección y se compararían temporadas sin mezclar las unidades de medida.",
+                "fr": "On pourrait noter les quantités à chaque cueillette et comparer les saisons en séparant les unités de mesure.",
+                "pt-BR": "Cada colheita teria sua quantidade registrada, permitindo comparar safras sem misturar unidades de medida.",
+                "pl": "Ilości z każdego zbioru pozwoliłyby porównywać sezony z zachowaniem osobnych jednostek miary.",
+                "it": "Le quantità di ogni raccolta permetterebbero di confrontare le stagioni mantenendo distinte le unità di misura."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Weather and daily tasks",
+                "hu": "Időjárás és napi teendők",
+                "de": "Wetter und tägliche Aufgaben",
+                "es": "Tiempo y tareas diarias",
+                "fr": "Météo et tâches du jour",
+                "pt-BR": "Tempo e tarefas do dia",
+                "pl": "Pogoda i zadania dnia",
+                "it": "Meteo e attività giornaliere"
+              },
+              "text": {
+                "en": "The planned free forecast would distinguish fresh, outdated and missing information. The weather provider has yet to be selected.",
+                "hu": "A tervezett ingyenes előrejelzés külön jelölné a friss, elavult és hiányzó adatot. Az időjárási szolgáltató kiválasztása még nyitott.",
+                "de": "Die kostenlose Vorhersage soll aktuelle, veraltete und fehlende Angaben unterscheiden. Ein Wetteranbieter steht noch nicht fest.",
+                "es": "La previsión gratuita distinguiría los datos recientes, antiguos y ausentes. El proveedor meteorológico aún está por elegir.",
+                "fr": "La prévision gratuite distinguerait données récentes, anciennes et absentes. Le fournisseur météo reste à choisir.",
+                "pt-BR": "A previsão gratuita distinguiria dados recentes, desatualizados e ausentes. O fornecedor de meteorologia ainda será escolhido.",
+                "pl": "Bezpłatna prognoza ma odróżniać dane aktualne, nieaktualne i brakujące. Dostawca pogody nie został jeszcze wybrany.",
+                "it": "Le previsioni gratuite distinguerebbero dati recenti, superati e mancanti. Il fornitore meteo è ancora da scegliere."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "dog-training": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Using the app",
+            "hu": "Az alkalmazás használata",
+            "de": "Bedienung",
+            "es": "Uso de la aplicación",
+            "fr": "Utilisation de l’application",
+            "pt-BR": "Uso do aplicativo",
+            "pl": "Korzystanie z aplikacji",
+            "it": "Uso dell’app"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "40 lessons in five topics",
+                "hu": "40 lecke öt témában",
+                "de": "40 Lektionen in fünf Themenbereichen",
+                "es": "40 lecciones en cinco temas",
+                "fr": "40 leçons en cinq thèmes",
+                "pt-BR": "40 lições em cinco temas",
+                "pl": "40 lekcji w pięciu grupach tematycznych",
+                "it": "40 lezioni in cinque temi"
+              },
+              "text": {
+                "en": "The lesson sequence would introduce skills gradually, with illustrated steps and guidance on when to pause.",
+                "hu": "A leckék fokozatosan vezetnék be a készségeket, szemléltetett lépésekkel és a megállást indokló jelekkel.",
+                "de": "Die Lektionen würden Fähigkeiten schrittweise mit illustrierten Übungen und Hinweisen zum Pausieren einführen.",
+                "es": "Las lecciones introducirían destrezas gradualmente, con pasos ilustrados e indicaciones para hacer una pausa.",
+                "fr": "Les leçons introduiraient progressivement les compétences, avec des étapes illustrées et des indications pour faire une pause.",
+                "pt-BR": "As lições apresentariam habilidades aos poucos, com etapas ilustradas e orientações sobre quando fazer uma pausa.",
+                "pl": "Lekcje mają stopniowo wprowadzać umiejętności, z ilustrowanymi krokami i wskazówkami, kiedy zrobić przerwę.",
+                "it": "Le lezioni introdurrebbero le abilità gradualmente, con passaggi illustrati e indicazioni su quando fare una pausa."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Practice at your own pace",
+                "hu": "Gyakorlás saját tempóban",
+                "de": "Üben im eigenen Tempo",
+                "es": "Práctica al propio ritmo",
+                "fr": "Pratique à son rythme",
+                "pt-BR": "Prática no próprio ritmo",
+                "pl": "Ćwiczenia we własnym tempie",
+                "it": "Pratica al proprio ritmo"
+              },
+              "text": {
+                "en": "Each activity would describe a goal, an easier step and a stopping cue so the owner can adapt the session.",
+                "hu": "Minden feladathoz cél, könnyítési lehetőség és megállási jel segítené a gazdit az alkalom alakításában.",
+                "de": "Ziel, einfachere Variante und Stoppsignal jeder Übung würden die Anpassung an den Hund erleichtern.",
+                "es": "Cada actividad describiría un objetivo, una variante más sencilla y una señal para detenerse.",
+                "fr": "Chaque activité proposerait un objectif, une variante plus facile et un signe indiquant quand s’arrêter.",
+                "pt-BR": "Cada atividade indicaria um objetivo, uma etapa mais fácil e um sinal para encerrar a prática.",
+                "pl": "Każde ćwiczenie opisywałoby cel, prostszy wariant i sygnał do zakończenia pracy.",
+                "it": "Ogni attività descriverebbe un obiettivo, una variante più facile e un segnale per fermarsi."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Progress journal",
+                "hu": "Fejlődési napló",
+                "de": "Fortschrittstagebuch",
+                "es": "Diario de progreso",
+                "fr": "Carnet de progression",
+                "pt-BR": "Diário de progresso",
+                "pl": "Dziennik postępów",
+                "it": "Diario dei progressi"
+              },
+              "text": {
+                "en": "Owners could log attempts and successful responses. Progress would reflect their observations during practice.",
+                "hu": "A gazdi a próbálkozásokat és a sikerült reakciókat jegyezhetné fel. A haladás a saját megfigyeléseit tükrözné.",
+                "de": "Halter könnten Versuche und gelungene Reaktionen eintragen. Der Verlauf würde ihre eigenen Beobachtungen wiedergeben.",
+                "es": "Se podrían anotar los intentos y las respuestas logradas. El progreso reflejaría las observaciones de quien practica con el perro.",
+                "fr": "On pourrait noter les essais et les réponses réussies. La progression refléterait les observations faites pendant les séances.",
+                "pt-BR": "O tutor poderia registrar tentativas e respostas bem-sucedidas. O progresso refletiria suas observações durante a prática.",
+                "pl": "Opiekun mógłby zapisywać próby i udane reakcje. Postępy odzwierciedlałyby jego obserwacje podczas ćwiczeń.",
+                "it": "Si potrebbero registrare tentativi e risposte riuscite. I progressi rifletterebbero le osservazioni di chi lavora con il cane."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "health-diary": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Using the app",
+            "hu": "Az alkalmazás használata",
+            "de": "Bedienung",
+            "es": "Uso de la aplicación",
+            "fr": "Utilisation de l’application",
+            "pt-BR": "Uso do aplicativo",
+            "pl": "Korzystanie z aplikacji",
+            "it": "Uso dell’app"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Three separate logs",
+                "hu": "Három külön napló",
+                "de": "Drei getrennte Protokolle",
+                "es": "Tres registros separados",
+                "fr": "Trois journaux distincts",
+                "pt-BR": "Três registros separados",
+                "pl": "Trzy osobne dzienniki",
+                "it": "Tre registri separati"
+              },
+              "text": {
+                "en": "Blood pressure, blood sugar and medication entries would each have their own history. Medication reminders could be set for known times.",
+                "hu": "A vérnyomásnak, a vércukornak és a gyógyszerbevételnek saját előzménye lenne. Ismert időponthoz emlékeztetőt is be lehetne állítani.",
+                "de": "Blutdruck, Blutzucker und Medikamente hätten jeweils einen eigenen Verlauf. Für bekannte Einnahmezeiten wären Erinnerungen vorgesehen.",
+                "es": "La presión, la glucemia y las tomas tendrían historiales propios. Se podrían programar recordatorios para horarios conocidos.",
+                "fr": "La tension, la glycémie et les prises auraient chacune leur historique. Des rappels pourraient être réglés pour des horaires connus.",
+                "pt-BR": "Pressão, glicemia e medicamentos teriam históricos próprios. Seria possível definir lembretes para horários conhecidos.",
+                "pl": "Ciśnienie, glikemia i leki miałyby osobne historie. Dla znanych godzin przyjęcia leków można byłoby ustawić przypomnienia.",
+                "it": "Pressione, glicemia e farmaci avrebbero cronologie proprie. Si potrebbero impostare promemoria per orari già noti."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Free 30-day chart and PDF",
+                "hu": "Ingyenes 30 napos grafikon és PDF",
+                "de": "Kostenloses 30-Tage-Diagramm und PDF",
+                "es": "Gráfico y PDF gratuitos de 30 días",
+                "fr": "Graphique et PDF gratuits sur 30 jours",
+                "pt-BR": "Gráfico e PDF gratuitos de 30 dias",
+                "pl": "Bezpłatny wykres i PDF z 30 dni",
+                "it": "Grafico e PDF gratuiti di 30 giorni"
+              },
+              "text": {
+                "en": "The free basic chart and fixed-format PDF would cover the last 30 calendar days of the selected log.",
+                "hu": "Az alapgrafikon és a rögzített sablonú alap-PDF a kiválasztott napló utolsó 30 naptári napját mutatná.",
+                "de": "Das Basisdiagramm und das PDF mit festem Layout würden die letzten 30 Kalendertage des ausgewählten Protokolls zeigen.",
+                "es": "El gráfico básico y el PDF de formato fijo abarcarían los últimos 30 días naturales del registro elegido.",
+                "fr": "Le graphique de base et le PDF à présentation fixe couvriraient les 30 derniers jours civils du journal choisi.",
+                "pt-BR": "O gráfico básico e o PDF de formato fixo abrangeriam os últimos 30 dias corridos do registro escolhido.",
+                "pl": "Podstawowy wykres i PDF o stałym układzie obejmowałyby ostatnie 30 dni kalendarzowych wybranego dziennika.",
+                "it": "Il grafico di base e il PDF a formato fisso coprirebbero gli ultimi 30 giorni di calendario del registro selezionato."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Access to original entries",
+                "hu": "Hozzáférés az eredeti bejegyzésekhez",
+                "de": "Zugang zu Originaleinträgen",
+                "es": "Acceso a las anotaciones originales",
+                "fr": "Accès aux entrées d’origine",
+                "pt-BR": "Acesso aos registros originais",
+                "pl": "Dostęp do pierwotnych wpisów",
+                "it": "Accesso alle registrazioni originali"
+              },
+              "text": {
+                "en": "Older personal entries would remain accessible beyond the chart window and without purchasing Pro.",
+                "hu": "A régebbi saját bejegyzések a grafikon időablakán túl és Pro-vásárlás nélkül is elérhetők maradnának.",
+                "de": "Ältere eigene Einträge blieben auch außerhalb des Diagrammzeitraums und ohne Pro-Kauf zugänglich.",
+                "es": "Las anotaciones anteriores seguirían accesibles fuera del periodo del gráfico y sin comprar Pro.",
+                "fr": "Les anciennes entrées personnelles resteraient accessibles au-delà de la période du graphique et sans achat de Pro.",
+                "pt-BR": "As anotações antigas continuariam acessíveis fora do período do gráfico e sem a compra do Pro.",
+                "pl": "Starsze własne wpisy pozostałyby dostępne także poza zakresem wykresu i bez zakupu Pro.",
+                "it": "Le vecchie annotazioni personali resterebbero accessibili oltre il periodo del grafico e senza acquistare Pro."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Ad-free diary with optional Pro",
+                "hu": "Reklámmentes napló választható Pro bővítéssel",
+                "de": "Werbefreies Tagebuch mit optionaler Pro-Erweiterung",
+                "es": "Diario sin anuncios con Pro opcional",
+                "fr": "Carnet sans publicité avec option Pro",
+                "pt-BR": "Diário sem anúncios com Pro opcional",
+                "pl": "Dziennik bez reklam z opcjonalnym Pro",
+                "it": "Diario senza pubblicità con Pro facoltativo"
+              },
+              "text": {
+                "en": "The plan is entirely ad-free. A single optional Pro purchase would add detailed reports and separate family profiles. Access to your original entries would remain free, with no subscription.",
+                "hu": "A tervek szerint az egész napló reklámmentes lesz. Az egyszer megvásárolható Pro bővítés részletes kimutatásokat és külön családi profilokat adna. Az eredeti saját bejegyzések ingyen elérhetők maradnának, előfizetés nélkül.",
+                "de": "Das gesamte Tagebuch soll werbefrei bleiben. Ein freiwilliger Pro-Einmalkauf würde ausführliche Berichte und getrennte Familienprofile ergänzen. Eigene Originaleinträge blieben kostenlos und ohne Abo zugänglich.",
+                "es": "Todo el diario está previsto sin anuncios. Un único pago opcional por Pro añadiría informes detallados y perfiles familiares separados. El acceso a los registros originales seguiría siendo gratuito y sin suscripción.",
+                "fr": "Le carnet entier est prévu sans publicité. Un achat unique et facultatif de Pro ajouterait des rapports détaillés et des profils familiaux séparés. Les entrées d’origine resteraient accessibles gratuitement, sans abonnement.",
+                "pt-BR": "Todo o diário foi planejado sem anúncios. Uma compra única e opcional do Pro acrescentaria relatórios detalhados e perfis familiares separados. Os registros originais continuariam acessíveis gratuitamente, sem assinatura.",
+                "pl": "Cały dziennik ma działać bez reklam. Jednorazowy, opcjonalny zakup Pro miałby dodać szczegółowe raporty i oddzielne profile rodzinne. Własne pierwotne wpisy pozostałyby dostępne bez opłat i abonamentu.",
+                "it": "L’intero diario è previsto senza pubblicità. Un acquisto unico e facoltativo di Pro aggiungerebbe resoconti dettagliati e profili familiari separati. Le registrazioni originali resterebbero accessibili gratuitamente e senza abbonamento."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "arrow-exit": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Straight exits",
+                "hu": "Egyenes kijutás",
+                "de": "Gerade Ausgänge",
+                "es": "Salidas rectas",
+                "fr": "Sorties en ligne droite",
+                "pt-BR": "Saídas em linha reta",
+                "pl": "Wyjście na wprost",
+                "it": "Uscite in linea retta"
+              },
+              "text": {
+                "en": "An arrow could leave when the route ahead of its head is clear to the edge. Its bent tail would follow the head out.",
+                "hu": "A nyíl akkor távozhatna, ha a hegye előtt szabad az út a szélig. A hajlított törzs a fej útját követné.",
+                "de": "Ein Pfeil könnte hinaus, wenn der Weg vor seiner Spitze bis zum Rand frei ist. Der geknickte Körper würde nachfolgen.",
+                "es": "Una flecha podría salir si tiene libre el trayecto desde la punta hasta el borde. El cuerpo curvo seguiría a la punta.",
+                "fr": "Une flèche pourrait sortir si le passage est libre de sa pointe au bord. Sa partie coudée suivrait la pointe.",
+                "pt-BR": "Uma seta poderia sair se o caminho da ponta até a borda estivesse livre. O corpo dobrado seguiria a ponta.",
+                "pl": "Strzałka mogłaby wyjść, gdy droga od grotu do krawędzi jest wolna. Wygięty korpus podążałby za grotem.",
+                "it": "Una freccia potrebbe uscire se il percorso dalla punta al bordo è libero. Il corpo piegato seguirebbe la punta."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Blocked paths",
+                "hu": "Elzárt útvonalak",
+                "de": "Blockierte Wege",
+                "es": "Caminos bloqueados",
+                "fr": "Passages bloqués",
+                "pt-BR": "Caminhos bloqueados",
+                "pl": "Zablokowane drogi",
+                "it": "Percorsi bloccati"
+              },
+              "text": {
+                "en": "Selecting a blocked arrow would leave the board in place, allowing another choice from the same position.",
+                "hu": "Akadályba ütköző választásnál a tábla helyben maradna, így ugyanabból az állásból lehetne próbálkozni.",
+                "de": "Die Wahl eines blockierten Pfeils würde das Feld unverändert lassen, sodass ein anderer Zug möglich bliebe.",
+                "es": "Elegir una flecha bloqueada dejaría el tablero como estaba para probar otra opción desde la misma posición.",
+                "fr": "Choisir une flèche bloquée laisserait le plateau en place, pour essayer un autre choix depuis la même position.",
+                "pt-BR": "Escolher uma seta bloqueada deixaria o tabuleiro como estava para tentar outra opção na mesma posição.",
+                "pl": "Wybór zablokowanej strzałki pozostawiałby układ bez zmian, umożliwiając kolejną próbę z tej samej pozycji.",
+                "it": "Selezionare una freccia bloccata lascerebbe il tabellone invariato per provare un’altra scelta dalla stessa posizione."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "500 puzzles",
+                "hu": "500 feladvány",
+                "de": "500 Rätsel",
+                "es": "500 puzles",
+                "fr": "500 énigmes",
+                "pt-BR": "500 desafios",
+                "pl": "500 zagadek",
+                "it": "500 rompicapi"
+              },
+              "text": {
+                "en": "Five difficulty bands of 100 puzzles each are planned, with a checked exit sequence for every board.",
+                "hu": "Öt nehézségi sávba száz-száz pálya készülne. Minden táblához ellenőrzött kijutási sorrend tartozna.",
+                "de": "Geplant sind fünf Schwierigkeitsstufen mit je 100 Rätseln und einer geprüften Auszugsfolge für jedes Feld.",
+                "es": "Se prevén cinco dificultades de 100 puzles cada una, con una secuencia de salida comprobada para cada tablero.",
+                "fr": "Cinq degrés de difficulté de 100 énigmes chacun sont prévus, avec un ordre de sortie vérifié pour chaque plateau.",
+                "pt-BR": "Estão previstas cinco faixas de dificuldade com 100 desafios cada e uma sequência de saída verificada por tabuleiro.",
+                "pl": "Plan obejmuje pięć stopni trudności po 100 zagadek ze sprawdzoną kolejnością wyjścia dla każdej planszy.",
+                "it": "Sono previste cinque fasce di difficoltà da 100 rompicapi, con una sequenza d’uscita verificata per ogni tabellone."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "ring-unlock": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Aligning gaps",
+                "hu": "A rések beállítása",
+                "de": "Lücken ausrichten",
+                "es": "Alinear aberturas",
+                "fr": "Aligner les ouvertures",
+                "pt-BR": "Alinhamento das aberturas",
+                "pl": "Ustawianie szczelin",
+                "it": "Allineare le aperture"
+              },
+              "text": {
+                "en": "Turn a ring in either direction and watch where a neighbouring connection prevents further movement.",
+                "hu": "A gyűrű mindkét irányba forgatható lenne. A szomszédos kapcsolat jelölné, hol akad el a mozgás.",
+                "de": "Der Ring ließe sich in beide Richtungen drehen, bis eine benachbarte Verbindung die Bewegung begrenzt.",
+                "es": "El anillo podría girar en ambos sentidos hasta que una unión vecina impida el movimiento.",
+                "fr": "L’anneau tournerait dans les deux sens jusqu’à ce qu’une liaison voisine limite le mouvement.",
+                "pt-BR": "O anel poderia girar nos dois sentidos até que uma ligação vizinha impedisse o movimento.",
+                "pl": "Pierścień można byłoby obracać w obie strony do miejsca, w którym sąsiednie połączenie blokuje ruch.",
+                "it": "L’anello potrebbe ruotare nei due sensi finché un collegamento vicino non ostacola il movimento."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "Lifting a ring",
+                "hu": "Gyűrű kiemelése",
+                "de": "Einen Ring herausheben",
+                "es": "Extraer un anillo",
+                "fr": "Retirer un anneau",
+                "pt-BR": "Retirada de um anel",
+                "pl": "Wyjmowanie pierścienia",
+                "it": "Sfilare un anello"
+              },
+              "text": {
+                "en": "A ring would come free only when the opening and the connecting points allow it. The aim is to empty the board.",
+                "hu": "A kiemeléshez a résnek és a kapcsolópontoknak megfelelő helyzetbe kell kerülnie. A cél az üres tábla.",
+                "de": "Nur bei passender Lücke und passenden Verbindungspunkten würde der Ring frei. Ziel ist ein leeres Feld.",
+                "es": "Solo se liberaría el anillo cuando lo permitan la abertura y los puntos de unión. El objetivo sería vaciar el tablero.",
+                "fr": "L’anneau ne se libérerait que si l’ouverture et les liaisons le permettent. Le but serait de vider le plateau.",
+                "pt-BR": "O anel só seria liberado quando a abertura e as conexões permitissem. O objetivo seria esvaziar o tabuleiro.",
+                "pl": "Pierścień można byłoby wyjąć tylko przy odpowiednim ustawieniu szczeliny i połączeń. Celem jest pusta plansza.",
+                "it": "L’anello si libererebbe solo quando l’apertura e i collegamenti lo consentono. L’obiettivo è svuotare il tabellone."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "500 puzzles with up to ten rings",
+                "hu": "500 feladvány, legfeljebb tíz gyűrűvel",
+                "de": "500 Rätsel mit bis zu zehn Ringen",
+                "es": "500 puzles de hasta diez anillos",
+                "fr": "500 énigmes jusqu’à dix anneaux",
+                "pt-BR": "500 desafios com até dez anéis",
+                "pl": "500 zagadek z maksymalnie dziesięcioma pierścieniami",
+                "it": "500 rompicapi con un massimo di dieci anelli"
+              },
+              "text": {
+                "en": "Five bands of 100 puzzles are planned. Zoom and selection by ring number would help on crowded boards.",
+                "hu": "Öt sávba száz-száz pálya készülne. A sűrű táblákon a nagyítás és a sorszám szerinti kiválasztás segítene.",
+                "de": "Fünf Stufen mit je 100 Rätseln sind geplant. Zoom und Auswahl nach Ringnummer würden auf dichten Feldern helfen.",
+                "es": "Se prevén cinco grupos de 100 puzles. El zoom y la selección por número ayudarían en tableros densos.",
+                "fr": "Cinq séries de 100 énigmes sont prévues. Le zoom et le choix par numéro faciliteraient les plateaux denses.",
+                "pt-BR": "Estão previstas cinco faixas de 100 desafios. O zoom e a seleção pelo número ajudariam em tabuleiros cheios.",
+                "pl": "Plan obejmuje pięć grup po 100 zagadek. Powiększenie i wybór według numeru ułatwiałyby grę na gęstych planszach.",
+                "it": "Sono previste cinque fasce da 100 rompicapi. Zoom e selezione per numero aiuterebbero nei tabelloni affollati."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "mini-games-2": {
+      "sections": [
+        {
+          "id": "guide",
+          "title": {
+            "en": "Playing the game",
+            "hu": "Játékmenet",
+            "de": "Spielablauf",
+            "es": "Cómo se juega",
+            "fr": "Déroulement du jeu",
+            "pt-BR": "Como jogar",
+            "pl": "Przebieg gry",
+            "it": "Come si gioca"
+          },
+          "items": [
+            {
+              "id": "activity",
+              "title": {
+                "en": "Six sets of 500 boards",
+                "hu": "Hat, egyenként 500 pályás készlet",
+                "de": "Sechs Reihen mit je 500 Feldern",
+                "es": "Seis colecciones de 500 tableros",
+                "fr": "Six séries de 500 grilles",
+                "pt-BR": "Seis conjuntos com 500 tabuleiros",
+                "pl": "Sześć zestawów po 500 plansz",
+                "it": "Sei raccolte da 500 schemi"
+              },
+              "text": {
+                "en": "Nonograms, box pushing, pipe networks, light switches, flood fill and one-line drawing would each have 500 boards.",
+                "hu": "A Nonogram, a Ládatologató, a Csőhálózat, a Fénykapcsolók, a Színárasztó és az Egy vonallal egyenként 500 pályát kapna.",
+                "de": "Nonogramme, Kistenschieben, Rohrnetze, Lichtschalter, Farbfluten und Ein-Linien-Zeichnen hätten je 500 Felder.",
+                "es": "Nonogramas, empujar cajas, redes de tuberías, interruptores, inundación de colores y dibujo de un trazo tendrían 500 tableros cada uno.",
+                "fr": "Nonogrammes, caisses à pousser, tuyaux, interrupteurs, remplissage de couleurs et tracé d’un seul trait auraient chacun 500 grilles.",
+                "pt-BR": "Nonogramas, empurrar caixas, redes de canos, interruptores, inundação de cores e desenho de um traço teriam 500 tabuleiros cada.",
+                "pl": "Nonogramy, przesuwanie skrzyń, sieci rur, przełączniki światła, zalewanie kolorem i rysowanie jedną linią miałyby po 500 plansz.",
+                "it": "Nonogrammi, spinta delle casse, reti di tubi, interruttori, riempimento di colori e disegno con un tratto avrebbero 500 schemi ciascuno."
+              }
+            },
+            {
+              "id": "choices",
+              "title": {
+                "en": "100 peg solitaire boards",
+                "hu": "100 Peg Solitaire-feladvány",
+                "de": "100 Solitärrätsel mit Stiften",
+                "es": "100 tableros de solitario de clavijas",
+                "fr": "100 grilles de solitaire à pions",
+                "pt-BR": "100 tabuleiros de resta um",
+                "pl": "100 plansz samotnika",
+                "it": "100 schemi di solitario con pedine"
+              },
+              "text": {
+                "en": "Removing pegs by jumping would have its own set of 100 puzzles, bringing the seven fixed collections to 3,100 boards.",
+                "hu": "Az átugrással bábut eltávolító játék saját 100 feladványával a hét rögzített készlet összesen 3100 pályát adna.",
+                "de": "Beim Überspringen werden Stifte entfernt. Mit diesen 100 Rätseln kämen die sieben festen Reihen auf 3100 Felder.",
+                "es": "Saltar una clavija para retirarla tendría su propia colección de 100 puzles, hasta sumar 3100 tableros fijos.",
+                "fr": "Le jeu où l’on saute un pion pour le retirer aurait 100 énigmes, portant à 3 100 le total des sept séries fixes.",
+                "pt-BR": "O jogo de saltar e retirar peças teria 100 desafios, levando os sete conjuntos fixos a 3.100 tabuleiros no total.",
+                "pl": "Gra w usuwanie pionków przez przeskakiwanie miałaby własne 100 zagadek, dając łącznie 3100 stałych plansz.",
+                "it": "Il gioco in cui si salta una pedina per rimuoverla avrebbe 100 rompicapi, portando a 3100 il totale degli schemi fissi."
+              }
+            },
+            {
+              "id": "progress",
+              "title": {
+                "en": "Code breaking and memory pairs",
+                "hu": "Színkód-fejtörő és Memóriapárok",
+                "de": "Codes knacken und Paare finden",
+                "es": "Descifrar códigos y encontrar parejas",
+                "fr": "Codes secrets et paires à retrouver",
+                "pt-BR": "Código secreto e jogo da memória",
+                "pl": "Łamanie kodu i dobieranie par",
+                "it": "Codice segreto e coppie di memoria"
+              },
+              "text": {
+                "en": "A fresh secret code or a shuffled set of pairs would start a new round. Both modes are planned for unlimited replay.",
+                "hu": "Egy új titkos kód vagy megkevert párkészlet indítaná a következő menetet. Mindkét mód korlátlanul újrajátszható lenne.",
+                "de": "Ein neuer Geheimcode oder neu gemischte Paare würden jede Runde beginnen. Beide Modi wären unbegrenzt wiederholbar.",
+                "es": "Un código secreto nuevo o un conjunto de parejas barajado iniciaría cada ronda. Ambos modos permitirían jugar sin límite.",
+                "fr": "Un nouveau code ou un jeu de paires mélangées lancerait une manche. Ces deux modes seraient rejouables à volonté.",
+                "pt-BR": "Um novo código secreto ou um conjunto embaralhado de pares iniciaria cada rodada. Os dois modos permitiriam jogar sem limite.",
+                "pl": "Nowy tajny kod lub przetasowane pary rozpoczynałyby kolejną rundę. Oba tryby można byłoby powtarzać bez ograniczeń.",
+                "it": "Un nuovo codice segreto o una serie di coppie mescolate darebbe inizio alla partita. Entrambe le modalità si potrebbero ripetere senza limite."
+              }
+            }
+          ]
+        },
+        {
+          "id": "access",
+          "title": {
+            "en": "Planned access",
+            "hu": "Tervezett hozzáférés",
+            "de": "Geplanter Zugang",
+            "es": "Acceso previsto",
+            "fr": "Accès prévu",
+            "pt-BR": "Acesso previsto",
+            "pl": "Planowany dostęp",
+            "it": "Accesso previsto"
+          },
+          "items": [
+            {
+              "id": "free-access",
+              "title": {
+                "en": "Free features and optional banner removal",
+                "hu": "Minden funkció ingyenes, a banner eltávolítása választható",
+                "de": "Alle Funktionen kostenlos, Banner optional entfernbar",
+                "es": "Funciones gratuitas y retirada opcional del banner",
+                "fr": "Fonctions gratuites et retrait facultatif de la bannière",
+                "pt-BR": "Funções gratuitas e remoção opcional do banner",
+                "pl": "Bezpłatne funkcje i opcjonalne usunięcie banera",
+                "it": "Funzioni gratuite e rimozione facoltativa del banner"
+              },
+              "text": {
+                "en": "All features and content are planned to be free. A banner would support the app. An optional one-time purchase would remove the banner.",
+                "hu": "A terv szerint minden funkció és tartalom ingyenes lesz. Az alkalmazást reklámsáv támogatná, amely egyszeri, választható vásárlással eltávolítható.",
+                "de": "Alle Funktionen und Inhalte sollen kostenlos sein. Ein Werbebanner wäre vorgesehen und ließe sich mit einem freiwilligen Einmalkauf entfernen.",
+                "es": "Está previsto que todas las funciones y contenidos sean gratuitos. La aplicación se financiaría con un banner que se podría quitar con un único pago opcional.",
+                "fr": "Toutes les fonctions et tous les contenus devraient être gratuits. Une bannière publicitaire financerait l’application. Un achat unique facultatif permettrait de la retirer.",
+                "pt-BR": "A previsão é que todas as funções e conteúdos sejam gratuitos. O aplicativo teria um banner de publicidade que poderia ser removido com uma única compra opcional.",
+                "pl": "Wszystkie funkcje i treści mają być bezpłatne. Aplikację ma wspierać baner reklamowy, który będzie można usunąć jednorazowym, dobrowolnym zakupem.",
+                "it": "Tutte le funzioni e tutti i contenuti dovrebbero essere gratuiti. L’app sarebbe sostenuta da un banner pubblicitario, rimovibile con un singolo acquisto facoltativo."
+              }
+            }
+          ]
+        }
+      ]
     }
   }
 };
