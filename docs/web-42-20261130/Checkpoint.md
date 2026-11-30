@@ -26,4 +26,10 @@ A helyi védelmi jegyzék 213 eredeti fájl SHA-256 lenyomatát és a 25 korább
 
 WEB2-re a GPT-6.2 Astra / max megmarad. A közzétett jogi jelentést a statikus HTML és a kétszer is nyelvet alkalmazó régi gyűjtőoldal együtt határozza meg. A 25 régi oldal közül hat kész vagy külön kezelt forrásra, a többi közös jogi szövegre támaszkodik. Az új rövid mód helyes határát most a nyolc fordítással és az első alkalmazásoldalakkal együtt lehet ellenőrizni. A kisebb Sol / high kötött sablonhoz alkalmas, a vizuális Terra / medium elsősorban a későbbi képi mintához.
 
-EXACT_CONTINUATION_POINT = WEB2, a 17 előzetes adatvédelmi lap és a nyolcnyelvű adatvédelmi gyűjtőoldal bekötése.
+## WEB2
+
+A WEB1 forráscommitja `217b7eae39ae2aecbad999cc41195167ae91eee9`. Elkészült a 17 külön előzetes adatvédelmi lap. Chrome alatt mind a 136 alkalmazásnév, előzetes cím, rendeltetés, dátum és kapcsolat ellenőrzése sikerült. A gyűjtőoldal mind a nyolc nyelven 42 hivatkozást mutat, és angolra visszaváltva az angol szöveget állítja vissza. A korábbi 25 appoldal, 25 privacy oldal, valamint az ellenőrzött régi képek, összesen 80 fájl, bájtra egyeznek a kiinduló állapottal.
+
+WEB3-ra az Astra 6.2 / max megmarad. A november 13-i teszt a Material Calculator egy korábbi státuszát és korábbi jogi állapotát védi. A november 21-i és az általános tesztben viszont vannak ma is érvényes ellenőrzések. Az eredeti és új nyelvi, jogi és képi adatokhoz külön hibás bemenetek kellenek. A két teszt eltérő időbeli mércéjét és az egymásra ható generált felületeket a jelenlegi forrásismerettel lehet megkülönböztetni. A Sol 6.2 / high megfelelő a kötött ellenőrzések futtatására, a Terra 6.1 / medium a látványvizsgálathoz; a betanításuk itt megismételné a két bázis összevetését.
+
+EXACT_CONTINUATION_POINT = WEB3, a számlálók, angol katalógus, tesztmércék és negatív kontrollok befejezése, majd az összes helyi kapu.
