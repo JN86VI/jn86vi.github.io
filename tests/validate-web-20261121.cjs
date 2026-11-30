@@ -126,6 +126,7 @@ async function noOverflow(page, label) {
       await page.locator('.policy-toc a[href="#backup"]').press('Enter');
       assert(page.url().endsWith('#backup'),'Keyboard contents navigation');
       await page.locator('[data-p="back"]').click();
+      await page.waitForLoadState('load');
       assert(page.url().endsWith('/apps/mini-games.html'));
       for (const lang of locales) {
         await language(page,lang);
@@ -139,6 +140,7 @@ async function noOverflow(page, label) {
       }
       await visit(page,'index.html');
       await page.locator('#homeShowcase [data-app="mini-games"]').click();
+      await page.waitForLoadState('load');
       assert(page.url().endsWith('/apps/mini-games.html'));
     }
     await visit(page,'index.html');

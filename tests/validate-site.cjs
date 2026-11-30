@@ -375,6 +375,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
       await page.goto(new URL('index.html',base).href);
       await page.locator('#languageSelect').selectOption(lang);
       await page.locator('a[href="released.html"]').click();
+      await page.waitForLoadState('load');
       assert.equal(await page.locator('html').getAttribute('lang'),lang);
       assert.equal(await page.locator('.app-card').count(),releasedApps.length);
       if(!releasedApps.length)await page.locator('#releasedEmpty a').click();
@@ -382,13 +383,16 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
       await page.locator('#languageSelect').selectOption(lang);
       for(const app of apps) {
         await page.locator(`.app-card[data-app="${app.id}"] .more`).click();
+        await page.waitForLoadState('load');
         assert.equal(await page.locator('h1').innerText(),app.names?.[lang] || app.name);
         assert.equal(await page.locator('html').getAttribute('lang'),lang);
         await page.locator('[data-i18n="back_apps"]').click();
+        await page.waitForLoadState('load');
         assert.equal(await page.locator('.app-card').count(),42);
         assert.equal(await page.locator('#languageSelect').inputValue(),lang);
       }
       await page.locator('.app-card[data-app="ott-e"] .more').click();
+      await page.waitForLoadState('load');
       await page.goBack();
       assert.equal(await page.locator('.app-card').count(),42);
     }
