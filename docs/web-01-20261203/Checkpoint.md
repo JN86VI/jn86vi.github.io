@@ -36,4 +36,4 @@ Kísérő: `Codex_AMV_Kisero-y.md` v6
 
 ## Következő lépés
 
-EXACT_CONTINUATION_POINT: W01-D / lokális commit elkészült (`5f59932`), a push GitHub HTTPS-hitelesítés hiánya miatt nem sikerült; hitelesített push után tulajdonosi ellenőrzés, majd külön jóváhagyással PR/merge és Pages-publikálás.
+EXACT_CONTINUATION_POINT: W01-D / a branch SSH remote-on sikeresen felkerült GitHubra; távoli SHA `64d2affb0e5c23d4db645c567293e7ee7fc8ea47`; tulajdonosi ellenőrzés, majd külön jóváhagyással PR/merge és Pages-publikálás.
