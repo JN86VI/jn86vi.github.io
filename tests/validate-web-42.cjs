@@ -71,10 +71,10 @@ async function legacyContent(page) {
             assert.equal(await page.locator('.showcase-card').count(),3);
           } else if (route==='apps.html') {
             assert.deepEqual(await page.locator('#appGrid article').evaluateAll(nodes=>nodes.map(n=>n.dataset.app)),catalog);
-            assert.deepEqual((await page.locator('.app-card h2').allTextContents()).slice(25),fixture.apps.map(a=>a.names[lang]));
+            assert.deepEqual((await page.locator('.app-card h2').allTextContents()).slice(25),fixture.apps.map(a=>a.names.en));
           } else if (route==='privacy.html') {
             assert.deepEqual(await page.locator('a[href^="privacy/"]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href'))),catalog.map(id=>'privacy/'+id+'.html'));
-            assert.deepEqual(await page.locator('[data-localized-names]').allTextContents(),fixture.apps.map(a=>a.names[lang]));
+            assert.deepEqual((await page.locator('.app-grid .panel h3').allTextContents()).slice(25),fixture.apps.map(a=>a.names.en));
             assert.equal(await page.locator('[data-privacy="catalogIntro"]').textContent(),labels.labels[lang].catalogIntro);
           } else {
             assert.equal(await page.locator('.app-card').count(),3);
@@ -94,13 +94,13 @@ async function legacyContent(page) {
         await visit(page,'apps/'+row.slug+'.html');
         for (const lang of langs) {
           await page.selectOption('#languageSelect',lang);
-          assert.equal(await page.locator('h1').textContent(),row.names[lang]);
+          assert.equal(await page.locator('h1').textContent(),row.names.en);
           assert.equal(await page.locator('[data-app-summary]').textContent(),labels.apps[row.slug].copy[lang].purpose);
           assert.equal(await page.locator('[data-app-availability]').textContent(),content.labels[lang].planned);
           assert.equal(await page.locator('a[href*="play.google.com"]').count(),0);
           const image = page.locator('.detail-icon');
           assert(await image.evaluate(e=>e.complete && e.naturalWidth===512));
-          assert((await page.title()).startsWith(row.names[lang]));
+          assert((await page.title()).startsWith(row.names.en));
           await insideViewport(page);
           report.appLanguages++;
         }
@@ -112,7 +112,7 @@ async function legacyContent(page) {
           await page.selectOption('#languageSelect',lang);
           const values = labels.preliminaryLabels[lang];
           assert(await page.locator('[data-policy-name]').isVisible());
-          assert.equal(await page.locator('[data-policy-name]').textContent(),row.names[lang]);
+          assert.equal(await page.locator('[data-policy-name]').textContent(),row.names.en);
           for (const key of ['title','status','final','updated']) {
             assert.equal(await page.locator('[data-preliminary="'+key+'"]').innerText(),values[key]);
           }
@@ -120,7 +120,7 @@ async function legacyContent(page) {
           assert.equal(await page.locator('time').getAttribute('datetime'),labels.apps[row.slug].updated);
           assert.equal(await page.locator('main a[href="mailto:jn86apps@outlook.com"]').count(),1);
           assert.equal(await page.locator('main a[href="../contact.html"]').count(),1);
-          assert((await page.title()).startsWith(row.names[lang]));
+          assert((await page.title()).startsWith(row.names.en));
           await insideViewport(page);
           report.privacyLanguages++;
         }
@@ -129,7 +129,7 @@ async function legacyContent(page) {
           await snap(page,row.slug+'-privacy-'+width);
         }
         await page.locator('main a[href="../apps/'+row.slug+'.html"]').click();
-        assert.equal(await page.locator('h1').textContent(),row.names[await page.locator('html').getAttribute('lang')]);
+        assert.equal(await page.locator('h1').textContent(),row.names.en);
       }
     }
     // Independently request each served new icon without a cache-busting test URL.

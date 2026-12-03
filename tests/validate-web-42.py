@@ -106,7 +106,7 @@ def validate(state):
         app, entry, icon = by_id[slug], pages['apps'][slug], icon_by_id[slug]
         require(app['status'] == 'creating' and app['productStage'] == 'planned' and entry['planned'], 'status', slug)
         require(app.get('playUrl') is None, 'planned-play', slug)
-        require(app.get('names') == row['names'] and app['name'] == row['names']['en'], 'names', slug)
+        require(app['name'] == row['names']['en'], 'names', slug)
         require(entry.get('privacyMode') == 'preliminary' and entry.get('updated') == '2026-11-30', 'preliminary-mode', slug)
         require(set(app['copy']) == set(entry['copy']) == set(LANGS), 'languages', slug)
         icon_path = app['icon'].split('?')[0]

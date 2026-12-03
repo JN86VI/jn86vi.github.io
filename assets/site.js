@@ -247,7 +247,7 @@ for (const lang of L) Object.assign(ui[lang], publicLabels[lang], releaseLabels[
 function tr(lang, key) { return ui[lang]?.[key] ?? ui.en[key] ?? key; }
 
 function appName(app, lang) {
-  return app.names?.[lang] || app.name;
+  return app.name;
 }
 
 function renderApps(lang) {
