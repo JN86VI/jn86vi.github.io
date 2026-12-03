@@ -4,8 +4,8 @@
   const gallery = document.querySelector('[data-app-gallery]');
   function render(lang) {
     const copy = app.copy[lang];
-    const name = app.names ? appName(app, lang) : app.name;
-    if (app.names) document.querySelector('h1').textContent = name;
+    const name = appName(app, lang);
+    document.querySelector('h1').textContent = name;
     document.querySelector('[data-app-summary]').textContent = copy.summary;
     document.querySelector('[data-app-overview]').textContent = copy.overview;
     document.querySelector('[data-app-status]').className = 'badge ' + app.status;

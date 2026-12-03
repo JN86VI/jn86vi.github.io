@@ -254,7 +254,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert(!oldDate.test(lifecycleBody),`${route}/${lang}: obsolete date`);
           }
           if (route==='apps.html') {
-            assert.deepEqual(await page.locator('.app-card h2').allTextContents(), apps.map(app => app.names?.[lang] || app.name));
+            assert.deepEqual(await page.locator('.app-card h2').allTextContents(), apps.map(app => app.name));
             assert.equal(await page.locator('.app-card .more').count(),42);
             assert.deepEqual(await page.locator('.app-card.featured h2').allTextContents(),soonApps.map(a=>a.name));
             for (const a of apps) {
@@ -301,7 +301,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert.equal(await page.locator(`#contactPlayApps [data-app="${adt.id}"] .play-link`).getAttribute('href'),adtPlayUrl);
           }
           if (app) {
-            assert.equal(await page.locator('h1').innerText(),app.names?.[lang] || app.name);
+            assert.equal(await page.locator('h1').innerText(),app.name);
             assert.equal(await page.locator('[data-app-summary]').innerText(),app.copy[lang].summary);
             if (app.copy[lang].overview) {
               assert.equal(await page.locator('[data-app-overview]').innerText(),app.copy[lang].overview);
@@ -313,7 +313,6 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert.equal(await page.locator('[data-app-availability]').textContent(),await page.evaluate(([l,id,status])=>{
               const current = apps.find(a=>a.id===id);
               if (current.showDevelopmentStatus === false) return '';
-              if (current.names && status === 'creating') return appDetails.labels[l].planned;
               const entry = appPages.apps[id];
               return status === 'soon' && entry.closedTesting ? appPages.labels[l].soon : ui[l][appAvailabilityKey(status)];
             },[lang,app.id,app.status]));
@@ -382,7 +381,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
       await page.locator('#languageSelect').selectOption(lang);
       for(const app of apps) {
         await page.locator(`.app-card[data-app="${app.id}"] .more`).click();
-        assert.equal(await page.locator('h1').innerText(),app.names?.[lang] || app.name);
+        assert.equal(await page.locator('h1').innerText(),app.name);
         assert.equal(await page.locator('html').getAttribute('lang'),lang);
         await page.locator('[data-i18n="back_apps"]').click();
         assert.equal(await page.locator('.app-card').count(),42);
