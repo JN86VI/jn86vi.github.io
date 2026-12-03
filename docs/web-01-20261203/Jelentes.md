@@ -20,6 +20,6 @@ A kártyák, részletes oldalak, előzetes privacy oldalak és a privacy-kataló
 
 ## Állapot és teendő
 
-Branch: `codex/web-01-english-app-names-20261203`, lokális commit: `5f59932`.
+Branch: `codex/web-01-english-app-names-20261203`, commit: `64d2affb0e5c23d4db645c567293e7ee7fc8ea47`.
 
-A javítás lokálisan elkészült, a live weboldal változatlan, main merge és Pages-publikálás nem történt. A commit kész, de a push GitHub HTTPS-hitelesítés hiánya miatt nem sikerült. Hitelesített push után a branch tulajdonosi ellenőrzésre adható át; a merge és publikálás külön jóváhagyást igényel.
+A javítás elkészült és GitHubra felkerült a javított webes branchen. A konkrét hiba az volt, hogy a repository HTTPS remote-ot használt credential helper/token nélkül; a korábban működő, helyileg elérhető SSH-kulccsal az `origin` remote SSH-ra állítása után a push sikeres lett. Globális beállítás nem módosult. A live oldal változatlan, main merge és Pages-publikálás nem történt; ezekhez tulajdonosi jóváhagyás kell.
