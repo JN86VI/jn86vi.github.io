@@ -307,7 +307,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert.equal(await page.locator('[data-app-availability]').textContent(),await page.evaluate(([l,id,status])=>{
               const current = apps.find(a=>a.id===id);
               if (current.showDevelopmentStatus === false) return '';
-              if (current.productStage === 'planned' && status === 'creating') return appDetails.labels[l].planned;
+              if (current.productStage === 'planned' && status === 'creating' && current.copy[l].availability) return current.copy[l].availability;
               const entry = appPages.apps[id];
               if (status === 'soon' && entry.copy[l].reviewNotice) return entry.copy[l].reviewNotice;
               return status === 'soon' && entry.closedTesting ? appPages.labels[l].soon : ui[l][appAvailabilityKey(status)];
