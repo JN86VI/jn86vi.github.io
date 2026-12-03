@@ -1,25 +1,40 @@
-# WEB-01 jelentés
+# WEB-01 zárójelentés · 2026-12-03
 
-## Eredmény
+A 17 új alkalmazás az elfogadott angol nevén jelenik meg mind a nyolc webnyelven. A név forrása az `assets/portfolio-v2.js` rekordjainak `name` mezője. A leírások és az adatvédelmi szövegek a kiválasztott nyelvet követik. A bázishoz képest megmaradt a 25 régi alkalmazás neve, a 42 ikon, a 84 egyedi oldal URL-je, a 3/3/36 státuszmegoszlás és a Play-linkek.
 
-A webes appnév-megjelenítés egységesítve lett: a 17 új V2 app mind a nyolc webnyelven az elfogadott angol címet használja névként. A leírások, státuszok, linkek, ikonok és a 25 régi app tartalma változatlan maradt.
+## Mért lefedettség
 
-## Javítás
+A korábbi Chrome-próba a katalógusokban 17 címet, a részletes oldalakon a Warehouse Robot Puzzle oldalt ellenőrizte nyolc nyelven. Az alábbi számok a mostani teljes Chrome-futásból származnak. Mindkét szélességen (390 és 1440 px) külön lefutott az angol, magyar, német, spanyol, francia, brazil portugál, lengyel és olasz változat.
 
-A kártyák, részletes oldalak, előzetes privacy oldalak és a privacy-katalógus közös forrása az `assets/portfolio-v2.js` rekordjainak angol `name` mezője. A korábbi nyelvi név-felülírás és a `data-localized-names` generálása megszűnt. A tervezett appok státuszjelzése `productStage === "planned"` alapján megmaradt.
+| Felület | Egyedi app–nyelv párok | Eredmény szélességenként |
+|---|---:|---|
+| Appkártyák | 42 × 8 | 336/336 |
+| Részletes appoldalak | 42 × 8 | 336/336 |
+| Adatvédelmi katalógus | 42 × 8 | 336/336 |
+| Egyedi előzetes adatvédelmi oldalak | 17 × 8 | 136/136 |
 
-## Bizonyíték
+A részletes oldalakon egyezett a főcím, a dokumentumcím, az Open Graph-cím, mindkét leíró metaadat, az összefoglaló, az áttekintés és a fő, illetve kibontott funkcióleírás. A próba közvetlen megnyitást, nyelvváltást és újratöltést használt. A 42 részletes oldal angol statikus címe kikapcsolt JavaScripttel is egyezett. A vizsgált felületeken nem jelentkezett vízszintes túlcsordulás vagy JavaScript-kivétel.
 
-- Kanonikus JN86 címforrás: `Alapdoksik/appspec/v2/Cimek.json`; 17/17 angol egyezés PASS.
-- Statikus webvalidátor: PASS.
-- Site statikus ellenőrzés: PASS.
-- Böngészőben ellenőrizve: portugál katalógus és részletes oldal, magyar privacy-katalógus; mind a 17 név angol, nincs `data-localized-names`, nincs vízszintes túlcsordulás.
-- A meglévő in-app Chrome DOM-ellenőrzés mind a nyolc nyelvet és 17/17 címet lefedte a kártyán, a részletes oldalon és a privacy-katalógusban; minden vizsgált nézetben nem volt vízszintes túlcsordulás.
-- No-JS statikus fallback ellenőrzve négy érintett útvonalon; az angol címek közvetlenül a HTML-ben szerepelnek és nincs `data-localized-names` attribútum.
-- Mobil Chrome screenshot: `/tmp/jn86-web-01-mobile-en.png` (390×844; magyar UI, angol appnév-források). A Playwright modul hiánya miatt nem telepítettem új környezetet, mert a meglévő Chrome DOM- és statikus ellenőrzések a feladat követelményeit lefedték.
+A névlista a jóváhagyott angol appcímeket használja. A régi rekordokat a verziózott alapállapot ellenőrzi. A `validate-web-42.py` és a `validate-site.cjs` statikus futása PASS (97 védett fájl, 17 meglévő negatív kontroll, 2239 helyi link). A böngészős futáshoz a telepített Chrome és a Node beépített eszközei szolgáltak. A Playwrightos CJS-futást ez a próba helyettesítette.
 
-## Állapot és teendő
+## JavaScript és gyorsítótár
 
-Branch: `codex/web-01-english-app-names-20261203`, commit: `64d2affb0e5c23d4db645c567293e7ee7fc8ea47`.
+A generátor a három érintett fájl SHA-256 lenyomatának első 12 jegyét teszi a `?v=` paraméterbe.
 
-A javítás elkészült és GitHubra felkerült a javított webes branchen. A konkrét hiba az volt, hogy a repository HTTPS remote-ot használt credential helper/token nélkül; a korábban működő, helyileg elérhető SSH-kulccsal az `origin` remote SSH-ra állítása után a push sikeres lett. Globális beállítás nem módosult. A live oldal változatlan, main merge és Pages-publikálás nem történt; ezekhez tulajdonosi jóváhagyás kell.
+| JavaScript | Verzió |
+|---|---|
+| `site.js` | `36f4ce94edb1` |
+| `app-detail.js` | `23a5d4935910` |
+| `privacy-catalog.js` | `26f5e6013fe6` |
+
+A friss HTML a korábbi hivatkozásoktól eltérő URL-t kér, így a régi JavaScript külön gyorsítótár-bejegyzésbe kerül. A Chrome engedélyezett gyorsítótárral és újratöltéssel ellenőrizte a hivatkozásokat. Mindhárom verziózott szkriptre HTTP 200 válasz érkezett. Az új URL-ek a friss HTML betöltésekor lépnek életbe.
+
+Az előző ágállapothoz (`26fa6a9`) képest 90 HTML-fájl módosult. A három érintett szkript verzióparaméterét egységesítve a két változat tartalma fájlonként byte-ra egyezik. Ez indokolja a fixture-ben frissített 52 HTML-lenyomatot. Az ikonok és a többi védett fájl ellenőrzőösszege megmaradt. A generátor `--check` futása PASS.
+
+## Tulajdonosi ellenőrzés
+
+[Appkatalógus](http://127.0.0.1:8766/apps.html) · [Warehouse Robot Puzzle](http://127.0.0.1:8766/apps/warehouse-robot.html) · [Adatvédelmi oldal](http://127.0.0.1:8766/privacy/warehouse-robot.html)
+
+A Chrome-ellenőrző szkript, a futási nyugta és a képernyőképek helye `/home/meszaros/Asztal/JN86/.local/web-01-20261203/`. A képek között magyar és brazil portugál mobilnézet, valamint magyar asztali adatvédelmi katalógus szerepel.
+
+A `codex/web-01-english-app-names-20261203` feladatág a meglévő GitHub SSH-kapcsolatot használja. Az éles közzététel előfeltétele a tulajdonosi jóváhagyás.

@@ -2,6 +2,7 @@
 import html
 import json
 from functools import lru_cache
+from hashlib import sha256
 from datetime import date
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -10,6 +11,7 @@ from urllib.parse import urlsplit, parse_qs
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://jn86vi.github.io'
+CACHE_VERSIONED_JS = ('site.js', 'app-detail.js', 'privacy-catalog.js')
 DEDICATED_PRIVACY = {
     'age-date-toolkit': ('ADT', 'hu.jn86.agedatetoolkit'),
     'material-calculator': ('MC', 'hu.jn86.materialcalculator'),
@@ -287,11 +289,8 @@ def screenshot_gallery(app):
 
 def page(app):
     revision = {'mini-games': '?v=20261124-2', 'age-date-toolkit': '?v=20261127'}.get(app['id'], '?v=20261121')
-    detail_revision = '20261127' if app.get('gallery') else '4'
-    site_revision = '9'
-    if app.get('names'):
+    if extended_data()['apps'][app['id']].get('privacyMode') == 'preliminary':
         revision = '?v=20261130'
-        detail_revision = site_revision = '20261130'
     detail_style = f'<link rel="stylesheet" href="../assets/app-details.css{revision}">'
     detail_scripts = f'<script src="../assets/app-details-data.js{revision}"></script>\n<script src="../assets/app-details.js{revision}"></script>'
     if app['id'] == 'unit-converter':
@@ -371,10 +370,10 @@ def page(app):
   </div></section>{screenshot_gallery(app)}
 </main>
 <footer><div class="wrap footer"><div><img src="../assets/JN86_Logo_Lockup_White_Transparent.png" alt="JN86" class="footer-logo"><p>Fast. Simple. Reliable.</p></div><p>© <span id="year"></span> JN86 · <span data-i18n="developer">Developer: JN86VI</span></p></div></footer>
-<script src="../assets/site.js?v={site_revision}"></script>
+<script src="../assets/site.js"></script>
 <script src="../assets/portfolio-v2.js{revision}"></script>
 <script src="../assets/mobile-menu.js?v=6"></script>
-<script src="../assets/app-detail.js?v={detail_revision}"></script>
+<script src="../assets/app-detail.js"></script>
 <script src="../assets/app-pages-data.js{revision}"></script>
 {detail_scripts}
 </body>
@@ -448,6 +447,21 @@ def privacy_catalog(apps, labels):
     return catalog_region('privacy.html', 'privacy-catalog', intro + '<div class="app-grid">\n' + '\n'.join(cards) + '\n</div>')
 
 
+def version_public_scripts(pages):
+    versions = {name: sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
+                for name in CACHE_VERSIONED_JS}
+    filenames = '|'.join(map(re.escape, versions))
+    pattern = re.compile(r'(<script\s+src="(?:\.\./)?assets/(' + filenames + r'))(?:\?v=[^"\s]+)?(?=")')
+    html_paths = {path for path in pages if path.suffix == '.html'}
+    for folder in ('', 'apps', 'privacy', 'help'):
+        html_paths.update((ROOT / folder).glob('*.html'))
+    for path in sorted(html_paths):
+        source = pages[path] if path in pages else path.read_text()
+        versioned = pattern.sub(lambda match: f'{match[1]}?v={versions[match[2]]}', source)
+        if versioned != source:
+            pages[path] = versioned
+
+
 def outputs():
     apps = app_data()
     if set(detail_data()['apps']) != {app['id'] for app in apps}:
@@ -478,6 +492,7 @@ def outputs():
             ET.SubElement(entry, f'{{{namespace}}}loc').text = url
     ET.indent(sitemap, space='  ')
     pages[ROOT / 'sitemap.xml'] = '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(sitemap, encoding='unicode') + '\n'
+    version_public_scripts(pages)
     return pages
 
 
