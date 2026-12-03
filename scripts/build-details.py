@@ -443,9 +443,7 @@ def privacy_catalog(apps, labels):
     esc = html.escape
     cards = []
     for app in apps:
-        names = app.get('names')
-        attribute = f' data-localized-names="{esc(json.dumps(names, ensure_ascii=False), quote=True)}"' if names else ''
-        cards.append(f'<div class="panel"><h3{attribute}>{esc(app["name"])}</h3><a class="btn secondary" href="privacy/{app["id"]}.html" data-privacy="openPolicy">{esc(labels["openPolicy"])}</a></div>')
+        cards.append(f'<div class="panel"><h3>{esc(app["name"])}</h3><a class="btn secondary" href="privacy/{app["id"]}.html" data-privacy="openPolicy">{esc(labels["openPolicy"])}</a></div>')
     intro = f'<p data-privacy="catalogIntro">{esc(labels["catalogIntro"])}</p></div></div>'
     return catalog_region('privacy.html', 'privacy-catalog', intro + '<div class="app-grid">\n' + '\n'.join(cards) + '\n</div>')
 
