@@ -508,7 +508,7 @@ def testing_page(apps, registry, copy):
   <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{description}"><meta name="twitter:image" content="{SITE}/{logo}">
   <link rel="stylesheet" href="assets/style.css?v=10"><link rel="stylesheet" href="assets/pages.css?v=3">
-  <link rel="stylesheet" href="assets/testing.css?v=1">
+  <link rel="stylesheet" href="assets/testing.css?v=2">
   <noscript><style>
     .site-header .language, .site-header .menu-toggle {{ display: none; }}
     @media (max-width: 920px) {{
@@ -531,6 +531,9 @@ def testing_page(apps, registry, copy):
       <li><h3 {label("group")}</h3>
         <p {label("groupApproval")}</p><p {label("account")}</p>
         <a class="btn primary" href="{TEST_GROUP}" {label("groupAction")}</a>
+        <p class="testing-group-notice">
+          <strong {label("groupNoticeTitle")}</strong> <span {label("groupNotice")}</span>
+        </p>
       </li>
       <li><h3 {label("choose")}</h3><p {label("chooseText")}</p></li>
       <li><h3 {label("use")}</h3><p {label("useText")}</p></li>
