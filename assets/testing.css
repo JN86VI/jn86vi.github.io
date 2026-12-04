@@ -1,0 +1,99 @@
+.testing-hero {
+  padding-block: clamp(44px, 7vw, 82px);
+}
+
+.testing-hero h1 {
+  max-width: 20ch;
+  font-size: clamp(2.4rem, 6vw, 4.8rem);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.testing-purpose,
+.testing-note,
+.testing-contact p {
+  max-width: 74ch;
+  color: var(--muted);
+}
+
+.testing-section {
+  padding-block: clamp(38px, 6vw, 68px);
+}
+
+.testing-section h2 {
+  margin: 0 0 20px;
+  font-size: clamp(1.65rem, 3.2vw, 2.4rem);
+  letter-spacing: -.025em;
+}
+
+.testing-steps {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding-left: 1.6rem;
+}
+
+.testing-steps li::marker {
+  color: #8fc1ff;
+  font-weight: 850;
+}
+
+.testing-steps h3,
+.testing-card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.testing-steps p,
+.testing-empty p {
+  margin: 8px 0 0;
+}
+
+.testing-steps .btn {
+  margin-top: 16px;
+}
+
+[data-testing-page] .btn.primary {
+  background: #1269ca;
+  text-align: center;
+}
+
+.testing-contact .text-link {
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.testing-note {
+  margin: 22px 0 0;
+  padding-left: 14px;
+  border-left: 2px solid #7ab8ff;
+}
+
+.testing-empty p {
+  margin: 0;
+  max-width: 65ch;
+}
+
+.testing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.testing-contact a {
+  overflow-wrap: anywhere;
+}
+
+.site-header [data-testing-nav][aria-current="page"] {
+  color: #8fc1ff;
+}
+
+@media (min-width: 921px) {
+  .testing-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 34px;
+  }
+}

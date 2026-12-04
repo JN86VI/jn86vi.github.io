@@ -173,7 +173,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
   page.on('response', r => {if (r.status() >= 400 && r.url().startsWith(base)) errors.push(`${r.status()}: ${r.url()}`);});
   const routes = ['index.html','apps.html','released.html',...apps.map(a=>`apps/${a.id}.html`)];
   // Shared navigation/style consumers receive a focused regression check as well.
-  const otherRoutes = ['about.html','support.html','contact.html','privacy.html','help.html',
+  const otherRoutes = ['about.html','support.html','contact.html','privacy.html','help.html','testing.html',
     'help/ott-e.html','help/unit-converter.html',...apps.map(a => `privacy/${a.id}.html`),'404.html'];
   let states = 0;
   const renderedLinks = new Set();
@@ -346,11 +346,15 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert(Math.abs(size.width-size.height)<0.1,'Icon distortion');
             assert.equal(size.fit,'contain');
           }
-          if (width===320 && ['index.html','apps.html','released.html','apps/ott-e.html'].includes(route)) {
+          const testingMenuLinks = page.locator('.site-header [data-testing-nav]');
+          assert.deepEqual(await testingMenuLinks.evaluateAll(links => links.map(link => link.href)),
+            [new URL('testing.html', base).href, new URL('testing.html', base).href], route);
+          if (width===320 && ['index.html','apps.html','released.html','apps/ott-e.html','testing.html'].includes(route)) {
             const menu=page.locator('.menu-toggle');
             await menu.click();
             assert.equal(await menu.getAttribute('aria-expanded'),'true');
             assert(await page.locator('.mobile-nav').isVisible());
+            assert(await page.locator('.mobile-nav [data-testing-nav]').isVisible());
             assert.equal(await menu.getAttribute('aria-label'),await page.evaluate(l=>ui[l].close_menu,lang));
             await page.keyboard.press('Escape');
             assert.equal(await menu.getAttribute('aria-expanded'),'false');
