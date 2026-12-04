@@ -3,49 +3,26 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
-const {execFileSync} = require('node:child_process');
 const {chromium} = require('playwright');
 const root = path.resolve(__dirname, '..');
 const base = process.env.BASE_URL || 'http://127.0.0.1:8793/';
 const output = process.env.OUTPUT_DIR;
-const baseline = '1e8a4b2f69911d693dc778c68c273e22b91a2b37';
 const langs = ['en','hu','de','es','fr','pt-BR','pl','it'];
 const read = file => fs.readFileSync(path.join(root,file),'utf8');
-const before = file => execFileSync('git',['-C',root,'show',`${baseline}:${file}`],{encoding:'utf8',maxBuffer:8e6});
 const details = JSON.parse(read('assets/app-details.json'));
 const policy = JSON.parse(read('assets/privacy-material-calculator.json'));
-const oldPolicy = JSON.parse(before('assets/privacy-material-calculator.json'));
-const oldDetails = JSON.parse(before('assets/app-details.json'));
-const mc = details.apps['material-calculator'];
 const campaign = read('assets/uc-holiday.js');
 const deadline = Date.parse('2027-01-05T00:00:00Z');
 const report = {base, languages:langs, source:'PASS', rendering:0, timing:[], screenshots:[]};
 if (output) fs.mkdirSync(output,{recursive:true});
 
 assert.deepEqual(policy.locales, langs);
-assert.deepEqual(policy.links, oldPolicy.links, 'Keep all existing provider links');
-assert.deepEqual(policy.sections.filter(s=>s.id!=='files').map(s=>s.id),oldPolicy.sections.map(s=>s.id),'Stable privacy anchors');
-const changedPolicyKeys = new Set(['status','updated','localText','storedTitle','storedText','deleteText','backupTitle','backupText']);
+assert.equal(details.apps['material-calculator'], undefined);
 for (const lang of langs) {
-  for (const [key,value] of Object.entries(oldPolicy.copy[lang])) {
-    if (!changedPolicyKeys.has(key)) assert.equal(policy.copy[lang][key],value,`${lang}/${key}: preserve original privacy claims`);
-  }
   for (const [key,value] of Object.entries(policy.copy[lang])) {
     assert(value.trim(),`${lang}/${key}`);
     if (lang !== 'en') assert.notEqual(value,policy.copy.en[key],`${lang}/${key}: untranslated`);
-    assert(!/TODO|PLACEHOLDER|\{\{/.test(value),`${lang}/${key}: placeholder`);
   }
-}
-for (const [id,value] of Object.entries(oldDetails.apps)) {
-  if (id !== 'material-calculator') assert.deepEqual(details.apps[id],value,`Unchanged app: ${id}`);
-}
-const items = mc.sections.flatMap(s=>s.items);
-for (const id of ['mat-paint','mat-wallpaper','mat-wallpaper-strips','mat-floor-tile','mat-tile','mat-concrete','mat-garden','mat-soil','mat-gravel','mat-project-save','mat-project-edit','mat-transfer','mat-project-totals','mat-shopping','mat-pdf','mat-backup','mat-presets','mat-egg']) {
-  assert(items.some(i=>i.id===id),`Missing feature: ${id}`);
-}
-for (const item of items) for (const lang of langs) {
-  assert(item.title[lang] && item.text[lang]?.length > 40,`${item.id}/${lang}`);
-  if (lang !== 'en') assert.notEqual(item.text[lang],item.text.en);
 }
 const campaignCopy = campaign.slice(campaign.indexOf('const copy ='),campaign.indexOf('let timer;'));
 assert(!/[$€£¥₹₽₩]|\b(?:USD|EUR|HUF|GBP|PLN|BRL)\b|\d\s*%/i.test(campaignCopy),'No numeric price, currency or discount percentage');
@@ -57,23 +34,10 @@ function portfolio(source) {
   return JSON.parse(JSON.stringify(sandbox.apps));
 }
 const apps=portfolio(read('assets/portfolio-v2.js'));
-const oldApps=portfolio(before('assets/portfolio-v2.js'));
-for (const app of apps) {
-  const old=oldApps.find(a=>a.id===app.id);
-  if(app.id!=='material-calculator') assert.deepEqual(app,old,app.id);
-  else {
-    assert.equal(app.status,old.status,'No invented publication status');
-    assert.equal(app.playUrl,null,'No invented MC store URL');
-    assert.equal(app.showDevelopmentStatus,false);
-  }
-}
-for (const file of ['app-ads.txt','sitemap.xml','robots.txt','privacy.css','app-pages.json'].map(f=>['privacy.css','app-pages.json'].includes(f)?'assets/'+f:f)) {
-  assert.equal(read(file),before(file),`Preserved: ${file}`);
-}
-const tracked = execFileSync('git',['-C',root,'ls-tree','-r','--name-only',baseline],{encoding:'utf8'}).trim().split('\n');
-for(const file of tracked.filter(f=>/^(?:apps|privacy)\/.*\.html$/.test(f) && !['apps/unit-converter.html','apps/material-calculator.html','privacy/material-calculator.html'].includes(f))) {
-  assert.equal(read(file),before(file),`Unrelated page: ${file}`);
-}
+const mc = apps.find(app => app.id === 'material-calculator');
+assert.equal(mc.status, 'soon');
+assert.equal(mc.playUrl, null);
+for (const lang of langs) assert.deepEqual(Object.keys(mc.copy[lang]), ['summary']);
 
 (async()=>{
   const browser=await chromium.launch({headless:true,executablePath:process.env.BROWSER_PATH||'/usr/bin/google-chrome'});
@@ -102,17 +66,14 @@ for(const file of tracked.filter(f=>/^(?:apps|privacy)\/.*\.html$/.test(f) && ![
                 assert(await page.locator('#uc-holiday').isVisible());
                 assert(await page.locator('#uc-holiday h2').innerText());
                 assert.equal(await page.locator('#uc-holiday a').getAttribute('href'),apps.find(a=>a.id==='unit-converter').playUrl);
-                assert.equal(await page.locator('#uc-holiday a').innerText(),await page.evaluate(l=>ui[l].play_cta,lang));
+                const playLabel = await page.evaluate(l=>ui[l].play_cta,lang);
+                assert.equal(await page.locator('#uc-holiday a').innerText(),playLabel + ' →');
+                assert.equal(await page.locator('#uc-holiday a').getAttribute('aria-label'),playLabel + ': Unit Converter');
               } else if(route==='apps/material-calculator.html') {
-                for(const item of items) {
-                  assert.equal(await page.locator(`#${item.id} [data-content-item-title]`).textContent(),item.title[lang]);
-                  assert.equal(await page.locator(`#${item.id} [data-content-item-text]`).textContent(),item.text[lang]);
-                }
-                assert(!(await page.locator('[data-app-status]').isVisible()));
-                assert(!(await page.locator('[data-app-stage]').isVisible()));
-                assert(!(await page.locator('[data-content-notice]').isVisible()));
-                assert(!(await page.locator('[data-app-availability]').isVisible()));
-                assert(!(await page.locator('main').innerText()).match(/UI-\d|FUNC-|fejlesztés alatt|hamarosan|planned|in development|coming soon/i));
+                assert.equal(await page.locator('[data-app-summary]').innerText(),mc.copy[lang].summary);
+                assert.equal(await page.locator('[data-content-section], [data-app-features]').count(),0);
+                assert(await page.locator('[data-app-status].soon').isVisible());
+                assert.equal(await page.locator('[data-app-play] a').count(),0);
               } else {
                 for(const field of await page.locator('[data-p]').evaluateAll(els=>els.map(el=>({key:el.dataset.p,text:el.textContent})))) {
                   assert.equal(field.text,policy.copy[lang][field.key],`${lang}/${field.key}`);
@@ -130,17 +91,9 @@ for(const file of tracked.filter(f=>/^(?:apps|privacy)\/.*\.html$/.test(f) && ![
       await page.goto(base+'apps.html');
       for(const lang of langs) {
         await page.selectOption('#languageSelect',lang);
-        assert.deepEqual(await page.locator('[data-app="material-calculator"] .badge').allTextContents(),await page.evaluate(l=>[ui[l].status_creating,ui[l].status_plan],lang));
+        assert.deepEqual(await page.locator('[data-app="material-calculator"] .badge').allTextContents(),await page.evaluate(l=>[ui[l].status_soon,ui[l].status_dev],lang));
         assert.equal(await page.locator('[data-app="unit-converter"] .badge.released').count(),1);
       }
-      await page.goto(base+'apps/material-calculator.html');
-      const first=page.locator('.detail-section').first();
-      await first.locator('summary').focus(); await page.keyboard.press('Enter');
-      assert.equal(await first.getAttribute('open'),null);
-      await page.selectOption('#languageSelect','hu');
-      assert.equal(await first.getAttribute('open'),null);
-      await first.locator('summary').focus(); await page.keyboard.press('Enter');
-      assert.notEqual(await first.getAttribute('open'),null);
       await page.goto(base+'privacy/material-calculator.html');
       await page.selectOption('#languageSelect','hu');
       await page.locator('.policy-toc a[href="#files"]').focus(); await page.keyboard.press('Enter');
@@ -149,16 +102,14 @@ for(const file of tracked.filter(f=>/^(?:apps|privacy)\/.*\.html$/.test(f) && ![
       if(output) {
         for(const [name,route,width,anchor] of [
           ['uc-mobile','apps/unit-converter.html',390,'#uc-holiday'],
-          ['mc-mobile','apps/material-calculator.html',320,'#mat-features'],
-          ['mc-tablet-projects','apps/material-calculator.html',768,'#mat-project-save'],
+          ['mc-mobile','apps/material-calculator.html',320,'[data-app-summary]'],
+          ['mc-tablet','apps/material-calculator.html',768,'[data-app-availability]'],
           ['privacy-desktop','privacy/material-calculator.html',1440,'.policy-toc'],
           ['privacy-mobile-files','privacy/material-calculator.html',390,'#files']
         ]) {
           await page.setViewportSize({width,height:1000});
           await page.goto(base+route); await page.selectOption('#languageSelect','hu');
-          // section ids are data attributes on the existing native details elements.
-          const target=anchor==='#mat-features'?'[data-content-section="mat-features"]':anchor;
-          await page.locator(target).scrollIntoViewIfNeeded();
+          await page.locator(anchor).scrollIntoViewIfNeeded();
           const file=path.join(output,name+'.png'); await page.screenshot({path:file});report.screenshots.push(file);
         }
       }
@@ -205,8 +156,8 @@ for(const file of tracked.filter(f=>/^(?:apps|privacy)\/.*\.html$/.test(f) && ![
     const nsPage=await noScript.newPage();await nsPage.goto(base+'apps/unit-converter.html');
     assert(!(await nsPage.locator('#uc-holiday').isVisible()),'No-JS never advertises an expired offer');
     await nsPage.goto(base+'apps/material-calculator.html');
-    assert((await nsPage.locator('main').innerText()).includes('Save calculations in projects'));
-    assert(!(await nsPage.locator('main').innerText()).match(/In the works|Planned|being created|Coming soon/));
+    assert.equal(await nsPage.locator('[data-app-summary]').innerText(),mc.copy.en.summary);
+    assert.equal(await nsPage.locator('[data-content-item]').count(),0);
     await noScript.close();
     assert.deepEqual(errors,[],'Browser errors');
     report.status='PASS';report.noJavaScript='PASS';

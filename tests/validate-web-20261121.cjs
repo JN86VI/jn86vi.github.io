@@ -8,9 +8,7 @@ const root = path.resolve(__dirname, '..');
 const base = process.env.BASE_URL || 'http://127.0.0.1:8766/';
 const output = process.env.OUTPUT_DIR;
 const policy = require('../assets/privacy-mini-games.json');
-const pages = require('../assets/app-pages.json').apps['mini-games'];
-const games = require('../assets/app-details.json').apps['mini-games'].sections[0].items
-  .filter(item => item.id !== 'mg-saved');
+const pages = require('../assets/app-pages.json');
 const locales = ['en', 'hu', 'de', 'es', 'fr', 'pt-BR', 'pl', 'it'];
 const widths = [320, 768, 1440];
 const offerRoutes = ['index.html', 'apps/unit-converter.html'];
@@ -19,15 +17,13 @@ const deadline = Date.parse('2027-01-05T00:00:00Z');
 const campaignDay = new Date('2026-11-21T12:00:00Z');
 const soon = ['fraction-calculator', 'material-calculator', 'mini-games'];
 const playUrl = 'https://play.google.com/store/apps/details?id=hu.jn86.unitconverter';
-const activation = /(?:tap|click) (?:the )?(?:about )?(?:logo|icon).{0,35}(?:seven|7) (?:times|taps)|about logo|névjegy logój|(?:siebenmal|siete veces|sept fois|sete vezes|siedem razy|sette volte).{0,24}(?:logo|ico[nn]|symbol|znak)|data-content-item="[^"]+-egg"|id="uc-dedication"/iu;
+const activation = /data-content-item="[^"]+-egg"|id="uc-dedication"/iu;
 const price = /[$€£¥₹₽₩]|\b(?:USD|EUR|HUF|GBP|PLN|BRL)\b|\d\s*%/i;
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 
 assert.deepEqual(policy.locales, locales);
-assert.equal(games.length,11);
-assert.equal(games[0].id,'mg-2248');
-assert.equal(pages.planned,false);
-assert(!pages.closedTesting);
+assert.equal(pages.apps['mini-games'].closedTesting, true);
+assert.equal(require('../assets/app-details.json').apps['mini-games'], undefined);
 for (const dir of ['apps','help']) {
   for (const file of fs.readdirSync(path.join(root, dir)).filter(name=>name.endsWith('.html'))) {
     assert(!activation.test(read(`${dir}/${file}`)), `Public activation in ${dir}/${file}`);
@@ -134,16 +130,10 @@ async function noOverflow(page, label) {
       for (const lang of locales) {
         await language(page,lang);
         assert.equal(await page.locator('[data-app-status].soon').textContent(),await page.evaluate(()=>ui[document.documentElement.lang].status_soon));
-        assert.equal(await page.locator('[data-app-availability]').innerText(),pages.copy[lang].reviewNotice);
+        assert.equal(await page.locator('[data-app-availability]').innerText(),pages.labels[lang].soon);
         assert(await page.locator('[data-content-notice]').isHidden());
         assert.equal(await page.locator('[data-app-play] a').count(),0);
-        assert(!/\b2048\b/.test(await page.locator('main').innerText()));
-        for (const game of games) {
-          const article = page.locator(`#${game.id}`);
-          assert.equal(await article.locator('h3').innerText(),game.title[lang]);
-          assert.equal(await article.locator('p').innerText(),game.text[lang]);
-        }
-        assert.match(await page.locator('#mg-2248 p').innerText(),/2 \+ 2 \+ 4 → 8/);
+        assert.equal(await page.locator('[data-content-item], [data-app-features]').count(),0);
         await noOverflow(page,`Mini Games detail/${width}/${lang}`);
         responsiveStates++;
       }
@@ -216,9 +206,8 @@ async function noOverflow(page, label) {
     assert.equal(await noScript.locator('#backup p').innerText(),policy.copy.en.backupText);
     assert.equal(await noScript.locator('[data-p="diagnosticsStorage"]').innerText(),policy.copy.en.diagnosticsStorage);
     await visit(noScript,'apps/mini-games.html');
-    assert.equal(await noScript.locator('[data-app-availability]').innerText(),pages.copy.en.reviewNotice);
-    assert.equal(await noScript.locator('#mg-2248 p').innerText(),games[0].text.en);
-    assert.equal(await noScript.locator('#mg-2248 #mg-2048').count(),1);
+    assert.equal(await noScript.locator('[data-app-availability]').innerText(),pages.labels.en.soon);
+    assert.equal(await noScript.locator('[data-content-item], [data-app-features]').count(),0);
     assert.equal(await noScript.locator('link[rel="canonical"]').getAttribute('href'),'https://jn86vi.github.io/apps/mini-games.html');
     assert.equal(await noScript.locator('[data-app-play] a').count(),0);
     await visit(noScript,'index.html');

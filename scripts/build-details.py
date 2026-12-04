@@ -11,7 +11,9 @@ from urllib.parse import urlsplit, parse_qs
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://jn86vi.github.io'
-CACHE_VERSIONED_JS = ('site.js', 'app-detail.js', 'privacy-catalog.js')
+CACHE_VERSIONED_JS = ('site.js', 'portfolio-v2.js', 'app-detail.js', 'app-details.js',
+                      'app-details-data.js', 'app-pages.js', 'app-pages-data.js', 'privacy-catalog.js')
+LOCALES = ('en', 'hu', 'de', 'es', 'fr', 'pt-BR', 'pl', 'it')
 TEST_GROUP = 'https://groups.google.com/g/jn86-android-closed-testing'
 PLAY_PACKAGE = r'[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+'
 DEDICATED_PRIVACY = {
@@ -80,11 +82,10 @@ def detail_data():
 
 def restored_sections(app):
     data = detail_data()
-    entry = data['apps'][app['id']]
+    entry = data['apps'].get(app['id'])
+    if not entry:
+        return ''
     labels = data['labels']['en']
-    review_notice = closed_test_review_notice(app)
-    show_notice = app['status'] != 'released' and app.get('showDevelopmentStatus') is not False and not review_notice
-    notice = labels['planned' if app['productStage'] == 'planned' else 'testing'] if show_notice else ''
     safety = entry.get('safety')
     safety_html = f'''<aside class="panel pet-safety" aria-labelledby="screen-safety-title">
 <h2 id="screen-safety-title" data-screen-safety-title>{html.escape(safety['title']['en'])}</h2>
@@ -106,12 +107,7 @@ def restored_sections(app):
 <summary data-content-section-title>{html.escape(section['title']['en'])}</summary>
 {intro}<div class="detail-items">{''.join(items)}</div></details>''')
     return f'''<section class="section"><div class="wrap app-content">
-<p class="panel" data-content-notice{' hidden' if not notice else ''}>{html.escape(notice)}</p>
 {safety_html}<h2 data-content-heading>{html.escape(labels['heading'])}</h2>{''.join(sections)}</div></section>'''
-
-
-def extended_sections(app):
-    return restored_sections(app)
 
 
 def holiday_card(app):
@@ -119,8 +115,7 @@ def holiday_card(app):
         return ''
     if not play_url(app):
         raise ValueError('UC holiday notice requires its verified Play listing')
-    return '''<div class="wrap"><aside class="uc-holiday" id="uc-holiday" hidden data-uc-holiday="detail" aria-labelledby="uc-holiday-title"></aside></div>
-  '''
+    return '<div class="wrap"><aside class="uc-holiday" id="uc-holiday" hidden data-uc-holiday="detail" aria-labelledby="uc-holiday-title"></aside></div>'
 
 
 def dedicated_privacy_page(app):
@@ -270,12 +265,6 @@ def privacy_page(app):
 '''
 
 
-def closed_test_review_notice(app):
-    if app['status'] == 'soon':
-        return extended_data()['apps'][app['id']]['copy']['en'].get('reviewNotice', '')
-    return ''
-
-
 def screenshot_gallery(app):
     gallery = app.get('gallery')
     if not gallery:
@@ -303,7 +292,9 @@ def page(app):
     if extended_data()['apps'][app['id']].get('privacyMode') == 'preliminary':
         revision = '?v=20261130'
     detail_style = f'<link rel="stylesheet" href="../assets/app-details.css{revision}">'
-    detail_scripts = f'<script src="../assets/app-details-data.js{revision}"></script>\n<script src="../assets/app-details.js{revision}"></script>'
+    detail_scripts = ''
+    if app['id'] in detail_data()['apps']:
+        detail_scripts = '<script src="../assets/app-details-data.js"></script>\n<script src="../assets/app-details.js"></script>'
     if app['id'] == 'unit-converter':
         detail_style += '\n  <link rel="stylesheet" href="../assets/uc-holiday.css">'
         detail_scripts += '\n<script src="../assets/uc-holiday.js?v=20261121"></script>'
@@ -319,17 +310,17 @@ def page(app):
     hide_development = app.get('showDevelopmentStatus') is False
     if hide_development:
         status = stage = ''
-    features = ''.join(f'<li>{esc(text)}</li>' for text in copy['features'])
+    overview = ''
+    if 'overview' in copy:
+        features = ''.join(f'<li>{esc(text)}</li>' for text in copy['features'])
+        overview = f'''<section class="section"><div class="wrap split">
+    <div><h2 data-i18n="purpose_title">What it’s for</h2><p data-app-overview>{esc(copy['overview'])}</p></div>
+    <div class="panel"><h3 data-i18n="features_title">Main features</h3><ul class="feature-list" data-app-features>{features}</ul></div>
+  </div></section>'''
     availability = {'soon': 'Coming soon. This app is not yet available to download.',
                     'creating': 'This app is being created. The features described here are planned; it is not yet available to download.',
                     'released': 'This app has been publicly released.'}[app['status']]
-    if app['status'] == 'creating' and app['productStage'] == 'planned':
-        availability = esc(copy.get('availability', availability))
-    entry = extended_data()['apps'].get(app['id'])
-    review_notice = closed_test_review_notice(app)
-    if review_notice:
-        availability = esc(review_notice)
-    elif app['status'] == 'soon' and entry.get('closedTesting'):
+    if app['status'] == 'soon' and extended_data()['apps'][app['id']].get('closedTesting'):
         availability = extended_data()['labels']['en']['soon']
     if hide_development:
         availability = ''
@@ -338,6 +329,7 @@ def page(app):
     related = f'<a class="btn secondary" href="../privacy/{app["id"]}.html" data-i18n="nav_privacy">Privacy</a>'
     if app['id'] in ['unit-converter', 'ott-e']:
         related += f'''<a class="btn secondary" href="../help/{app['id']}.html" data-i18n="app_help">App help</a>'''
+    sections = ''.join(f'  {part}\n' for part in (overview, holiday_card(app), restored_sections(app)) if part)
     return f'''<!doctype html>
 <!-- Generated by scripts/build-details.py from assets/portfolio-v2.js. -->
 <html lang="en">
@@ -369,12 +361,7 @@ def page(app):
     <p class="lead" data-app-summary>{esc(copy['summary'])}</p>
     <div class="detail-meta"><span class="badge {app['status']}" data-app-status{' hidden' if hide_development else ''}>{status}</span><span class="badge neutral" data-app-stage{' hidden' if app['status'] == 'released' or hide_development else ''}>{stage}</span><span class="badge neutral">Android</span></div>
   </div></div></section>
-  <section class="section"><div class="wrap split">
-    <div><h2 data-i18n="purpose_title">What it’s for</h2><p data-app-overview>{esc(copy['overview'])}</p></div>
-    <div class="panel"><h3 data-i18n="features_title">Main features</h3><ul class="feature-list" data-app-features>{features}</ul></div>
-  </div></section>
-  {holiday_card(app)}{extended_sections(app)}
-  <section class="section alt"><div class="wrap">
+{sections}  <section class="section alt"><div class="wrap">
     <h2 data-i18n="availability_title"{' hidden' if hide_development else ''}>Availability</h2>
     <p class="lead" data-app-availability{' hidden' if hide_development else ''}>{availability}</p>
     <div class="hero-actions"><a class="btn secondary" href="../apps.html" data-i18n="back_apps">← Back to apps</a>{related}<span data-app-play>{play}</span></div>
@@ -384,8 +371,8 @@ def page(app):
 <script src="../assets/site.js"></script>
 <script src="../assets/portfolio-v2.js{revision}"></script>
 <script src="../assets/mobile-menu.js?v=6"></script>
-<script src="../assets/app-detail.js"></script>
 <script src="../assets/app-pages-data.js{revision}"></script>
+<script src="../assets/app-detail.js"></script>
 {detail_scripts}
 </body>
 </html>
@@ -595,8 +582,11 @@ def privacy_catalog(apps, labels):
 
 
 def version_public_scripts(pages):
-    versions = {name: sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
-                for name in CACHE_VERSIONED_JS}
+    versions = {}
+    for name in CACHE_VERSIONED_JS:
+        path = ROOT / 'assets' / name
+        content = pages[path].encode('utf-8') if path in pages else path.read_bytes()
+        versions[name] = sha256(content).hexdigest()[:12]
     filenames = '|'.join(map(re.escape, versions))
     pattern = re.compile(r'(<script\s+src="(?:\.\./)?assets/(' + filenames + r'))(?:\?v=[^"\s]+)?(?=")')
     html_paths = {path for path in pages if path.suffix == '.html'}
@@ -611,10 +601,57 @@ def version_public_scripts(pages):
             pages[path] = versioned
 
 
+def validate_public_copy(apps, details, pages):
+    """Check publishable source records before writing any HTML or JS."""
+    if set(details) != {'apps', 'labels', 'locales'} or set(pages) != {'apps', 'labels', 'locales', 'preliminaryLabels'}:
+        raise ValueError('Unexpected public content collection')
+    ids = {app['id'] for app in apps}
+    released = {app['id'] for app in apps if app['status'] == 'released'}
+    if set(details['apps']) - released:
+        raise ValueError('Detailed descriptions require a public production release')
+    if set(pages['apps']) != ids or tuple(details['locales']) != LOCALES or tuple(pages['locales']) != LOCALES:
+        raise ValueError('Incomplete portfolio or language coverage')
+    short_fields = {'id', 'name', 'names', 'icon', 'status', 'productStage', 'copy', 'playUrl', 'showDevelopmentStatus'}
+    policy_fields = {'planned', 'closedTesting', 'privacyMode', 'updated', 'monetization', 'copy'}
+    for app in apps:
+        slug = app['id']
+        public = slug in released
+        if not public and set(app) - short_fields:
+            raise ValueError(f'Unexpected pre-release portfolio field: {slug}')
+        if set(app['copy']) != set(LOCALES):
+            raise ValueError(f'Missing portfolio language: {slug}')
+        expanded = public and 'overview' in app['copy']['en']
+        for lang, copy in app['copy'].items():
+            fields = {'summary', 'overview', 'features'} if expanded else {'summary'}
+            if set(copy) != fields or not isinstance(copy['summary'], str) or not copy['summary'].strip():
+                raise ValueError(f'Unexpected marketing copy: {slug}/{lang}')
+            if not public and (len(copy['summary'].splitlines()) != 1 or re.search(r'<[!/?a-zA-Z]', copy['summary'])):
+                raise ValueError(f'Pre-release summary must be plain prose: {slug}/{lang}')
+            if expanded and (not isinstance(copy['overview'], str) or not copy['overview'].strip() or
+                             not isinstance(copy['features'], list) or not copy['features'] or
+                             not all(isinstance(v, str) and v.strip() for v in copy['features'])):
+                raise ValueError(f'Incomplete overview: {slug}/{lang}')
+        policy = pages['apps'][slug]
+        if set(policy) - policy_fields:
+            raise ValueError(f'Unexpected policy field: {slug}')
+        if slug in DEDICATED_PRIVACY or slug in ('unit-converter', 'ott-e', 'fraction-calculator'):
+            if 'copy' in policy:
+                raise ValueError(f'Use the dedicated privacy source: {slug}')
+            continue
+        preliminary = policy.get('privacyMode') == 'preliminary'
+        fields = {'purpose'} if preliminary else {'data', 'permissions'}
+        if set(policy['copy']) != set(LOCALES):
+            raise ValueError(f'Missing privacy language: {slug}')
+        for lang, copy in policy['copy'].items():
+            if set(copy) != fields or not all(isinstance(v, str) and v.strip() for v in copy.values()):
+                raise ValueError(f'Unexpected privacy copy: {slug}/{lang}')
+            if preliminary and not public and copy['purpose'] != app['copy'][lang]['summary']:
+                raise ValueError(f'Preliminary purpose must match the public summary: {slug}/{lang}')
+
+
 def outputs():
     apps = app_data()
-    if set(detail_data()['apps']) != {app['id'] for app in apps}:
-        raise ValueError('Detailed descriptions must cover the entire portfolio')
+    validate_public_copy(apps, detail_data(), extended_data())
     pages = {ROOT / f"apps/{app['id']}.html": page(app) for app in apps}
     data = extended_data()
     pages[ROOT / 'privacy.html'] = privacy_catalog(apps, data['labels']['en'])
@@ -624,8 +661,7 @@ def outputs():
     index = ROOT / 'index.html'
     pages[index] = re.sub(r'(data-app-count="(\w+)">)\d+(?=<)', lambda m: m[1] + str(counts[m[2]]), index.read_text())
     pages[ROOT / 'assets/app-pages-data.js'] = '// Generated from app-pages.json.\nconst appPages = ' + json.dumps(data, ensure_ascii=False, indent=2) + ';\n'
-    if detail_data()['apps']:
-        pages[ROOT / 'assets/app-details-data.js'] = '// Generated from app-details.json.\nconst appDetails = ' + json.dumps(detail_data(), ensure_ascii=False, indent=2) + ';\n'
+    pages[ROOT / 'assets/app-details-data.js'] = '// Generated from app-details.json.\nconst appDetails = ' + json.dumps(detail_data(), ensure_ascii=False, indent=2) + ';\n'
     for app in apps:
         # These privacy policies are maintained separately from the planned-app template.
         if app['id'] in data['apps'] and app['id'] not in ['unit-converter', 'ott-e', 'fraction-calculator']:
@@ -655,7 +691,11 @@ if __name__ == '__main__':
         app_id = sys.argv[sys.argv.index('--app') + 1]
         if app_id not in {app['id'] for app in app_data()}:
             raise SystemExit('Unknown app: ' + app_id)
-        generated = {p: t for p, t in generated.items() if p.stem == app_id or p.name in ['app-pages-data.js', 'app-details-data.js']}
+        # Shared copy also appears in lists, metadata, testing cards and cached scripts.
+        # An app-only privacy edit can stay scoped when those shared outputs are current.
+        shared = [ROOT / 'apps.html', ROOT / 'assets/app-pages-data.js', ROOT / 'assets/app-details-data.js']
+        if all(path.exists() and path.read_text() == generated[path] for path in shared):
+            generated = {p: t for p, t in generated.items() if p.stem == app_id}
     if '--check' in sys.argv:
         stale = [str(path.relative_to(ROOT)) for path, text in generated.items() if not path.exists() or path.read_text() != text]
         if stale:
@@ -664,6 +704,7 @@ if __name__ == '__main__':
         print(f'PASS: {count} detail pages and their generated files match the template/data')
     else:
         for path, text in generated.items():
-            path.write_text(text)
+            if not path.exists() or path.read_text() != text:
+                path.write_text(text)
         count = sum(path.parent == ROOT / 'apps' for path in generated)
         print(f'Generated {count} detail pages and {len(generated) - count} related files')

@@ -36,7 +36,7 @@ A **COMPLETE kizárólag a webes leírás helyreállítását jelenti**, nem alk
 | [Lottery Filter](https://jn86vi.github.io/apps/lottery-filter.html) | COMPLETE | 8/8 | 27 | Készül |
 | [Dialer](https://jn86vi.github.io/apps/dialer.html) | COMPLETE | 8/8 | 16 | Készül |
 
-Nyelvek: English, Magyar, Deutsch, Español, Français, Português (Brasil), Polski, Italiano. Összesen **362 önálló, nyolcnyelvű funkciómagyarázat**, cím és érdemi használati szöveg. A forráshely → funkció → tényleges webes horgonypont részletes megfeleltetése a `coverage.md` és `coverage.json` fájlban található. Az egyes alkalmazások állapota és bizonyítékfájlja a `checkpoint.json` része.
+Nyelvek: English, Magyar, Deutsch, Español, Français, Português (Brasil), Polski, Italiano. Összesen **362 önálló, nyolcnyelvű funkciómagyarázat**, cím és érdemi használati szöveg. A jelenlegi nyilvános horgonyokat a `coverage.json` sorolja fel. Az egyes alkalmazások állapota és bizonyítékfájlja a `checkpoint.json` része.
 
 ## Ellenőrzés
 
@@ -52,16 +52,9 @@ A 320 px-en előkerült hosszú diagnosztikai felsorolás túlcsordulását a ki
 
 Kizárólag a Unit Converter státusza változott `creating` → `soon` értékre. A nyolc meglévő fordításból a magyar címke **Hamarosan**. A főoldal meglévő `status === soon` feltétele automatikusan megjeleníti; a főoldalon UC és Ott e! látható, 2 Hamarosan és 23 Készül alkalmazással. Nincs Megjelent app, az UC `playUrl` értéke `null`, és nincs nyilvános Play-letöltési gomb. A többi app teljes portfólióadata változatlan. Bizonyíték: `uc-status-validation.json` (24 nyelv/méret állapot).
 
-## Nyitott kérdések
+## Termékállapot
 
-**Webes blokkoló: nincs.** A leírások az alábbi termékkapukat pontosan tervezettként/korlátozottként kezelik, nem pótolják kitalált kész tartalommal:
-
-- Workout / Training: induló szakértői programok, kategóriák, ingyenes/fizetős modulkínálat és szakmai ellenőrzés.
-- Meal Planner: a felismerés konkrét támogatott alapanyagai/modellje és a szakmailag/jogilag jóváhagyott appba kerülő receptadatok. Nem ígér végleges felismerési listát, automatikus készétel-felismerést vagy allergénfunkciót. A saját rejtett jelenethez szükséges portréforrás külön termék-/assetkapu.
-- Work Manager: a legutóbbi hívás javaslat csak engedélyezett hozzáféréssel; nem állít Google Play-jogosultsági jóváhagyást. A kézi út önálló, a rendszer beszédfelismerése internetet is igényelhet. A saját AppSpec feltételes működése az aktuális [Google Play Call Log szabállyal](https://support.google.com/googleplay/android-developer/answer/10208820?hl=en) és [Android SpeechRecognizer dokumentációval](https://developer.android.com/reference/android/speech/SpeechRecognizer) összevetett.
-- Lottery Filter: a megadott matematikai számszerkezetek az aktuális hivatalos játékforrásokkal összevetettek. Az alkalmazás nem fogad tétet, nem ígér nyerőszámot vagy jobb nyerési esélyt; a kiadáskor ismét szükséges termékoldali struktúraellenőrzés és korhatáros Play-listing.
-
-Ezek nem a webes helyreállítás hiányzó lépései, és nem jelentenek appkiadási engedélyt. Konkrét nyilvános Play-megjelenés és hivatkozás kizárólag későbbi, igazolt owner-lépéssel adható meg.
+A fejlesztés alatt álló alkalmazások megjelenését külön tulajdonosi kiadási döntés igazolja.
 
 ## Publikáció
 
