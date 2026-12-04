@@ -139,6 +139,33 @@ views and Mini Games policy navigation. The November 13 UC/MC test pins
 that publication's scope. Replay it against the corresponding historical
 tree to check that deployment.
 
+## Android closed testing
+
+`testing.html` is the permanent testing page. The generator builds an English
+HTML page and adds the route to the shared navigation and sitemap. Localized
+instructions live in `assets/testing-copy.json`. App names, artwork and
+summaries come from the portfolio. Public app availability and public store
+links continue to use the portfolio's own fields.
+
+Maintain test availability in `assets/testing-apps.json`. Each entry has these
+fields:
+
+| Field | Value |
+| --- | --- |
+| `appId` | An existing portfolio ID, used once in this register. |
+| `active` | `true` after the owner confirms the Google Group can access the active closed test. Set it to `false` when the test ends or access is paused. |
+| `optInUrl` | The verified web opt-in link copied from the approved track in Play Console. The accepted format is `https://play.google.com/apps/testing/<package>`. Use `null` while awaiting the link. |
+| `installUrl` | Optional verified Google Play installation link for the same app, in the `https://play.google.com/store/apps/details?id=<package>` format. Use `null` until verified. |
+
+For Mini Games use the original Alpha track after the group change has been
+approved. Set the confirmed links and `active` in the register, then run
+`python3 scripts/build-details.py` and `python3 scripts/build-details.py --check`.
+A missing or invalid opt-in URL suppresses the app card. A missing or invalid
+installation URL suppresses the installation button. These checks cover URL
+format. The owner verifies the track and links with an eligible tester before
+activation, and approves publication. Test the preview with
+`tests/validate-testing.cjs` using the browser environment described above.
+
 The privacy catalog links to all 42 dedicated pages. Inventory, checkpoints
 and the Hungarian closeout report are under `docs/w7-portfolio/`.
 The validator checks full content localization on every app/privacy route,

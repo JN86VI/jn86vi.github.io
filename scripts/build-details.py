@@ -12,6 +12,8 @@ from urllib.parse import urlsplit, parse_qs
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://jn86vi.github.io'
 CACHE_VERSIONED_JS = ('site.js', 'app-detail.js', 'privacy-catalog.js')
+TEST_GROUP = 'https://groups.google.com/g/jn86-android-closed-testing'
+PLAY_PACKAGE = r'[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+'
 DEDICATED_PRIVACY = {
     'age-date-toolkit': ('ADT', 'hu.jn86.agedatetoolkit'),
     'material-calculator': ('MC', 'hu.jn86.materialcalculator'),
@@ -19,9 +21,8 @@ DEDICATED_PRIVACY = {
 }
 
 
-def play_url(app):
-    value = app.get('playUrl')
-    if app['status'] != 'released' or not isinstance(value, str) or value.strip() != value:
+def valid_store_url(value):
+    if not isinstance(value, str) or value.strip() != value:
         return None
     try:
         url = urlsplit(value)
@@ -38,12 +39,22 @@ def play_url(app):
     return None
 
 
-def header(prefix='../'):
+def play_url(app):
+    return valid_store_url(app.get('playUrl')) if app['status'] == 'released' else None
+
+
+def testing_nav_link(prefix, current=False):
+    current_page = ' aria-current="page"' if current else ''
+    return f'<a href="{prefix}testing.html" data-testing-nav{current_page}>Testing</a>'
+
+
+def header(prefix='../', testing=False):
     options = ''.join(f'<option value="{value}">{label}</option>' for value, label in [
         ('en', 'English'), ('hu', 'Magyar'), ('de', 'Deutsch'), ('es', 'Español'),
         ('fr', 'Français'), ('pt-BR', 'Português (Brasil)'), ('pl', 'Polski'), ('it', 'Italiano')])
-    nav = ''.join(f'<a href="{prefix}{path}.html" data-i18n="nav_{path}">{label}</a>' for path, label in [
-        ('apps', 'Apps'), ('support', 'Support'), ('privacy', 'Privacy'), ('contact', 'Contact')])
+    nav = f'<a href="{prefix}apps.html" data-i18n="nav_apps">Apps</a>' + testing_nav_link(prefix, testing)
+    nav += ''.join(f'<a href="{prefix}{path}.html" data-i18n="nav_{path}">{label}</a>' for path, label in [
+        ('support', 'Support'), ('privacy', 'Privacy'), ('contact', 'Contact')])
     return f'''<header class="site-header"><div class="wrap nav-wrap">
   <a class="brand" href="{prefix}index.html" aria-label="JN86 home" data-i18n-aria="home_label"><img src="{prefix}assets/JN86_Logo_Lockup_White_Transparent.png" alt="JN86" class="brand-logo"></a>
   <nav class="nav" aria-label="Main navigation" data-i18n-aria="nav_label">{nav}</nav>
@@ -438,6 +449,142 @@ def catalog_region(filename, region, content):
     return prefix + start + '\n' + content + '\n' + end + suffix
 
 
+def active_tests(apps, registry):
+    by_id = {app['id']: app for app in apps}
+    seen = set()
+    for row in registry:
+        app_id = row['appId']
+        if app_id not in by_id or app_id in seen:
+            raise ValueError(f'Unknown or duplicate app in testing registry: {app_id}')
+        if type(row['active']) is not bool:
+            raise ValueError(f'Testing registry active must be a boolean: {app_id}')
+        seen.add(app_id)
+        if not row['active']:
+            continue
+        opt_in = row.get('optInUrl')
+        # Match only the Google Play web opt-in route. The owner verifies the track and access.
+        match = (re.fullmatch(rf'https://play\.google\.com/apps/testing/({PLAY_PACKAGE})/?', opt_in)
+                 if isinstance(opt_in, str) else None)
+        if not match:
+            continue
+        install = row.get('installUrl')
+        # Reuse the store URL policy, then verify both URLs refer to the same Play app.
+        verified_install = valid_store_url(install) if isinstance(install, str) and not re.search(r'[\s\x00-\x1f\x7f]', install) else None
+        if verified_install and parse_qs(urlsplit(verified_install).query)['id'] != [match[1]]:
+            verified_install = None
+        yield by_id[app_id], opt_in, verified_install
+
+
+def testing_page(apps, registry, copy):
+    esc = html.escape
+    labels = copy['en']
+    title = esc(labels['title']) + ' — JN86'
+    description = esc(labels['description'])
+    logo = 'assets/JN86_Logo_Lockup_White_Transparent.png'
+    canonical = f'{SITE}/testing.html'
+
+    def label(key):
+        return f'data-testing-text="{key}">{esc(labels[key])}'
+
+    def card_link(key, url, style, name):
+        aria = esc(f'{labels[key]}: {name}')
+        return f'<a class="{style}" href="{esc(url)}" aria-label="{aria}" {label(key)}</a>'
+
+    cards = []
+    for app, opt_in, install in active_tests(apps, registry):
+        app_id, name = esc(app['id']), esc(app['name'])
+        icon = esc(app['icon'])
+        details = card_link('details', f'apps/{app_id}.html', 'more', app['name'])
+        join = card_link('join', opt_in, 'btn primary', app['name'])
+        install_button = card_link('install', install, 'btn secondary', app['name']) if install else ''
+        cards.append(f'''<article class="app-card testing-card" data-testing-app="{app_id}">
+        <img class="app-icon" src="{icon}" width="70" height="70" alt="">
+        <h3>{name}</h3><p data-testing-summary>{esc(app['copy']['en']['summary'])}</p>
+        {details}<div class="testing-actions">{join}{install_button}</div>
+      </article>''')
+    if cards:
+        listing = '<div class="app-grid">\n      ' + '\n      '.join(cards) + '\n    </div>'
+    else:
+        listing = f'<div class="panel testing-empty"><p {label("empty")}</p></div>'
+    copy_json = json.dumps(copy, ensure_ascii=False).replace('<', '\\u003c')
+    return f'''<!doctype html>
+<!-- Generated by scripts/build-details.py from the testing registry and copy. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0B0F14"><meta name="robots" content="index,follow">
+  <title>{title}</title><meta name="description" content="{description}">
+  <link rel="canonical" href="{canonical}"><link rel="icon" type="image/png" href="{logo}">
+  <meta property="og:type" content="website"><meta property="og:title" content="{title}">
+  <meta property="og:description" content="{description}"><meta property="og:url" content="{canonical}">
+  <meta property="og:image" content="{SITE}/{logo}"><meta property="og:image:alt" content="JN86">
+  <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}">
+  <meta name="twitter:description" content="{description}"><meta name="twitter:image" content="{SITE}/{logo}">
+  <link rel="stylesheet" href="assets/style.css?v=10"><link rel="stylesheet" href="assets/pages.css?v=3">
+  <link rel="stylesheet" href="assets/testing.css?v=1">
+  <noscript><style>
+    .site-header .language, .site-header .menu-toggle {{ display: none; }}
+    @media (max-width: 920px) {{
+      .site-header {{ position: static; }}
+      .site-header .mobile-nav {{ display: flex; position: static; flex-wrap: wrap; box-shadow: none; }}
+    }}
+  </style></noscript>
+</head>
+<body>
+{header('', testing=True)}
+<main data-testing-page>
+  <section class="page-hero testing-hero"><div class="wrap">
+    <h1 {label("title")}</h1>
+    <p class="lead" {label("intro")}</p>
+    <p class="testing-purpose" {label("purpose")}</p>
+  </div></section>
+  <section class="testing-section" aria-labelledby="testing-steps"><div class="wrap">
+    <h2 id="testing-steps" {label("steps")}</h2>
+    <ol class="testing-steps">
+      <li><h3 {label("group")}</h3>
+        <p {label("groupApproval")}</p><p {label("account")}</p>
+        <a class="btn primary" href="{TEST_GROUP}" {label("groupAction")}</a>
+      </li>
+      <li><h3 {label("choose")}</h3><p {label("chooseText")}</p></li>
+      <li><h3 {label("use")}</h3><p {label("useText")}</p></li>
+    </ol>
+    <p class="testing-note" {label("browser")}</p>
+  </div></section>
+  <section class="section alt testing-section" aria-labelledby="testing-apps"><div class="wrap">
+    <h2 id="testing-apps" {label("apps")}</h2>
+    {listing}
+  </div></section>
+  <section class="testing-section testing-contact" aria-labelledby="testing-contact"><div class="wrap">
+    <h2 id="testing-contact" {label("contact")}</h2>
+    <p><span {label("contactText")}</span><br>
+      <a class="text-link" href="mailto:jn86apps@outlook.com">jn86apps@outlook.com</a>
+    </p>
+    <p {label("privacyText")}</p>
+    <a class="btn secondary" href="privacy.html" {label("privacy")}</a>
+  </div></section>
+</main>
+<footer><div class="wrap footer"><div><img src="{logo}" alt="JN86" class="footer-logo"><p>Fast. Simple. Reliable.</p></div><p>© <span id="year"></span> JN86 · <span data-i18n="developer">Developer: JN86VI</span></p></div></footer>
+<script type="application/json" id="testingCopy">{copy_json}</script>
+<script src="assets/site.js?v=8"></script><script src="assets/portfolio-v2.js?v=20261127"></script><script src="assets/mobile-menu.js?v=7"></script><script src="assets/testing.js?v=1"></script>
+</body>
+</html>
+'''
+
+
+def add_testing_navigation(source, prefix):
+    def update(match):
+        nav = match[0]
+        if 'data-testing-nav' in nav:
+            return nav
+        apps_link = re.search(r'<a\b[^>]*href="[^"]*(?:apps\.html|#apps)"[^>]*>.*?</a>', nav, re.DOTALL)
+        position = apps_link.end() if apps_link else nav.index('>') + 1
+        return nav[:position] + testing_nav_link(prefix) + nav[position:]
+
+    source = re.sub(r'<nav\b[^>]*class="(?:nav|mobile-nav)"[^>]*>.*?</nav>', update, source, flags=re.DOTALL)
+    source = re.sub(r'(src="(?:\.\./)?assets/mobile-menu\.js)\?v=\d+"', r'\1?v=7"', source)
+    return re.sub(r'(href="(?:\.\./)?assets/style\.css)\?v=\d+"', r'\1?v=12"', source)
+
+
 def privacy_catalog(apps, labels):
     esc = html.escape
     cards = []
@@ -457,7 +604,9 @@ def version_public_scripts(pages):
         html_paths.update((ROOT / folder).glob('*.html'))
     for path in sorted(html_paths):
         source = pages[path] if path in pages else path.read_text()
-        versioned = pattern.sub(lambda match: f'{match[1]}?v={versions[match[2]]}', source)
+        prefix = '' if path.parent == ROOT else '../'
+        versioned = add_testing_navigation(source, prefix)
+        versioned = pattern.sub(lambda match: f'{match[1]}?v={versions[match[2]]}', versioned)
         if versioned != source:
             pages[path] = versioned
 
@@ -482,11 +631,14 @@ def outputs():
         if app['id'] in data['apps'] and app['id'] not in ['unit-converter', 'ott-e', 'fraction-calculator']:
             pages[ROOT / f"privacy/{app['id']}.html"] = privacy_page(app)
     pages[ROOT / 'released.html'] = released_page(apps)
+    registry = json.loads((ROOT / 'assets/testing-apps.json').read_text())
+    testing_copy = json.loads((ROOT / 'assets/testing-copy.json').read_text())
+    pages[ROOT / 'testing.html'] = testing_page(apps, registry, testing_copy)
     namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', namespace)
     sitemap = ET.fromstring((ROOT / 'sitemap.xml').read_text())
     existing = {el.text for el in sitemap.findall(f'{{{namespace}}}url/{{{namespace}}}loc')}
-    for url in [f'{SITE}/released.html', *[f"{SITE}/apps/{app['id']}.html" for app in apps], *[f"{SITE}/privacy/{app['id']}.html" for app in apps if app['id'] in data['apps']]]:
+    for url in [f'{SITE}/released.html', f'{SITE}/testing.html', *[f"{SITE}/apps/{app['id']}.html" for app in apps], *[f"{SITE}/privacy/{app['id']}.html" for app in apps if app['id'] in data['apps']]]:
         if url not in existing:
             entry = ET.SubElement(sitemap, f'{{{namespace}}}url')
             ET.SubElement(entry, f'{{{namespace}}}loc').text = url
