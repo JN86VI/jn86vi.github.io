@@ -170,6 +170,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
   const page = await browser.newPage();
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('response', r => {if (r.status() >= 400 && r.url().startsWith(base)) errors.push(`${r.status()}: ${r.url()}`);});
   const routes = ['index.html','apps.html','released.html',...apps.map(a=>`apps/${a.id}.html`)];
   // Shared navigation/style consumers receive a focused regression check as well.

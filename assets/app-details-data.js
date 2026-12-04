@@ -13,51 +13,35 @@ const appDetails = {
   "labels": {
     "en": {
       "heading": "Features in detail",
-      "units": "Supported units:",
-      "planned": "This app is planned and is not available to download. This page provides preliminary information.",
-      "testing": "The app is being tested. See Availability below for its current download status."
+      "units": "Supported units:"
     },
     "hu": {
       "heading": "A funkciók részletesen",
-      "units": "Támogatott egységek:",
-      "planned": "Az alkalmazás tervezett, még nem tölthető le. Ez az oldal előzetes tájékoztatást ad.",
-      "testing": "Az alkalmazás tesztelés alatt áll. A jelenlegi elérhetőséget az oldal alján találod."
+      "units": "Támogatott egységek:"
     },
     "de": {
       "heading": "Funktionen im Detail",
-      "units": "Unterstützte Einheiten:",
-      "planned": "Diese App ist geplant und noch nicht zum Download verfügbar. Diese Seite enthält vorläufige Informationen.",
-      "testing": "Die App wird getestet. Den aktuellen Downloadstatus findest du unten unter Verfügbarkeit."
+      "units": "Unterstützte Einheiten:"
     },
     "es": {
       "heading": "Funciones en detalle",
-      "units": "Unidades admitidas:",
-      "planned": "Esta aplicación está prevista y aún no se puede descargar. Esta página ofrece información preliminar.",
-      "testing": "La app está en pruebas. Consulta su disponibilidad actual al final de la página."
+      "units": "Unidades admitidas:"
     },
     "fr": {
       "heading": "Les fonctions en détail",
-      "units": "Unités disponibles :",
-      "planned": "Cette application est à l’état de projet et ne peut pas encore être téléchargée. Cette page fournit des informations préliminaires.",
-      "testing": "L’application est en cours de test. Consultez sa disponibilité actuelle en bas de page."
+      "units": "Unités disponibles :"
     },
     "pt-BR": {
       "heading": "Funções em detalhe",
-      "units": "Unidades disponíveis:",
-      "planned": "Este aplicativo está em fase de planejamento e ainda não está disponível para download. Esta página apresenta informações preliminares.",
-      "testing": "O app está em testes. Consulte a disponibilidade atual no fim da página."
+      "units": "Unidades disponíveis:"
     },
     "pl": {
       "heading": "Funkcje szczegółowo",
-      "units": "Obsługiwane jednostki:",
-      "planned": "Aplikacja jest planowana i nie można jej jeszcze pobrać. Ta strona zawiera wstępne informacje.",
-      "testing": "Aplikacja jest testowana. Aktualną dostępność znajdziesz na dole strony."
+      "units": "Obsługiwane jednostki:"
     },
     "it": {
       "heading": "Le funzioni in dettaglio",
-      "units": "Unità disponibili:",
-      "planned": "L’app è in fase di progettazione e non è ancora disponibile per il download. Questa pagina fornisce informazioni preliminari.",
-      "testing": "L’app è in fase di test. Consulta la disponibilità attuale in fondo alla pagina."
+      "units": "Unità disponibili:"
     }
   },
   "apps": {

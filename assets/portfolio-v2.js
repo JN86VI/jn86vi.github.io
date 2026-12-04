@@ -1,5 +1,4 @@
-// Public app presentations from the current canonical JN86 AppSpecs.
-// Public status policy: owner requests; Ott e! and Unit Converter released, FC, ADT, MC and Mini Games coming soon (2026-11-24).
+// Public portfolio copy. Verify a production launch before adding detailed marketing.
 const APP_STATUSES = Object.freeze(['creating', 'soon', 'released']);
 
 // URL shape is checked here. Public production availability must be verified
@@ -2083,7 +2082,7 @@ for (const app of portfolioApps) {
   if (app.playUrl !== null && !isPlayStoreUrl(app.playUrl)) throw new Error(`Invalid Play URL: ${app.id}`);
   for (const lang of L) {
     const copy = app.copy[lang];
-    if (!copy?.summary || !copy.overview || copy.features.length !== 4 || copy.features.some(v => !v)) {
+    if (!copy?.summary) {
       throw new Error(`Missing app translation: ${app.id}/${lang}`);
     }
   }
