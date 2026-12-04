@@ -4,26 +4,16 @@ Static GitHub Pages website for JN86VI, with 42 app presentations in eight
 languages: English, Hungarian, German, Spanish, French, Brazilian Portuguese,
 Polish and Italian.
 
-Content authority: the current JN86 App Portfolio and Roadmap, Design Guide
-and each app’s canonical Functional Specification in the separate JN86 repo.
-Ott e!, Unit Converter and Age & Date Toolkit are Available. Fraction
-Calculator, Material Calculator and Mini Games are Coming soon. The other
-36 apps are In the works.
-Ott e!'s public production listing was verified without a tester account on
-2026-11-02: [Ott e! on Google Play](https://play.google.com/store/apps/details?id=hu.jn86.otte).
-Its closed test has ended according to the owner's publication update.
-Unit Converter's public listing was verified without cookies or a signed-in
-account on 2026-11-10: [Unit Converter on Google Play](https://play.google.com/store/apps/details?id=hu.jn86.unitconverter).
-Age & Date Toolkit 0.8.1 (17) launched on 2026-11-27, as confirmed by the
-owner. Its public listing was checked without a tester account on that date.
-[Age & Date Toolkit on Google Play](https://play.google.com/store/apps/details?id=hu.jn86.agedatetoolkit).
-Fraction Calculator remains in closed testing and has no public Play link.
-No release date is promised for the remaining apps.
-The separate product-stage field distinguishes the six implemented apps from
-the other 36 planned apps. The site hides it for released apps. Mini Games uses
-a localized review notice while Google Play reviews its closed test release.
-Material Calculator uses the Coming soon status and the In development
-stage with no public Play link.
+Public copy follows the owner’s production release record and the public Google
+Play listing. Ott e!, Unit Converter and Age & Date Toolkit are available on
+[Google Play](https://play.google.com/store/apps/dev?id=8533847169571511478).
+Fraction Calculator, Material Calculator and Mini Games are in closed testing.
+The other 36 apps are in the works.
+
+Public production checks were recorded for [Ott e!](https://play.google.com/store/apps/details?id=hu.jn86.otte)
+on 2026-11-02, [Unit Converter](docs/JN86_Web_UC_Nyilvanos_Megjelenes_20261110_01a1c500.md)
+on 2026-11-10 and [Age & Date Toolkit](docs/JN86_ADT_WEB_01_Zarojelentes_20261127.md)
+on 2026-11-27.
 
 `assets/portfolio-v2.js` contains names, statuses and all eight translations.
 Cards, detail pages, the home showcase, all four home counters and the Contact
@@ -52,20 +42,29 @@ Material Calculator. The home showcase includes only `soon`. The
 localized empty state is used when there are no released apps. The full
 portfolio retains every app with its own current status.
 
-To publish an app after its actual public production launch, set its status to
-`released` and set the optional `playUrl` to its verified public Google Play
-listing. Regenerate the pages. That same data activates the released catalog,
-the Available badge, detail-page availability and Play links. A released app
-without a URL is listed without a Play button. Creating/Coming soon apps do
-not expose a Play button, even if a URL is supplied.
+## Public app descriptions
 
-Verify the listing without a tester account before adding it. Use the
-[official store-listing URL format](https://developer.android.com/distribute/marketing-tools/linking-to-google-play).
-Do not derive a URL from a package name, use opt-in/internal-test URLs, or
-mark an app released from asset/build/test readiness alone. URL syntax checks
-reject non-Play origins, testing paths, credentials and redirects; they do
-not establish public production availability. Keep `playUrl: null` when no
-verified public URL is available.
+Before a confirmed Google Play production launch, use the app name, icon,
+current status and a short user-facing summary in all eight languages. Give a
+familiar use case or describe what the player is trying to do, so the reader
+can picture the app in a sentence or two. Apply this rule to cards, detail pages, metadata,
+downloadable data, artwork, repository documentation and tests. Keep detailed
+plans, workflows, algorithms, limits and planned purchase conditions private.
+Review the meaning of each translation, including brief sentences that could
+still disclose a product rule or promise an unconfirmed feature.
+Keep the information people need to join a test or understand a privacy policy.
+
+Confirm production availability against the owner’s release record **and**
+the public listing viewed without tester access. Tests of any kind, approval,
+pre-registration or a store URL alone do not establish production release.
+If records conflict, use the short description and report the discrepancy.
+The testing register is independent of the public status.
+
+After confirmation, set `status` to `released` and supply the verified
+`playUrl` using the [official listing URL format](https://developer.android.com/distribute/marketing-tools/linking-to-google-play).
+A short summary can remain after launch. Write any longer marketing copy
+separately, from features available to users in production. Review each
+translation. Do not stage future copy in public sources, PRs or fixtures.
 
 After changing app copy, regenerate pages with `python3 scripts/build-details.py`.
 Serve the root directory with a static HTTP server. There is no bundler or
@@ -75,17 +74,17 @@ Playwright available; set `BASE_URL` to the preview or live URL and optionally
 runs data, source and local-link checks without a browser. `OUTPUT_DIR` can
 save the browser validation report and screenshots outside the repository.
 
-`assets/app-details.json` supplies detailed, app-specific function explanations
-in all eight languages. The generated `app-details-data.js`, scoped
-`app-details.js` and `app-details.css` render the descriptions with native
-expandable sections. The generator requires all 42 descriptions. Planned
-pages identify their planned availability; descriptions must be checked
-against actual implementations before launch.
+`assets/portfolio-v2.js` holds the shared summaries. A pre-release translation
+has only `summary`. An optional overview and feature list can be added after launch.
+`assets/app-details.json` holds optional expanded sections for released apps.
+The generator rejects detail records for other apps, unexpected marketing fields
+and marketing material in records reserved for privacy. It generates English
+HTML and the matching JavaScript data. A status change alone adds no detail.
 Ott e!'s optional `safety` entry supplies its screen/device damage warning
 in all eight languages. Released detail pages hide the testing notice.
 The production Play CTA uses the existing shared component on the app detail,
 full portfolio and released catalog pages. The home showcase remains Coming
-soon only and links to the released catalog. Both released apps' help pages
+soon only and links to the released catalog. The two existing app help pages
 reflect their public availability in all eight languages.
 `assets/app-pages.json` and its generated data supply the general privacy
 content and the localized closed-testing availability notice.
@@ -105,27 +104,10 @@ language selector and mobile menu. Regenerate it with
 source/output parity. ADT portfolio status and app-detail copy are separate
 and do not supply this privacy policy.
 
-`assets/privacy-material-calculator.json` uses the same dedicated renderer for
-MC's approved V1 privacy policy, including local presets/settings, Android
-backup, AdMob, UMP, Play Billing and external services. It identifies the final
-`hu.jn86.materialcalculator` package. The owner's 2026-11-11 decision makes the
-approved V1 behavior the policy authority; preview readiness is recorded in the
-Android implementation report, not the public policy. Reconcile actual M2-B
-differences through targeted policy updates before release. Regenerate with
-`python3 scripts/build-details.py --app material-calculator`.
-ADT's generated page remains unchanged.
-
-The 2026-11-13 MC update follows the approved UI-39–44 / MC-FUNC-02 supplement:
-manual project saving, material totals, shopping lists, PDF and complete backup.
-`assets/privacy-material-calculator.json` also covers these data flows while
-preserving Ads, UMP, Billing and external-service disclosures. Match the final
-Android implementation and Play Data Safety declaration before app release.
-
-`assets/privacy-mini-games.json` uses the same dedicated renderer for the approved
-first-version Mini Games policy. It covers local saves and statistics, Android
-backup and device transfer, AdMob, UMP, Play Billing and external support. It
-also describes the on-device banner diagnostics in version 1.0.0. The Coming
-soon entry links to the dedicated policy for `hu.jn86.minigames`.
+Material Calculator and Mini Games also have dedicated eight-language legal
+sources under `assets/privacy-*.json`. Keep the approved disclosures about
+data, permissions, providers, retention and purchases when editing marketing.
+The other privacy pages use the existing general or preliminary template.
 
 The Unit Converter holiday notice on the homepage and app detail shares
 `assets/uc-holiday.js` and `assets/uc-holiday.css`. Both notices display the approved Play
@@ -135,9 +117,7 @@ the offer without a numeric price or discount percentage. The homepage
 notice links to Unit Converter details.
 Run `tests/validate-web-20261121.cjs` against the local server or `BASE_URL` for
 eight-language responsive checks, UTC cutoff simulation, JavaScript-disabled
-views and Mini Games policy navigation. The November 13 UC/MC test pins
-that publication's scope. Replay it against the corresponding historical
-tree to check that deployment.
+views and Mini Games policy navigation.
 
 ## Android closed testing
 
@@ -157,34 +137,28 @@ fields:
 | `optInUrl` | The verified web opt-in link copied from the approved track in Play Console. The accepted format is `https://play.google.com/apps/testing/<package>`. Use `null` while awaiting the link. |
 | `installUrl` | Optional verified Google Play installation link for the same app, in the `https://play.google.com/store/apps/details?id=<package>` format. Use `null` until verified. |
 
-For Mini Games use the original Alpha track after the group change has been
-approved. Set the confirmed links and `active` in the register, then run
-`python3 scripts/build-details.py` and `python3 scripts/build-details.py --check`.
-A missing or invalid opt-in URL suppresses the app card. A missing or invalid
-installation URL suppresses the installation button. These checks cover URL
-format. The owner verifies the track and links with an eligible tester before
-activation, and approves publication. Test the preview with
-`tests/validate-testing.cjs` using the browser environment described above.
+After an owner-confirmed change to test access, update the register and run
+the generator and its `--check` option. A missing or invalid opt-in URL suppresses
+the app card. A missing or invalid installation URL suppresses its installation
+button. The owner verifies access with an eligible tester. Run
+`tests/validate-testing.cjs` to check the published instructions and links.
 
 The privacy catalog links to all 42 dedicated pages. Inventory, checkpoints
 and the Hungarian closeout report are under `docs/w7-portfolio/`.
 The validator checks full content localization on every app/privacy route,
 in addition to portfolio, icons, navigation, links and lifecycle behavior.
 
-The 2026-10-12 description coverage, source pins, per-app checkpoints and
-validation evidence are under `docs/details-restoration-20261012/`. Run
-`tests/validate-detail-content.cjs` for all 42 descriptions in eight languages
-at three widths. It also checks native section keyboard behavior, localization
-without changing expanded state and the current public function anchors.
-The October file hashes in that evidence directory describe the original
-restoration. `REPORT_DIR` optionally saves per-app reports.
+Run `tests/validate-detail-content.cjs` for the public copy and expanded
+sections. It checks localized rendering, keyboard operation and the absence
+of detailed markup or data requests on pre-release app pages.
+`REPORT_DIR` optionally saves per-app reports outside the website.
+Historical receipts refer to their original publication dates.
 
-The 17 planned additions use localized names from the source title register. Their individual privacy URLs use the optional `preliminary` mode in `assets/app-pages.json`. Each page states its purpose, planning status, contact and publication date in all eight languages. Replace that notice at the same URL after verifying the actual app before release.
+The 17 planned additions retain their approved English display names in every language. Their individual privacy URLs use the optional `preliminary` mode in `assets/app-pages.json`. Each page states its purpose, planning status, contact and publication date in all eight languages. Replace that notice at the same URL after verifying the actual app before release.
 
-The generator also builds the English catalog cards, privacy links and home counters. Run `python3 tests/validate-web-42.py` for the pinned legacy content, new-name and icon checks, sitemap and negative controls. The [handoff and route list](docs/web-42-20261130/Jelentes.md) records the publication checks.
+The generator also builds the English catalog cards, privacy links and home counters. Run `python3 tests/validate-web-42.py` for catalog, publication-policy, icon, sitemap and negative checks. The [handoff and route list](docs/web-42-20261130/Jelentes.md) records the publication checks.
 
 `tests/validate-web-42.cjs` checks the served pages in Chrome, including the
 English pages with scripting disabled. Set `BASE_URL` to the preview or Pages
-root. An optional `BASELINE_URL` pointing to the original website additionally
-compares visible text, metadata, links and images in 400 legacy route/language
-combinations. Set `OUTPUT_DIR` to a directory outside the site to retain screenshots.
+root. An optional `BASELINE_URL` for a matching publication compares legacy
+route content against that same version. Set `OUTPUT_DIR` to a directory outside the site to retain screenshots.

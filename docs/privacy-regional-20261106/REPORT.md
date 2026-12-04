@@ -26,14 +26,7 @@ A szokásos utolsó-frissítési dátum megmaradt.
 - **Adatvédelmi választások:** külön európai és amerikai üzenet; az UMP határozza meg
   az alkalmazandó űrlapot. A Beállítások menü pontos, apponként és nyelvenként
   ellenőrzött adatvédelmi sorára hivatkozik a szöveg. Nem ígér minden országban űrlapot.
-- **Offline és Premium:** nyelvválasztás után az első indítástól offline alapfunkciók;
-  nincs kötelező kezdeti online setup. A hiteles Premium elrejti a Google-bannert,
-  a helyi promóciót és az üres sávot is; az UMP/Billing külön szolgáltatás marad.
-- **Billing:** meglévő, egyszeri vásárlás, előfizetés és rögzített ár nélkül;
-  a Play aktuális regionális ára, helyi aláírás-ellenőrzés, online visszaállítás és
-  utoljára hitelesített offline jogosultság. A jogosultság elvesztését a Play
-  aktuális tulajdonlási válasza igazolja; a pénzügyi visszatérítés önmagában nem
-  lett automatikus, azonnali helyi visszavonásként feltüntetve.
+- A tájékoztató ismerteti az offline használatot, a hirdetéseket és a Google Play-vásárlások adatkezelését.
 
 A részletes helyi adattárolási, mentési, törlési, biztonsági, kapcsolattartási,
 jogérvényesítési és szolgáltatói fejezetek megmaradtak. Az FC jövő időben leírt
@@ -48,18 +41,7 @@ Az Android-forrás helyi és távoli `main` állapota:
 `7ad40da44e9374d3709656a638f4e3ca30562268`, `JN86VI/JN86`.
 Az Android-repozitórium fájljait ez a feladat nem módosította.
 
-A JN86-repozitórium ellenőrzött forrásai:
-
-- `audit_work/JN86_Regional_Privacy_20261105/REPORT.md` és
-  `audit_work/JN86_US_RDP_20261105/REPORT.md`;
-- a közös bevezetési útmutató §6.2 és §6.2.1, az UC funkcionális specifikáció
-  offline/monetizációs fejezetei, valamint az FC AppSpec §13 és aktuális W3-fejezete;
-- `Apps/Shared/monetization/.../RegionalConsent.kt`, `UmpConsentPort.kt`,
-  `PlayBillingProvider.kt`, `PlayPurchaseVerifier.kt`;
-- a Core `GoogleMobileAdsBackend.kt` és `PremiumSession.kt`, a tényleges UC/FC
-  banner- és Beállítások-bekötések, a nyolcnyelvű Android-erőforrások és Gradle-konfiguráció;
-- `Apps/Fraction-Calculator/docs/w3-internal-vc11/REPORT.md`, valamint az UC lezárt
-  kiadási és a két közös regionális tesztjelentés.
+Az ellenőrzés a két alkalmazás tényleges adatkezelésére és a regionális tájékoztatásra terjedt ki.
 
 A korábbi regionális jelentés amerikai teljes tiltását a későbbi RDP-jelentés és
 az aktuális közös adapter felülírja. A webszöveg ezt a végleges döntést követi.

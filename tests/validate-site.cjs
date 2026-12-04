@@ -35,10 +35,10 @@ for (const app of apps) {
   const entry = appPages.apps[app.id];
   assert.equal(app.productStage, inDevelopment.has(app.id) ? 'development' : 'planned');
   assert.equal(entry.planned, !inDevelopment.has(app.id));
-  assert.deepEqual(Object.keys(entry.copy).sort(), [...locales].sort());
+  if (entry.copy) assert.deepEqual(Object.keys(entry.copy).sort(), [...locales].sort());
   assert(fs.existsSync(path.join(root, 'privacy', `${app.id}.html`)), `${app.id}: missing privacy page`);
   for (const locale of locales) {
-    const fields = entry.privacyMode === 'preliminary' ? ['purpose'] : ['workflow', 'limits', 'data', 'permissions', 'plans'];
+    const fields = entry.privacyMode === 'preliminary' ? ['purpose'] : entry.copy ? ['data', 'permissions'] : [];
     for (const key of fields) {
       assert(entry.copy[locale][key]?.trim().length >= 15, `${app.id}/${locale}/${key}`);
       if (locale !== 'en') assert.notEqual(entry.copy[locale][key], entry.copy.en[key]);
@@ -118,7 +118,9 @@ for (const app of apps) {
   assert.deepEqual(Object.keys(app.copy).sort(), [...locales].sort());
   for (const lang of locales) {
     const copy = app.copy[lang];
-    assert(copy.summary && copy.overview && copy.features.length === 4);
+    assert(copy.summary);
+    if (app.status === 'released' && copy.overview) assert(copy.features.length > 0);
+    else assert.deepEqual(Object.keys(copy), ['summary']);
     assert(!jargon.test(JSON.stringify(copy)), `${app.id}/${lang}: internal terminology`);
     assert(!oldDate.test(JSON.stringify(copy)), `${app.id}/${lang}: obsolete date`);
     if (lang !== 'en') assert.notEqual(copy.summary, app.copy.en.summary);
@@ -168,6 +170,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
   const page = await browser.newPage();
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('response', r => {if (r.status() >= 400 && r.url().startsWith(base)) errors.push(`${r.status()}: ${r.url()}`);});
   const routes = ['index.html','apps.html','released.html',...apps.map(a=>`apps/${a.id}.html`)];
   // Shared navigation/style consumers receive a focused regression check as well.
@@ -204,7 +207,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
               const locale = document.documentElement.lang;
               const id = document.body.dataset.app || document.body.dataset.policyApp;
               if (id) {
-                const copy = appPages.apps[id].copy[locale];
+                const copy = appPages.apps[id].copy?.[locale];
                 const labels = appPages.labels[locale];
                 for (const el of document.querySelectorAll('[data-detail]')) {
                   if (el.textContent !== copy[el.dataset.detail]) problems.push(el.dataset.detail);
@@ -301,15 +304,17 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
           if (app) {
             assert.equal(await page.locator('h1').innerText(),app.name);
             assert.equal(await page.locator('[data-app-summary]').innerText(),app.copy[lang].summary);
-            assert.equal(await page.locator('[data-app-overview]').innerText(),app.copy[lang].overview);
-            assert.deepEqual(await page.locator('[data-app-features] li').allTextContents(),app.copy[lang].features);
+            if (app.copy[lang].overview) {
+              assert.equal(await page.locator('[data-app-overview]').innerText(),app.copy[lang].overview);
+              assert.deepEqual(await page.locator('[data-app-features] li').allTextContents(),app.copy[lang].features);
+            } else {
+              assert.equal(await page.locator('[data-app-overview], [data-app-features], [data-content-item]').count(),0);
+            }
             assert.equal(await page.locator('[data-app-status]').textContent(),await page.evaluate(([l,status])=>ui[l]['status_'+status],[lang,app.status]));
             assert.equal(await page.locator('[data-app-availability]').textContent(),await page.evaluate(([l,id,status])=>{
               const current = apps.find(a=>a.id===id);
               if (current.showDevelopmentStatus === false) return '';
-              if (current.productStage === 'planned' && status === 'creating' && current.copy[l].availability) return current.copy[l].availability;
               const entry = appPages.apps[id];
-              if (status === 'soon' && entry.copy[l].reviewNotice) return entry.copy[l].reviewNotice;
               return status === 'soon' && entry.closedTesting ? appPages.labels[l].soon : ui[l][appAvailabilityKey(status)];
             },[lang,app.id,app.status]));
             assert.equal(await page.locator('meta[name="description"]').getAttribute('content'),app.copy[lang].summary);

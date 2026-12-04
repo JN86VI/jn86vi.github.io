@@ -40,7 +40,7 @@ A meglévő publikus Készül/Hamarosan/Megjelent modell és a csak Hamarosan ap
 
 A Master Index, az Approved Portfolio és a két aktív app kanonikus specifikációja az elsődleges authority. A további 23 AppSpec még Draft/WORK: a végleges Product Approved hiány **NYITOTT az appoknál**, nem új webpublikálási kapu. A nyilvános ismertetés a dokumentált, owner által a portfólióba átvett terveket közli, minden érintett oldalon tervezettként. Nem állít kész implementációt. A [catalog.json](catalog.json) minden forrás útját, fizikai verzióját, SHA-256-át és approval-státuszát rögzíti.
 
-Minden app külön használati lépéseket, gyakorlati példát, korlátot, helyi adatot, jogosultságot és első-változatos határt kapott. A reklámmentes Dialer, modulvásárlásos Workout és három kamerafelismeréses Meal Planner külön modell. A mérőappok nem ígérnek tanúsított pontosságot; a recipe és edzésanyag szakértői/validációs hiánya látható. A törlés helyi fájlra, exportra, rendszermentésre és szolgáltatói rekordra eltérően vonatkozik; nincs teljes automatikus erasure vagy kitalált megőrzési napérték.
+A korabeli ellenőrzés az alkalmazások leírásaira és az adatvédelmi tájékoztatókra is kiterjedt.
 
 UC privacy: a G06 egyszer futott, mind a nyolc nyelven, aktív UMP/Ads/Billing szöveggel. P03 óvatossági owner-IGEN szerepel, a Google-besorolás továbbra nem igazolt. Az eredeti jogi, kapcsolati és helyi adatkezelési szöveg megmaradt; a szolgáltatói rész egészíti ki. [G06 rekord](uc-privacy-g06.json). Ott e! privacy tartalma és byte-hashe változatlan. Arculat, ikonok, navigáció és CSS nem lett újratervezve; képgenerálás nem történt.
 

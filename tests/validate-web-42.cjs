@@ -15,7 +15,7 @@ const mime = {html:/text\/html/i, css:/text\/css/i, js:/(?:javascript|ecmascript
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const pathFor = process.env.BROWSER_PATH || '/usr/bin/google-chrome';
 const labels = JSON.parse(fs.readFileSync(path.join(__dirname,'../assets/app-pages.json'),'utf8'));
-const content = JSON.parse(fs.readFileSync(path.join(__dirname,'../assets/app-details.json'),'utf8'));
+
 const errors = [];
 
 function observe(page) {
@@ -96,7 +96,7 @@ async function legacyContent(page) {
           await page.selectOption('#languageSelect',lang);
           assert.equal(await page.locator('h1').textContent(),row.names.en);
           assert.equal(await page.locator('[data-app-summary]').textContent(),labels.apps[row.slug].copy[lang].purpose);
-          assert.equal(await page.locator('[data-app-availability]').textContent(),content.labels[lang].planned);
+          assert.equal(await page.locator('[data-app-availability]').textContent(),await page.evaluate(l => ui[l].availability_text, lang));
           assert.equal(await page.locator('a[href*="play.google.com"]').count(),0);
           const image = page.locator('.detail-icon');
           assert(await image.evaluate(e=>e.complete && e.naturalWidth===512));
@@ -182,7 +182,7 @@ async function legacyContent(page) {
       await visit(plain,'apps/'+row.slug+'.html');
       assert.equal(await plain.locator('h1').textContent(),row.names.en);
       assert.equal(await plain.locator('[data-app-summary]').textContent(),labels.apps[row.slug].copy.en.purpose);
-      assert.equal(await plain.locator('[data-content-item]').count(),4);
+      assert.equal(await plain.locator('[data-content-item], [data-app-features]').count(),0);
       assert.equal(await plain.locator('[data-app-stage]').textContent(),'Planned');
       await plain.locator('main a[href="../privacy/'+row.slug+'.html"]').click();
       assert.equal(await plain.locator('[data-policy-name]').textContent(),row.names.en);
