@@ -1,8 +1,20 @@
 [
   {
     "appId": "mini-games",
-    "active": false,
-    "optInUrl": null,
-    "installUrl": null
+    "active": true,
+    "optInUrl": "https://play.google.com/apps/testing/hu.jn86.minigames",
+    "installUrl": "https://play.google.com/store/apps/details?id=hu.jn86.minigames"
+  },
+  {
+    "appId": "material-calculator",
+    "active": true,
+    "optInUrl": "https://play.google.com/apps/testing/hu.jn86.materialcalculator",
+    "installUrl": "https://play.google.com/store/apps/details?id=hu.jn86.materialcalculator"
+  },
+  {
+    "appId": "fraction-calculator",
+    "active": true,
+    "optInUrl": "https://play.google.com/apps/testing/hu.jn86.fractioncalculator",
+    "installUrl": "https://play.google.com/store/apps/details?id=hu.jn86.fractioncalculator"
   }
 ]
