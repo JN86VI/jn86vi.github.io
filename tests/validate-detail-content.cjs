@@ -48,6 +48,7 @@ if (process.env.STATIC_ONLY === '1') {
   const errors = [];
   const base = process.env.BASE_URL || 'http://127.0.0.1:8766/';
   page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('response', r => {if (r.url().startsWith(base) && r.status() >= 400) errors.push(`${r.status()}: ${r.url()}`);});
   try {
     for (const id of ids) {
@@ -61,7 +62,23 @@ if (process.env.STATIC_ONLY === '1') {
           await page.waitForFunction(l => document.documentElement.lang === l, lang);
           const issues = await page.evaluate(([id,lang]) => {
             const issues = [];
+            const record = apps.find(app => app.id === id);
+            const summary = record.copy[lang].summary;
+            if (document.querySelector('[data-app-summary]').innerText !== summary ||
+                document.querySelector('meta[name="description"]').content !== summary ||
+                document.querySelector('meta[property="og:description"]').content !== summary) issues.push('summary');
+            if (document.documentElement.scrollWidth > innerWidth + 1) issues.push('horizontal overflow');
+            if (document.querySelectorAll('h1').length !== 1) issues.push('heading hierarchy');
+            const hasDetails = document.querySelector('script[src*="/app-details-data.js"]') !== null;
+            if (record.status !== 'released') {
+              if (hasDetails || document.querySelector('[data-app-overview], [data-app-features], [data-content-item], [data-app-gallery]'))
+                issues.push('pre-release detailed content');
+              return issues;
+            }
+            if (!hasDetails) return issues;
             const expected = appDetails.apps[id];
+            if (document.querySelector('[data-content-heading]').textContent !== appDetails.labels[lang].heading)
+              issues.push('description heading');
             const labels = appDetails.labels[lang];
             for (const section of expected.sections) {
               const node = document.querySelector(`[data-content-section="${section.id}"]`);
