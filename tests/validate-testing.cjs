@@ -68,6 +68,15 @@ async function localizedPage(page, lang) {
   assert.equal(await groups.count(), 1);
   assert.equal(await groups.getAttribute('href'), group);
   assert(await groups.isVisible());
+  const notice = page.locator('.testing-steps li:first-child a + .testing-group-notice');
+  assert.equal(await notice.count(), 1);
+  assert(await notice.isVisible());
+  assert.equal(await notice.locator('strong').textContent(), copy[lang].groupNoticeTitle);
+  assert.equal(await notice.locator('span').textContent(), copy[lang].groupNotice);
+  const buttonBox = await groups.boundingBox();
+  const noticeBox = await notice.boundingBox();
+  assert(noticeBox.y >= buttonBox.y + buttonBox.height);
+  assert(noticeBox.y - buttonBox.y - buttonBox.height <= 24, `${lang}: group notice separated from button`);
   assert.deepEqual(await page.locator('main').innerText().then(s => s.match(/[\w.+-]+@[\w.-]+\.[a-z]+/gi)), [support]);
   assert.equal(await page.locator('main a[href^="mailto:"]').getAttribute('href'), 'mailto:' + support);
   assert.equal(await page.locator('main a[data-testing-text="privacy"]').getAttribute('href'), 'privacy.html');

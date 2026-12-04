@@ -54,6 +54,22 @@
   margin-top: 16px;
 }
 
+.testing-steps .testing-group-notice {
+  margin: 14px 0 0;
+  padding: 14px 16px;
+  border: 1px solid #735438;
+  border-inline-start: 3px solid #ffc883;
+  border-radius: 12px;
+  background: #1d1915;
+  color: var(--text);
+}
+
+.testing-group-notice strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #ffc883;
+}
+
 [data-testing-page] .btn.primary {
   background: #1269ca;
   text-align: center;
