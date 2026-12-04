@@ -119,6 +119,30 @@ Run `tests/validate-web-20261121.cjs` against the local server or `BASE_URL` for
 eight-language responsive checks, UTC cutoff simulation, JavaScript-disabled
 views and Mini Games policy navigation.
 
+## Android closed testing
+
+`testing.html` is the permanent testing page. The generator builds an English
+HTML page and adds the route to the shared navigation and sitemap. Localized
+instructions live in `assets/testing-copy.json`. App names, artwork and
+summaries come from the portfolio. Public app availability and public store
+links continue to use the portfolio's own fields.
+
+Maintain test availability in `assets/testing-apps.json`. Each entry has these
+fields:
+
+| Field | Value |
+| --- | --- |
+| `appId` | An existing portfolio ID, used once in this register. |
+| `active` | `true` after the owner confirms the Google Group can access the active closed test. Set it to `false` when the test ends or access is paused. |
+| `optInUrl` | The verified web opt-in link copied from the approved track in Play Console. The accepted format is `https://play.google.com/apps/testing/<package>`. Use `null` while awaiting the link. |
+| `installUrl` | Optional verified Google Play installation link for the same app, in the `https://play.google.com/store/apps/details?id=<package>` format. Use `null` until verified. |
+
+After an owner-confirmed change to test access, update the register and run
+the generator and its `--check` option. A missing or invalid opt-in URL suppresses
+the app card. A missing or invalid installation URL suppresses its installation
+button. The owner verifies access with an eligible tester. Run
+`tests/validate-testing.cjs` to check the published instructions and links.
+
 The privacy catalog links to all 42 dedicated pages. Inventory, checkpoints
 and the Hungarian closeout report are under `docs/w7-portfolio/`.
 The validator checks full content localization on every app/privacy route,
