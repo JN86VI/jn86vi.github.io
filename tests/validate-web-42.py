@@ -74,11 +74,28 @@ def load_state():
     paths.update(r['web_asset'] for r in asset('icon-inventory')['apps'])
     return dict(records=records, details=asset('app-details')['apps'], pages=asset('app-pages'),
                 icons=asset('icon-inventory')['apps'],
-                hashes={p: sha256((ROOT/p).read_bytes()).hexdigest() for p in paths if (ROOT/p).is_file()},
+                hashes={p: protected_digest(p) for p in paths if (ROOT/p).is_file()},
                 html={f'{folder}/{p.name}': p.read_text() for folder in ('apps', 'privacy') for p in (ROOT/folder).glob('*.html')},
                 privacyCatalog=Document((ROOT/'privacy.html').read_text()).links,
                 appCatalog=Document((ROOT/'apps.html').read_text()).links,
                 sitemap=[e.text for e in ET.parse(ROOT/'sitemap.xml').iterfind('.//{*}loc')])
+
+
+def protected_digest(path):
+    content = (ROOT / path).read_bytes()
+    if path.endswith('.html'):
+        # Compare byte-for-byte after removing the approved shared menu addition.
+        def strip_testing_link(match):
+            return re.sub(rb'<a href="(?:\.\./)?testing\.html" data-testing-nav>Testing</a>', b'', match[0])
+
+        content = re.sub(rb'<nav\b[^>]*class="(?:nav|mobile-nav)"[^>]*>.*?</nav>', strip_testing_link, content, flags=re.DOTALL)
+        old_version = b'2' if path == 'privacy/ott-e.html' else b'6'
+        content = re.sub(rb'(src="(?:\.\./)?assets/mobile-menu\.js\?v=)7(")',
+                         lambda match: match[1] + old_version + match[2], content)
+        old_style = {'privacy/ott-e.html': b'4', 'index.html': b'11'}.get(path, b'10')
+        content = re.sub(rb'(href="(?:\.\./)?assets/style\.css\?v=)12(")',
+                         lambda match: match[1] + old_style + match[2], content)
+    return sha256(content).hexdigest()
 
 
 def validate(state):
@@ -97,7 +114,7 @@ def validate(state):
         require(digest(value) == FIXTURE['legacyDigests'][role], 'legacy-' + role, role)
     for path, expected in FIXTURE['protectedFiles'].items():
         require(state['hashes'].get(path) == expected, 'legacy-file', path)
-    urls = list(FIXTURE['legacySitemapUrls'])
+    urls = [*FIXTURE['legacySitemapUrls'], SITE + 'testing.html']
     by_id = {a['id']: a for a in records}
     icon_by_id = {icon['app_id']: icon for icon in state['icons']}
     summaries = set()
@@ -144,7 +161,7 @@ def validate(state):
                 require('data-policy-shared=' not in state['html'][route] and not BANNER.search(text), 'inherited-policy', route)
                 require(all(t in doc.links for t in ('mailto:jn86apps@outlook.com','../contact.html',f'../apps/{slug}.html','../privacy.html')), 'privacy-links', route)
     require(len(set(i['sha256'] for i in state['icons'])) == 42, 'unique-icons', '42 independent artwork files')
-    require(Counter(state['sitemap']) == Counter(urls), 'sitemap', 'original and 34 new unique URLs')
+    require(Counter(state['sitemap']) == Counter(urls), 'sitemap', 'original URLs, portfolio additions and testing')
 
 
 def negative_controls(state):
@@ -171,6 +188,7 @@ def negative_controls(state):
         ('old icon replaced','legacy-file', lambda s: s['hashes'].update({old_icon:s['hashes'][new_icon]})),
         ('duplicate sitemap URL','sitemap', lambda s: s['sitemap'].append(SITE+f'privacy/{slug}.html')),
         ('missing sitemap URL','sitemap', lambda s: s['sitemap'].remove(SITE+f'apps/{slug}.html')),
+        ('missing testing sitemap URL','sitemap', lambda s: s['sitemap'].remove(SITE+'testing.html')),
     ]
     for name, key, mutate in cases:
         damaged = deepcopy(state)
