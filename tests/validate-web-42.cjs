@@ -107,6 +107,7 @@ async function legacyContent(page) {
         await page.selectOption('#languageSelect','hu');
         await snap(page,row.slug+'-'+width);
         await page.locator('main a[href="../privacy/'+row.slug+'.html"]').click();
+        await page.waitForLoadState('load');
         assert.equal(new URL(page.url()).pathname,'/privacy/'+row.slug+'.html');
         for (const lang of langs) {
           await page.selectOption('#languageSelect',lang);
@@ -129,6 +130,7 @@ async function legacyContent(page) {
           await snap(page,row.slug+'-privacy-'+width);
         }
         await page.locator('main a[href="../apps/'+row.slug+'.html"]').click();
+        await page.waitForLoadState('load');
         assert.equal(await page.locator('h1').textContent(),row.names.en);
       }
     }
@@ -185,6 +187,7 @@ async function legacyContent(page) {
       assert.equal(await plain.locator('[data-content-item], [data-app-features]').count(),0);
       assert.equal(await plain.locator('[data-app-stage]').textContent(),'Planned');
       await plain.locator('main a[href="../privacy/'+row.slug+'.html"]').click();
+      await plain.waitForLoadState('load');
       assert.equal(await plain.locator('[data-policy-name]').textContent(),row.names.en);
       assert.equal(await plain.locator('h1').innerText(),labels.preliminaryLabels.en.title);
       assert.equal(await plain.locator('[data-preliminary="final"]').innerText(),labels.preliminaryLabels.en.final);

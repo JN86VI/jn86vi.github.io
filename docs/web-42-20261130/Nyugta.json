@@ -204,6 +204,51 @@
     }
   },
   "publication": {
-    "state": "awaiting-publication"
+    "state": "live-verified",
+    "featureCommit": "c61628a61d028e1095c916ccc24f3fa7f3e201a0",
+    "mergeCommit": "43403dd0ccd9700b7d37c15c060b775397ba9daa",
+    "prUrl": "https://github.com/JN86VI/jn86vi.github.io/pull/8",
+    "runUrl": "https://github.com/JN86VI/jn86vi.github.io/actions/runs/46487515541",
+    "deploymentUrl": "https://api.github.com/repos/JN86VI/jn86vi.github.io/deployments/8175051955",
+    "deploymentId": 8175051955,
+    "deploymentState": "success",
+    "verifiedAt": "2026-11-30T18:53:38+00:00",
+    "httpResponses": 69,
+    "browser": {
+      "base": "https://jn86vi.github.io/",
+      "apps": 42,
+      "canonicalIcons": 42,
+      "translations": 336,
+      "states": 2280,
+      "lifecycleStates": 72,
+      "releasedApps": 3,
+      "localLinks": 2239,
+      "renderedLinks": 174,
+      "navigationPairs": 336,
+      "widths": [
+        320,
+        768,
+        1440
+      ],
+      "errors": []
+    },
+    "targeted": {
+      "base": "https://jn86vi.github.io/",
+      "catalogSize": 42,
+      "appLanguages": 272,
+      "privacyLanguages": 272,
+      "oldRouteLanguages": 400,
+      "catalogLanguages": 64,
+      "noScriptRoutes": 37,
+      "approvedIcons": 17,
+      "errors": [],
+      "result": "PASS"
+    },
+    "ucMgStates": 96,
+    "utcSequences": 6,
+    "rechecks": {
+      "navigation": "Three browser tests now wait for page load before reading localized content. Local and live runs passed.",
+      "catalogHttp": "One earlier live no-JavaScript request for apps.html returned 503. The complete strict rerun passed."
+    }
   }
 }
