@@ -170,10 +170,11 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
   const page = await browser.newPage();
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('response', r => {if (r.status() >= 400 && r.url().startsWith(base)) errors.push(`${r.status()}: ${r.url()}`);});
   const routes = ['index.html','apps.html','released.html',...apps.map(a=>`apps/${a.id}.html`)];
   // Shared navigation/style consumers receive a focused regression check as well.
-  const otherRoutes = ['about.html','support.html','contact.html','privacy.html','help.html',
+  const otherRoutes = ['about.html','support.html','contact.html','privacy.html','help.html','testing.html',
     'help/ott-e.html','help/unit-converter.html',...apps.map(a => `privacy/${a.id}.html`),'404.html'];
   let states = 0;
   const renderedLinks = new Set();
@@ -254,7 +255,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert(!oldDate.test(lifecycleBody),`${route}/${lang}: obsolete date`);
           }
           if (route==='apps.html') {
-            assert.deepEqual(await page.locator('.app-card h2').allTextContents(), apps.map(app => app.names?.[lang] || app.name));
+            assert.deepEqual(await page.locator('.app-card h2').allTextContents(), apps.map(app => app.name));
             assert.equal(await page.locator('.app-card .more').count(),42);
             assert.deepEqual(await page.locator('.app-card.featured h2').allTextContents(),soonApps.map(a=>a.name));
             for (const a of apps) {
@@ -301,7 +302,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert.equal(await page.locator(`#contactPlayApps [data-app="${adt.id}"] .play-link`).getAttribute('href'),adtPlayUrl);
           }
           if (app) {
-            assert.equal(await page.locator('h1').innerText(),app.names?.[lang] || app.name);
+            assert.equal(await page.locator('h1').innerText(),app.name);
             assert.equal(await page.locator('[data-app-summary]').innerText(),app.copy[lang].summary);
             if (app.copy[lang].overview) {
               assert.equal(await page.locator('[data-app-overview]').innerText(),app.copy[lang].overview);
@@ -313,7 +314,6 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert.equal(await page.locator('[data-app-availability]').textContent(),await page.evaluate(([l,id,status])=>{
               const current = apps.find(a=>a.id===id);
               if (current.showDevelopmentStatus === false) return '';
-              if (current.names && status === 'creating') return appDetails.labels[l].planned;
               const entry = appPages.apps[id];
               return status === 'soon' && entry.closedTesting ? appPages.labels[l].soon : ui[l][appAvailabilityKey(status)];
             },[lang,app.id,app.status]));
@@ -347,11 +347,15 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
             assert(Math.abs(size.width-size.height)<0.1,'Icon distortion');
             assert.equal(size.fit,'contain');
           }
-          if (width===320 && ['index.html','apps.html','released.html','apps/ott-e.html'].includes(route)) {
+          const testingMenuLinks = page.locator('.site-header [data-testing-nav]');
+          assert.deepEqual(await testingMenuLinks.evaluateAll(links => links.map(link => link.href)),
+            [new URL('testing.html', base).href, new URL('testing.html', base).href], route);
+          if (width===320 && ['index.html','apps.html','released.html','apps/ott-e.html','testing.html'].includes(route)) {
             const menu=page.locator('.menu-toggle');
             await menu.click();
             assert.equal(await menu.getAttribute('aria-expanded'),'true');
             assert(await page.locator('.mobile-nav').isVisible());
+            assert(await page.locator('.mobile-nav [data-testing-nav]').isVisible());
             assert.equal(await menu.getAttribute('aria-label'),await page.evaluate(l=>ui[l].close_menu,lang));
             await page.keyboard.press('Escape');
             assert.equal(await menu.getAttribute('aria-expanded'),'false');
@@ -384,7 +388,7 @@ if (process.env.STATIC_ONLY === '1') process.exit(0);
       for(const app of apps) {
         await page.locator(`.app-card[data-app="${app.id}"] .more`).click();
         await page.waitForLoadState('load');
-        assert.equal(await page.locator('h1').innerText(),app.names?.[lang] || app.name);
+        assert.equal(await page.locator('h1').innerText(),app.name);
         assert.equal(await page.locator('html').getAttribute('lang'),lang);
         await page.locator('[data-i18n="back_apps"]').click();
         await page.waitForLoadState('load');
