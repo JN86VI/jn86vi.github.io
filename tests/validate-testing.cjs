@@ -18,10 +18,14 @@ const approval = /approve|jóváhagy|Genehmigung|apruebe|approbation|aprovação
 const play = 'https://play.google.com';
 const testUrl = `${play}/apps/testing/example.closedtest`;
 const installUrl = `${play}/store/apps/details?id=example.closedtest`;
+const currentApps = [
+  ['material-calculator', 'hu.jn86.materialcalculator'],
+  ['fraction-calculator', 'hu.jn86.fractioncalculator'],
+];
 const registry = [
-  {appId:'mini-games', active:true, optInUrl:testUrl, installUrl},
+  {appId:'fraction-calculator', active:true, optInUrl:testUrl, installUrl},
   {appId:'material-calculator', active:true, optInUrl:`${play}/apps/testing/example.noinstall`, installUrl:null},
-  {appId:'fraction-calculator', active:false, optInUrl:testUrl, installUrl},
+  {appId:'mini-games', active:false, optInUrl:testUrl, installUrl},
   {appId:'unit-converter', active:true, optInUrl:null, installUrl},
   {appId:'ott-e', active:true, optInUrl:`${play}/console/example.closedtest`, installUrl},
   {appId:'age-date-toolkit', active:true, optInUrl:`${play}/apps/testing/example.other`, installUrl},
@@ -49,20 +53,35 @@ async function menuLinks(page, lang) {
   assert.deepEqual(await links.evaluateAll(nodes => nodes.map(node => node.href)), [testingUrl, testingUrl], page.url());
 }
 
+async function currentCards(page) {
+  const cards = page.locator('[data-testing-app]');
+  assert.deepEqual(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.testingApp)),
+    currentApps.map(([id]) => id));
+  for (const [id, packageName] of currentApps) {
+    const card = page.locator(`[data-testing-app="${id}"]`);
+    assert.equal(await card.locator('[data-testing-text="join"]').getAttribute('href'),
+      `${play}/apps/testing/${packageName}`);
+    assert.equal(await card.locator('[data-testing-text="install"]').getAttribute('href'),
+      `${play}/store/apps/details?id=${packageName}`);
+  }
+}
+
 async function localizedPage(page, lang) {
   assert.equal(await page.locator('html').getAttribute('lang'), lang);
   assert.equal(await page.title(), copy[lang].title + ' — JN86');
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), canonical);
   assert.equal(await page.locator('meta[property="og:url"]').getAttribute('content'), canonical);
   assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'), await page.title());
-  assert.equal(await page.locator('meta[property="og:description"]').getAttribute('content'), copy[lang].description);
+  for (const selector of ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']) {
+    assert.equal(await page.locator(selector).getAttribute('content'), copy[lang].description);
+  }
   const translated = await page.locator('main [data-testing-text]').evaluateAll(nodes =>
     nodes.map(node => [node.dataset.testingText, node.textContent]));
   for (const [key, value] of translated) assert.equal(value, copy[lang][key], `${lang}/${key}`);
   assert.equal(await page.locator('.testing-steps li').count(), 3);
   assert.match(await page.locator('[data-testing-text="groupApproval"]').textContent(), approval);
   assert.match(await page.locator('[data-testing-text="account"]').textContent(), /Google/);
-  assert.match(await page.locator('[data-testing-text="useText"]').textContent(), /\b14\b/);
+  assert.doesNotMatch(await page.locator('main').innerText(), /\b14\b/);
   assert.match(await page.locator('[data-testing-text="browser"]').textContent(), /Facebook.*Messenger.*Chrome/);
   const groups = page.locator('main a[href^="https://groups.google.com/"]');
   assert.equal(await groups.count(), 1);
@@ -111,6 +130,7 @@ async function localizedPage(page, lang) {
       for (const lang of Object.keys(labels)) {
         await page.selectOption('#languageSelect', lang);
         await localizedPage(page, lang);
+        await currentCards(page);
         report.languageLayouts++;
       }
       if (width <= 920) {
@@ -132,6 +152,7 @@ async function localizedPage(page, lang) {
       await plain.setViewportSize({width,height:950});
       assert.equal((await plain.goto(testingUrl)).status(), 200);
       await localizedPage(plain, 'en');
+      await currentCards(plain);
       assert(await plain.locator(width <= 920 ? '.mobile-nav [aria-current]' : '.nav [aria-current]').isVisible());
       report.noScriptLayouts++;
     }
@@ -142,18 +163,18 @@ async function localizedPage(page, lang) {
       assert.equal(await subject.locator('.testing-empty').count(), 0);
       const cards = subject.locator('[data-testing-app]');
       assert.deepEqual(await cards.evaluateAll(nodes => nodes.map(node => node.dataset.testingApp)),
-        ['mini-games','material-calculator','age-date-toolkit','sound-meter']);
-      const mini = cards.filter({has:subject.locator('h3', {hasText:'Mini Games'})});
-      assert.equal(await mini.locator('img').getAttribute('src'), 'assets/icons/mini-games.png');
-      assert.equal(await mini.locator('[data-testing-text="details"]').getAttribute('href'), 'apps/mini-games.html');
-      assert.equal(await mini.locator('[data-testing-text="join"]').getAttribute('href'), testUrl);
-      assert.equal(await mini.locator('[data-testing-text="install"]').getAttribute('href'), installUrl);
+        ['fraction-calculator','material-calculator','age-date-toolkit','sound-meter']);
+      const fixtureCard = cards.filter({has:subject.locator('h3', {hasText:'Fraction Calculator'})});
+      assert.equal(await fixtureCard.locator('img').getAttribute('src'), 'assets/icons/fraction-calculator.png');
+      assert.equal(await fixtureCard.locator('[data-testing-text="details"]').getAttribute('href'), 'apps/fraction-calculator.html');
+      assert.equal(await fixtureCard.locator('[data-testing-text="join"]').getAttribute('href'), testUrl);
+      assert.equal(await fixtureCard.locator('[data-testing-text="install"]').getAttribute('href'), installUrl);
       assert.equal(await cards.locator('[data-testing-text="install"]').count(), 1);
       assert.equal(await cards.locator('[data-testing-text="join"]').count(), 4);
       const appPage = await browser.newPage();
-      await appPage.goto(new URL('apps/mini-games.html', base).href);
+      await appPage.goto(new URL('apps/fraction-calculator.html', base).href);
       await appPage.selectOption('#languageSelect', language);
-      assert.equal(await mini.locator('[data-testing-summary]').textContent(),
+      assert.equal(await fixtureCard.locator('[data-testing-summary]').textContent(),
         await appPage.locator('[data-app-summary]').textContent());
       await appPage.close();
       await localizedPage(subject, language);

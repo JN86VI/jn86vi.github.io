@@ -1,11 +1,5 @@
 [
   {
-    "appId": "mini-games",
-    "active": true,
-    "optInUrl": "https://play.google.com/apps/testing/hu.jn86.minigames",
-    "installUrl": "https://play.google.com/store/apps/details?id=hu.jn86.minigames"
-  },
-  {
     "appId": "material-calculator",
     "active": true,
     "optInUrl": "https://play.google.com/apps/testing/hu.jn86.materialcalculator",

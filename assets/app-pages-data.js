@@ -725,8 +725,7 @@ const appPages = {
       }
     },
     "mini-games": {
-      "planned": false,
-      "closedTesting": true
+      "planned": false
     },
     "readystock": {
       "planned": true,

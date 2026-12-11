@@ -3336,6 +3336,302 @@
           ]
         }
       ]
+    },
+    "mini-games": {
+      "sections": [
+        {
+          "id": "mg-features",
+          "title": {
+            "en": "Eleven games",
+            "hu": "Tizenegy játék",
+            "de": "Elf Spiele",
+            "es": "Once juegos",
+            "fr": "Onze jeux",
+            "pt-BR": "Onze jogos",
+            "pl": "Jedenaście gier",
+            "it": "Undici giochi"
+          },
+          "items": [
+            {
+              "id": "mg-2248",
+              "legacyAnchor": "mg-2048",
+              "title": {
+                "en": "2248",
+                "hu": "2248",
+                "de": "2248",
+                "es": "2248",
+                "fr": "2248",
+                "pt-BR": "2248",
+                "pl": "2248",
+                "it": "2248"
+              },
+              "text": {
+                "en": "Start a chain with two matching tiles and extend it with equal or double values. Merge the chain to build a larger number.",
+                "hu": "Kezdd a láncot két azonos lapkával, majd folytasd azonos vagy kétszeres értékű lapkákkal. Olvaszd a láncot egy nagyobb számmá.",
+                "de": "Beginne eine Kette mit zwei gleichen Steinen und verlängere sie mit gleichen oder doppelt so hohen Werten. Lass die Kette zu einer größeren Zahl verschmelzen.",
+                "es": "Empieza con dos fichas iguales y alarga la cadena con fichas del mismo valor o del doble. Combina la cadena para formar un número mayor.",
+                "fr": "Commencez une chaîne avec deux tuiles identiques et prolongez-la avec des valeurs égales ou doubles. Fusionnez la chaîne pour obtenir un nombre plus grand.",
+                "pt-BR": "Comece uma sequência com duas peças iguais e continue com peças de valor igual ou dobrado. Junte as peças da sequência para formar um número maior.",
+                "pl": "Zacznij łańcuch od dwóch takich samych płytek, a następnie dodawaj płytki o tej samej lub dwukrotnie większej wartości. Połącz łańcuch w większą liczbę.",
+                "it": "Inizia una catena con due tessere uguali, poi aggiungi tessere di valore uguale o doppio. Unisci la catena per ottenere un numero più grande."
+              }
+            },
+            {
+              "id": "mg-sudoku",
+              "title": {
+                "en": "Sudoku",
+                "hu": "Sudoku",
+                "de": "Sudoku",
+                "es": "Sudoku",
+                "fr": "Sudoku",
+                "pt-BR": "Sudoku",
+                "pl": "Sudoku",
+                "it": "Sudoku"
+              },
+              "text": {
+                "en": "Fill the grid so that each row, column and 3×3 box contains the numbers 1 to 9.",
+                "hu": "Töltsd ki a rácsot úgy, hogy minden sorban, oszlopban és 3×3-as blokkban szerepeljenek a számok 1-től 9-ig.",
+                "de": "Fülle in jeder Zeile, Spalte und jedem 3×3-Block die Zahlen 1 bis 9 ein.",
+                "es": "Completa cada fila, columna y bloque de 3×3 con los números del 1 al 9.",
+                "fr": "Placez les chiffres de 1 à 9 dans chaque ligne, chaque colonne et chaque bloc de 3×3.",
+                "pt-BR": "Preencha cada linha, coluna e bloco de 3×3 com os números de 1 a 9.",
+                "pl": "Wpisz cyfry od 1 do 9 w każdym wierszu, każdej kolumnie i każdym bloku 3×3.",
+                "it": "Inserisci i numeri da 1 a 9 in ogni riga, colonna e riquadro di 3×3."
+              }
+            },
+            {
+              "id": "mg-mines",
+              "title": {
+                "en": "Minesweeper",
+                "hu": "Aknakereső",
+                "de": "Minesweeper",
+                "es": "Buscaminas",
+                "fr": "Démineur",
+                "pt-BR": "Campo minado",
+                "pl": "Saper",
+                "it": "Campo minato"
+              },
+              "text": {
+                "en": "Use the numbers on revealed squares to work out where the mines are and uncover all the safe squares.",
+                "hu": "A felfedett mezők számai segítenek megtalálni az aknákat. Fedd fel az összes biztonságos mezőt.",
+                "de": "Lies die Hinweise auf den aufgedeckten Feldern und decke alle Felder ohne Mine auf.",
+                "es": "Usa las pistas numéricas para localizar las minas y destapar todas las casillas seguras.",
+                "fr": "Utilisez les indices chiffrés pour repérer les mines et révéler toutes les cases sûres.",
+                "pt-BR": "Use as pistas numéricas para localizar as minas e revelar todas as casas seguras.",
+                "pl": "Korzystaj z podpowiedzi liczbowych, aby ustalić położenie min i odkryć wszystkie bezpieczne pola.",
+                "it": "Usa gli indizi numerici per individuare le mine e scoprire tutte le caselle sicure."
+              }
+            },
+            {
+              "id": "mg-snake",
+              "title": {
+                "en": "Snake",
+                "hu": "Kígyó",
+                "de": "Schlange",
+                "es": "Serpiente",
+                "fr": "Serpent",
+                "pt-BR": "Cobrinha",
+                "pl": "Wąż",
+                "it": "Serpente"
+              },
+              "text": {
+                "en": "Steer the snake toward food to grow while avoiding walls and its own tail.",
+                "hu": "Irányítsd a kígyót az étel felé, hogy növekedjen, közben kerüld el a falakat és a saját farkát.",
+                "de": "Lenke die Schlange zum Futter, damit sie wächst, und weiche Wänden und ihrem eigenen Schwanz aus.",
+                "es": "Guía a la serpiente hacia la comida para que crezca sin chocar con las paredes ni con su propia cola.",
+                "fr": "Guidez le serpent vers la nourriture pour le faire grandir en évitant les murs et sa propre queue.",
+                "pt-BR": "Guie a cobrinha até a comida para ela crescer e desvie das paredes e da própria cauda.",
+                "pl": "Prowadź węża do jedzenia, żeby urósł, i unikaj ścian oraz jego własnego ogona.",
+                "it": "Guida il serpente verso il cibo per farlo crescere, evitando i muri e la sua stessa coda."
+              }
+            },
+            {
+              "id": "mg-reversi",
+              "title": {
+                "en": "Reversi",
+                "hu": "Reversi",
+                "de": "Reversi",
+                "es": "Reversi",
+                "fr": "Reversi",
+                "pt-BR": "Reversi",
+                "pl": "Reversi",
+                "it": "Reversi"
+              },
+              "text": {
+                "en": "Trap opposing discs between yours to flip them. Play against the computer or take turns on one device.",
+                "hu": "Fogd közre az ellenfél korongjait a sajátjaiddal, hogy megforduljanak. Játssz a gép ellen vagy felváltva egy készüléken.",
+                "de": "Schließe gegnerische Steine mit deinen ein, um sie umzudrehen. Spiele gegen den Computer oder abwechselnd am selben Gerät.",
+                "es": "Rodea fichas del rival con las tuyas para darles la vuelta. Juega contra la computadora o por turnos en el mismo dispositivo.",
+                "fr": "Encadrez les pions adverses avec les vôtres pour les retourner. Jouez contre l’ordinateur ou à tour de rôle sur le même appareil.",
+                "pt-BR": "Cerque as peças do adversário com as suas para virá-las. Jogue contra o computador ou reveze no mesmo dispositivo.",
+                "pl": "Otocz pionki rywala własnymi, aby je odwrócić. Graj z komputerem lub na zmianę na jednym urządzeniu.",
+                "it": "Racchiudi le pedine avversarie tra le tue per capovolgerle. Gioca contro il computer o a turno sullo stesso dispositivo."
+              }
+            },
+            {
+              "id": "mg-15",
+              "title": {
+                "en": "15 Puzzle",
+                "hu": "15-ös kirakó",
+                "de": "15-Puzzle",
+                "es": "Rompecabezas del 15",
+                "fr": "Taquin",
+                "pt-BR": "Jogo dos quinze",
+                "pl": "Piętnastka",
+                "it": "Gioco del quindici"
+              },
+              "text": {
+                "en": "Slide tiles into the empty space until the numbers are back in order.",
+                "hu": "Csúsztasd a lapkákat az üres helyre, amíg a számok sorrendbe kerülnek.",
+                "de": "Schiebe Steine ins freie Feld, bis alle Zahlen wieder in der richtigen Reihenfolge stehen.",
+                "es": "Desliza las fichas al hueco hasta poner todos los números en orden.",
+                "fr": "Faites glisser les tuiles vers la case vide pour remettre les nombres dans l’ordre.",
+                "pt-BR": "Deslize as peças para o espaço vazio até colocar os números em ordem.",
+                "pl": "Przesuwaj płytki na puste pole, aż liczby będą we właściwej kolejności.",
+                "it": "Fai scorrere le tessere nello spazio vuoto finché i numeri non sono in ordine."
+              }
+            },
+            {
+              "id": "mg-gomoku",
+              "title": {
+                "en": "Gomoku",
+                "hu": "Gomoku",
+                "de": "Gomoku",
+                "es": "Gomoku",
+                "fr": "Gomoku",
+                "pt-BR": "Gomoku",
+                "pl": "Gomoku",
+                "it": "Gomoku"
+              },
+              "text": {
+                "en": "Place five stones in a line. Play against the computer or take turns on one device.",
+                "hu": "Rakj öt követ egy vonalba. Játssz a gép ellen vagy felváltva egy készüléken.",
+                "de": "Lege fünf Steine in eine Reihe. Spiele gegen den Computer oder abwechselnd am selben Gerät.",
+                "es": "Coloca cinco piedras en línea. Juega contra la computadora o por turnos en el mismo dispositivo.",
+                "fr": "Alignez cinq pierres. Jouez contre l’ordinateur ou à tour de rôle sur le même appareil.",
+                "pt-BR": "Coloque cinco pedras em linha. Jogue contra o computador ou reveze no mesmo dispositivo.",
+                "pl": "Ułóż pięć kamieni w jednej linii. Graj z komputerem lub na zmianę na jednym urządzeniu.",
+                "it": "Allinea cinque pietre. Gioca contro il computer o a turno sullo stesso dispositivo."
+              }
+            },
+            {
+              "id": "mg-morris",
+              "title": {
+                "en": "Nine Men’s Morris",
+                "hu": "Malom",
+                "de": "Mühle",
+                "es": "Molino",
+                "fr": "Jeu du moulin",
+                "pt-BR": "Trilha",
+                "pl": "Młynek",
+                "it": "Mulino"
+              },
+              "text": {
+                "en": "Make a row of three pieces to remove an opposing piece. Play against the computer or take turns on one device.",
+                "hu": "Rakj három bábut egy sorba, hogy levegyél egyet az ellenfél bábuiból. Játssz a gép ellen vagy felváltva egy készüléken.",
+                "de": "Bilde eine Mühle aus drei Steinen, um einen gegnerischen Stein zu entfernen. Spiele gegen den Computer oder abwechselnd am selben Gerät.",
+                "es": "Alinea tres piezas para retirar una del rival. Juega contra la computadora o por turnos en el mismo dispositivo.",
+                "fr": "Alignez trois pions pour retirer un pion adverse. Jouez contre l’ordinateur ou à tour de rôle sur le même appareil.",
+                "pt-BR": "Alinhe três peças para retirar uma peça adversária. Jogue contra o computador ou reveze no mesmo dispositivo.",
+                "pl": "Ustaw trzy pionki w jednej linii, aby zdjąć pionek przeciwnika. Graj z komputerem lub na zmianę na jednym urządzeniu.",
+                "it": "Allinea tre pedine per rimuoverne una avversaria. Gioca contro il computer o a turno sullo stesso dispositivo."
+              }
+            },
+            {
+              "id": "mg-solitaire",
+              "title": {
+                "en": "Solitaire · Klondike",
+                "hu": "Pasziánsz · Klondike",
+                "de": "Solitär · Klondike",
+                "es": "Solitario · Klondike",
+                "fr": "Solitaire · Klondike",
+                "pt-BR": "Paciência · Klondike",
+                "pl": "Pasjans · Klondike",
+                "it": "Solitario · Klondike"
+              },
+              "text": {
+                "en": "Arrange cards in alternating colours and build four piles by suit, from ace to king.",
+                "hu": "Rakd sorba felváltva a piros és fekete lapokat, majd gyűjtsd őket ásztól királyig külön a négy kártyaszín szerint.",
+                "de": "Ordne die Karten abwechselnd nach Rot und Schwarz und bilde vier Stapel vom Ass bis zum König, jeweils in einer Kartenfarbe.",
+                "es": "Ordena las cartas alternando colores y forma cuatro pilas por palo, del as al rey.",
+                "fr": "Alternez les couleurs des cartes et construisez quatre piles, une par enseigne, de l’as au roi.",
+                "pt-BR": "Organize as cartas alternando as cores e monte quatro pilhas por naipe, do ás ao rei.",
+                "pl": "Układaj karty na przemian kolorami i zbuduj cztery stosy od asa do króla, po jednym dla pików, kierów, kar i trefli.",
+                "it": "Disponi le carte alternando i colori e forma quattro pile, una per seme, dall’asso al re."
+              }
+            },
+            {
+              "id": "mg-tic",
+              "title": {
+                "en": "Tic-tac-toe",
+                "hu": "Amőba 3×3",
+                "de": "Tic-Tac-Toe",
+                "es": "Tres en raya",
+                "fr": "Morpion",
+                "pt-BR": "Jogo da velha",
+                "pl": "Kółko i krzyżyk",
+                "it": "Tris"
+              },
+              "text": {
+                "en": "Get three Xs or Os in a row, column or diagonal. Play against the computer or take turns on one device.",
+                "hu": "Rakj három X-et vagy O-t egy sorba, oszlopba vagy átlóba. Játssz a gép ellen vagy felváltva egy készüléken.",
+                "de": "Setze drei X oder O in eine Zeile, Spalte oder Diagonale. Spiele gegen den Computer oder abwechselnd am selben Gerät.",
+                "es": "Coloca tres X u O en una fila, columna o diagonal. Juega contra la computadora o por turnos en el mismo dispositivo.",
+                "fr": "Alignez trois X ou trois O sur une ligne, une colonne ou une diagonale. Jouez contre l’ordinateur ou à tour de rôle sur le même appareil.",
+                "pt-BR": "Coloque três X ou três O na mesma linha, coluna ou diagonal. Jogue contra o computador ou reveze no mesmo dispositivo.",
+                "pl": "Ułóż trzy kółka lub trzy krzyżyki w wierszu, kolumnie albo po przekątnej. Graj z komputerem lub na zmianę na jednym urządzeniu.",
+                "it": "Allinea tre X o tre O in una riga, colonna o diagonale. Gioca contro il computer o a turno sullo stesso dispositivo."
+              }
+            },
+            {
+              "id": "mg-blocks",
+              "title": {
+                "en": "Block Puzzle",
+                "hu": "Block Puzzle",
+                "de": "Block Puzzle",
+                "es": "Block Puzzle",
+                "fr": "Block Puzzle",
+                "pt-BR": "Block Puzzle",
+                "pl": "Block Puzzle",
+                "it": "Block Puzzle"
+              },
+              "text": {
+                "en": "Fit the shapes together to clear complete rows and columns.",
+                "hu": "Illeszd össze az alakzatokat, hogy megteljenek és eltűnjenek a sorok vagy az oszlopok.",
+                "de": "Platziere die Formen so, dass volle Zeilen und Spalten verschwinden.",
+                "es": "Encaja las formas para completar y eliminar filas y columnas.",
+                "fr": "Emboîtez les formes pour remplir et effacer des lignes et des colonnes entières.",
+                "pt-BR": "Encaixe as formas para completar e limpar linhas e colunas.",
+                "pl": "Dopasuj klocki do planszy, aby usuwać pełne rzędy i kolumny.",
+                "it": "Incastra le forme per completare ed eliminare righe e colonne."
+              }
+            },
+            {
+              "id": "mg-saved",
+              "title": {
+                "en": "Saved games, records and settings",
+                "hu": "Mentett játékok, rekordok és beállítások",
+                "de": "Spielstände, Rekorde und Einstellungen",
+                "es": "Partidas guardadas, récords y ajustes",
+                "fr": "Parties sauvegardées, records et réglages",
+                "pt-BR": "Jogos salvos, recordes e ajustes",
+                "pl": "Zapisane gry, rekordy i ustawienia",
+                "it": "Partite salvate, record e impostazioni"
+              },
+              "text": {
+                "en": "Resume saved games, view local results and control sound and vibration separately.",
+                "hu": "Folytasd a mentett játszmát, nézd meg a helyi eredményeket, és állítsd külön a hangot és a rezgést.",
+                "de": "Setze Spielstände fort, sieh lokale Ergebnisse und schalte Ton und Vibration getrennt.",
+                "es": "Continúa partidas guardadas, consulta resultados locales y ajusta el sonido y la vibración por separado.",
+                "fr": "Reprenez vos parties, consultez vos résultats sur l’appareil et réglez séparément le son et les vibrations.",
+                "pt-BR": "Retome partidas, veja os resultados no dispositivo e ajuste som e vibração separadamente.",
+                "pl": "Wznawiaj zapisane rozgrywki, sprawdzaj lokalne wyniki i ustawiaj osobno dźwięk i wibracje.",
+                "it": "Riprendi partite salvate, consulta i risultati sul dispositivo e regola separatamente audio e vibrazione."
+              }
+            }
+          ]
+        }
+      ]
     }
   }
 }

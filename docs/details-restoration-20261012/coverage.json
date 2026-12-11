@@ -316,5 +316,43 @@
     {
       "web_anchor": "age-date-toolkit-ads"
     }
+  ],
+  "mini-games": [
+    {
+      "web_anchor": "mg-2248"
+    },
+    {
+      "web_anchor": "mg-sudoku"
+    },
+    {
+      "web_anchor": "mg-mines"
+    },
+    {
+      "web_anchor": "mg-snake"
+    },
+    {
+      "web_anchor": "mg-reversi"
+    },
+    {
+      "web_anchor": "mg-15"
+    },
+    {
+      "web_anchor": "mg-gomoku"
+    },
+    {
+      "web_anchor": "mg-morris"
+    },
+    {
+      "web_anchor": "mg-solitaire"
+    },
+    {
+      "web_anchor": "mg-tic"
+    },
+    {
+      "web_anchor": "mg-blocks"
+    },
+    {
+      "web_anchor": "mg-saved"
+    }
   ]
 }
