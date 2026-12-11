@@ -5,21 +5,21 @@ languages: English, Hungarian, German, Spanish, French, Brazilian Portuguese,
 Polish and Italian.
 
 Public copy follows the owner’s production release record and the public Google
-Play listing. Ott e!, Unit Converter and Age & Date Toolkit are available on
+Play listing. Ott e!, Unit Converter, Age & Date Toolkit and Mini Games are available on
 [Google Play](https://play.google.com/store/apps/dev?id=8533847169571511478).
-Fraction Calculator, Material Calculator and Mini Games are in closed testing.
+Fraction Calculator and Material Calculator are in closed testing.
 The other 36 apps are in the works.
 
 Public production checks were recorded for [Ott e!](https://play.google.com/store/apps/details?id=hu.jn86.otte)
 on 2026-11-02, [Unit Converter](docs/JN86_Web_UC_Nyilvanos_Megjelenes_20261110_01a1c500.md)
 on 2026-11-10 and [Age & Date Toolkit](docs/JN86_ADT_WEB_01_Zarojelentes_20261127.md)
-on 2026-11-27.
+on 2026-11-27, and [Mini Games](https://play.google.com/store/apps/details?id=hu.jn86.minigames) on 2026-12-11.
 
 `assets/portfolio-v2.js` contains names, statuses and all eight translations.
 Cards, detail pages, the home showcase, all four home counters and the Contact
 page's released-app Play links use this same data. The current counters are
-42 portfolio apps = 3 released + 3 coming soon + 36 in the works. The homepage
-showcase puts FC, MC and Mini Games in that order. The homepage also links to
+42 portfolio apps = 4 released + 2 coming soon + 36 in the works. The homepage
+showcase puts Fraction Calculator before Material Calculator. The homepage also links to
 the JN86VI developer page on Google Play.
 The ADT detail page uses the seven approved English Play images in
 `assets/screenshots/age-date-toolkit/` with captions and alternatives in all
@@ -38,7 +38,7 @@ Icons are copied without redrawing or regenerating the canonical assets.
 Public lifecycle: `creating` (In the works) → `soon` (Coming soon) → `released`
 (Available). Coming soon follows the owner's availability decisions, including
 Material Calculator. The home showcase includes only `soon`. The
-`released.html` page lists Unit Converter, Ott e! and Age & Date Toolkit. A
+`released.html` page lists Unit Converter, Ott e!, Age & Date Toolkit and Mini Games. A
 localized empty state is used when there are no released apps. The full
 portfolio retains every app with its own current status.
 

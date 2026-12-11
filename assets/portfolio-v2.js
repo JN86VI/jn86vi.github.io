@@ -1092,35 +1092,35 @@ const portfolioApps = [
   {
     "id": "mini-games",
     "name": "Mini Games",
-    "status": "soon",
+    "status": "released",
     "icon": "assets/icons/mini-games.png",
     "copy": {
       "en": {
-        "summary": "Pick a familiar game for a short break, whether you feel like filling in a Sudoku grid or uncovering squares in Minesweeper. The collection also works offline."
+        "summary": "Eleven offline games in one app, from linking number tiles in 2248 to taking turns at Nine Men’s Morris on a shared device."
       },
       "hu": {
-        "summary": "Egy rövid szünetben kitölthetsz egy sudokut, vagy próbára teheted magad az aknakeresőben. A klasszikus játékok gyűjteményével internet nélkül is játszhatsz."
+        "summary": "Tizenegy offline játék egy appban, a 2248 számozott lapkáinak összekötésétől az egy készüléken játszható Malomig."
       },
       "de": {
-        "summary": "Fülle in einer kurzen Pause ein Sudoku aus oder decke bei Minesweeper die nächsten Felder auf. Die Sammlung klassischer Spiele funktioniert auch offline."
+        "summary": "Elf Offline-Spiele in einer App, vom Verbinden der Zahlen in 2248 bis zur Mühle zu zweit am selben Gerät."
       },
       "es": {
-        "summary": "En un descanso puedes resolver un sudoku o destapar casillas en el buscaminas. La colección de juegos clásicos también funciona sin conexión."
+        "summary": "Once juegos sin conexión en una app, desde unir fichas en 2248 hasta jugar al Molino por turnos en un mismo dispositivo."
       },
       "fr": {
-        "summary": "Le temps d’une pause, remplissez une grille de sudoku ou découvrez des cases au démineur. Cette collection de jeux classiques fonctionne aussi hors connexion."
+        "summary": "Onze jeux hors ligne dans une seule application, des chaînes de tuiles de 2248 au jeu du moulin à deux sur le même appareil."
       },
       "pt-BR": {
-        "summary": "Em uma pausa rápida, você pode preencher um sudoku ou abrir casas no campo minado. A coleção de jogos clássicos também funciona sem internet."
+        "summary": "Onze jogos offline em um app, de ligar peças numeradas no 2248 a jogar Trilha em dupla no mesmo dispositivo."
       },
       "pl": {
-        "summary": "W krótkiej przerwie możesz rozwiązać sudoku albo odkryć kilka pól w saperze. W kolekcję klasycznych gier zagrasz również bez internetu."
+        "summary": "Jedenaście gier offline w jednej aplikacji, od łączenia płytek w 2248 po grę w Młynek na jednym urządzeniu."
       },
       "it": {
-        "summary": "Durante una breve pausa puoi risolvere un sudoku o scoprire qualche casella a campo minato. La raccolta di giochi classici funziona anche senza connessione."
+        "summary": "Undici giochi offline in una sola app, dalle catene di tessere in 2248 al Mulino a turni sullo stesso dispositivo."
       }
     },
-    "playUrl": null,
+    "playUrl": "https://play.google.com/store/apps/details?id=hu.jn86.minigames",
     "productStage": "development"
   },
   {

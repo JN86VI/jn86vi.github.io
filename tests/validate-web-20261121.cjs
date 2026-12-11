@@ -15,15 +15,20 @@ const offerRoutes = ['index.html', 'apps/unit-converter.html'];
 const policyRoute = 'privacy/mini-games.html';
 const deadline = Date.parse('2027-01-05T00:00:00Z');
 const campaignDay = new Date('2026-11-21T12:00:00Z');
-const soon = ['fraction-calculator', 'material-calculator', 'mini-games'];
+const soon = ['fraction-calculator', 'material-calculator'];
+const miniGamesPlayUrl = 'https://play.google.com/store/apps/details?id=hu.jn86.minigames';
 const playUrl = 'https://play.google.com/store/apps/details?id=hu.jn86.unitconverter';
 const activation = /data-content-item="[^"]+-egg"|id="uc-dedication"/iu;
 const price = /[$€£¥₹₽₩]|\b(?:USD|EUR|HUF|GBP|PLN|BRL)\b|\d\s*%/i;
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 
 assert.deepEqual(policy.locales, locales);
-assert.equal(pages.apps['mini-games'].closedTesting, true);
-assert.equal(require('../assets/app-details.json').apps['mini-games'], undefined);
+assert.equal(pages.apps['mini-games'].closedTesting, undefined);
+const miniGamesItems = require('../assets/app-details.json').apps['mini-games'].sections[0].items;
+assert.deepEqual(miniGamesItems.map(item => item.id), [
+  'mg-2248', 'mg-sudoku', 'mg-mines', 'mg-snake', 'mg-reversi', 'mg-15',
+  'mg-gomoku', 'mg-morris', 'mg-solitaire', 'mg-tic', 'mg-blocks', 'mg-saved'
+]);
 for (const dir of ['apps','help']) {
   for (const file of fs.readdirSync(path.join(root, dir)).filter(name=>name.endsWith('.html'))) {
     assert(!activation.test(read(`${dir}/${file}`)), `Public activation in ${dir}/${file}`);
@@ -129,17 +134,33 @@ async function noOverflow(page, label) {
       assert(page.url().endsWith('/apps/mini-games.html'));
       for (const lang of locales) {
         await language(page,lang);
-        assert.equal(await page.locator('[data-app-status].soon').textContent(),await page.evaluate(()=>ui[document.documentElement.lang].status_soon));
-        assert.equal(await page.locator('[data-app-availability]').innerText(),pages.labels[lang].soon);
+        assert.equal(await page.locator('h1').innerText(),'Mini Games');
+        assert.equal(await page.locator('[data-app-status].released').textContent(),await page.evaluate(()=>ui[document.documentElement.lang].status_released));
+        assert.equal(await page.locator('[data-app-availability]').innerText(),await page.evaluate(()=>ui[document.documentElement.lang].availability_released));
         assert(await page.locator('[data-content-notice]').isHidden());
-        assert.equal(await page.locator('[data-app-play] a').count(),0);
-        assert.equal(await page.locator('[data-content-item], [data-app-features]').count(),0);
+        assert.equal(await page.locator('[data-app-play] a').getAttribute('href'),miniGamesPlayUrl);
+        const items = page.locator('[data-content-item]');
+        assert.equal(await items.count(),miniGamesItems.length);
+        for (const [index, item] of miniGamesItems.entries()) {
+          assert.equal(await items.nth(index).locator('[data-content-item-title]').textContent(),item.title[lang]);
+          assert.equal(await items.nth(index).locator('[data-content-item-text]').textContent(),item.text[lang]);
+        }
         await noOverflow(page,`Mini Games detail/${width}/${lang}`);
         responsiveStates++;
       }
       await visit(page,'index.html');
-      await page.locator('#homeShowcase [data-app="mini-games"]').click();
-      assert(page.url().endsWith('/apps/mini-games.html'));
+      assert.equal(await page.locator('#homeShowcase [data-app="mini-games"]').count(),0);
+      for (const [route, card] of [
+        ['apps.html', '.app-card[data-app="mini-games"]'],
+        ['released.html', '.app-card[data-app="mini-games"]'],
+        ['contact.html', '#contactPlayApps [data-app="mini-games"]']
+      ]) {
+        await visit(page, route);
+        for (const lang of locales) {
+          await language(page, lang);
+          assert.equal(await page.locator(`${card} .play-link`).getAttribute('href'),miniGamesPlayUrl);
+        }
+      }
     }
     await visit(page,'index.html');
     await language(page,'hu');
@@ -206,12 +227,14 @@ async function noOverflow(page, label) {
     assert.equal(await noScript.locator('#backup p').innerText(),policy.copy.en.backupText);
     assert.equal(await noScript.locator('[data-p="diagnosticsStorage"]').innerText(),policy.copy.en.diagnosticsStorage);
     await visit(noScript,'apps/mini-games.html');
-    assert.equal(await noScript.locator('[data-app-availability]').innerText(),pages.labels.en.soon);
-    assert.equal(await noScript.locator('[data-content-item], [data-app-features]').count(),0);
+    assert.equal(await noScript.locator('[data-app-status]').textContent(),'Available');
+    assert.equal(await noScript.locator('[data-content-item]').count(),miniGamesItems.length);
     assert.equal(await noScript.locator('link[rel="canonical"]').getAttribute('href'),'https://jn86vi.github.io/apps/mini-games.html');
-    assert.equal(await noScript.locator('[data-app-play] a').count(),0);
+    assert.equal(await noScript.locator('[data-app-play] a').getAttribute('href'),miniGamesPlayUrl);
+    await visit(noScript,'contact.html');
+    assert.equal(await noScript.locator('#contactPlayApps [data-app="mini-games"] .play-link').getAttribute('href'),miniGamesPlayUrl);
     await visit(noScript,'index.html');
-    assert.deepEqual(await noScript.locator('[data-app-count]').allTextContents(),['42','3','3','36']);
+    assert.deepEqual(await noScript.locator('[data-app-count]').allTextContents(),['42','4','2','36']);
     assert.deepEqual(errors,[]);
     console.log(`PASS: ${responsiveStates} UC/MG viewport-language states, ${timingStates} route/timezone cutoff sequences, no-JS and keyboard checks, and spoiler scan`);
   } finally {

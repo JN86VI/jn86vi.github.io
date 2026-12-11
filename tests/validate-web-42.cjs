@@ -10,7 +10,7 @@ const output = process.env.OUTPUT_DIR;
 const langs = ['en','hu','de','es','fr','pt-BR','pl','it'];
 const catalog = [...fixture.legacyIds, ...fixture.apps.map(row => row.slug)];
 const fullUrl = route => new URL(route, base).href;
-const counts = ['42','3','3','36'];
+const counts = ['42','4','2','36'];
 const mime = {html:/text\/html/i, css:/text\/css/i, js:/(?:javascript|ecmascript)/i, png:/image\/png/, svg:/image\/svg\+xml/};
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const pathFor = process.env.BROWSER_PATH || '/usr/bin/google-chrome';
@@ -68,7 +68,7 @@ async function legacyContent(page) {
           await insideViewport(page);
           if (route==='index.html') {
             assert.deepEqual(await page.locator('[data-app-count]').allTextContents(),counts);
-            assert.equal(await page.locator('.showcase-card').count(),3);
+            assert.equal(await page.locator('.showcase-card').count(),2);
           } else if (route==='apps.html') {
             assert.deepEqual(await page.locator('#appGrid article').evaluateAll(nodes=>nodes.map(n=>n.dataset.app)),catalog);
             assert.deepEqual((await page.locator('.app-card h2').allTextContents()).slice(25),fixture.apps.map(a=>a.names.en));
@@ -77,8 +77,8 @@ async function legacyContent(page) {
             assert.deepEqual((await page.locator('.app-grid .panel h3').allTextContents()).slice(25),fixture.apps.map(a=>a.names.en));
             assert.equal(await page.locator('[data-privacy="catalogIntro"]').textContent(),labels.labels[lang].catalogIntro);
           } else {
-            assert.equal(await page.locator('.app-card').count(),3);
-            assert.equal(await page.locator('.app-card .play-link').count(),3);
+            assert.equal(await page.locator('.app-card').count(),4);
+            assert.equal(await page.locator('.app-card .play-link').count(),4);
           }
           report.catalogLanguages++;
         }
